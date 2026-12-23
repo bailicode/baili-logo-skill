@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-page-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LOGO 典范灵感库（141 精选）· baili-logo</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+
+    :root {
+      --bg: #0d0f14;
+      --surface: #14171f;
+      --surface-elev: #1a1e28;
+      --line: rgba(255, 255, 255, 0.10);
+      --line-soft: rgba(255, 255, 255, 0.06);
+      --ink: #eef0f4;
+      --muted: #9299a8;
+      --accent: #f0a32a;
+      --accent-ink: #111216;
+      --accent-soft: rgba(240, 163, 42, 0.14);
+      --accent-line: rgba(240, 163, 42, 0.45);
+      --thumb-bg: #ffffff;
+      --thumb-border: rgba(17, 24, 39, 0.08);
+      --radius: 14px;
+      --radius-sm: 9px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei UI", "Hiragino Sans GB", system-ui, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace;
+    }
+
+    html[data-page-theme="light"] {
+      --bg: #f5f6f8;
+      --surface: #ffffff;
+      --surface-elev: #f0f2f5;
+      --line: rgba(17, 24, 39, 0.11);
+      --line-soft: rgba(17, 24, 39, 0.06);
+      --ink: #111216;
+      --muted: #5a6375;
+      --accent: #d97706;
+      --accent-ink: #ffffff;
+      --accent-soft: rgba(217, 119, 6, 0.12);
+      --accent-line: rgba(217, 119, 6, 0.48);
+    }
+
+    body[data-preview-bg="dark"] {
+      --thumb-bg: #16181d;
+      --thumb-border: rgba(255, 255, 255, 0.09);
+    }
+
+    body {
+      margin: 0;
+      padding: 0 0 96px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 24px 20px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    @media (min-width: 640px) {
+      .container { padding: 30px 28px 28px; }
+    }
+
+    .header {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .eyebrow-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--accent);
+    }
+
+    h1 {
+      margin: 6px 0 6px;
+      font-size: 24px;
+      line-height: 1.25;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    @media (min-width: 640px) {
+      h1 { font-size: 28px; }
+    }
+
+    .subtitle {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+      max-width: 840px;
+    }
+
+    .notice {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--accent-line);
+      background: var(--accent-soft);
+      color: var(--ink);
+      font-size: 12px;
+    }
+
+    .notice strong { color: var(--accent); }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .controls-panel {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .filter-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    @media (min-width: 640px) {
+      .filter-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    @media (min-width: 1080px) {
+      .filter-row { grid-template-columns: 1.6fr repeat(5, minmax(0, 1fr)); }
+    }
+
+    input[type="search"], select {
+      width: 100%;
+      appearance: none;
+      font-family: inherit;
+      font-size: 12px;
+      color: var(--ink);
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+      outline: none;
+      transition: border-color 150ms ease;
+    }
+
+    input[type="search"]:focus, select:focus {
+      border-color: var(--accent);
+    }
+
+    .toggle-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .toggle-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .chip-check {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--line);
+      background: var(--bg);
+      font-size: 12px;
+      color: var(--ink);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .chip-check input {
+      accent-color: var(--accent);
+      margin: 0;
+    }
+
+    .btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--line);
+      background: var(--surface-elev);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+      white-space: nowrap;
+    }
+
+    a.btn { text-decoration: none; }
+
+    .btn:hover:not(:disabled) {
+      border-color: var(--accent-line);
+    }
+
+    .btn[data-active="true"], .btn-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+
+    .btn-sm {
+      padding: 5px 9px;
+      font-size: 11px;
+      border-radius: 7px;
+    }
+
+    .count-label {
+      font-size: 12px;
+      color: var(--muted);
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(216px, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      min-width: 0;
+      transition: border-color 160ms ease, transform 160ms ease;
+    }
+
+    .card:hover {
+      border-color: var(--accent-line);
+    }
+
+    .card.is-selected {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 1px var(--accent-soft);
+    }
+
+    .thumb {
+      position: relative;
+      height: 116px;
+      border-radius: 10px;
+      border: 1px solid var(--thumb-border);
+      background: var(--thumb-bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: zoom-in;
+      overflow: hidden;
+      padding: 12px;
+    }
+
+    .thumb img.main-svg {
+      max-width: 88%;
+      max-height: 88%;
+      object-fit: contain;
+    }
+
+    .mini-badge {
+      position: absolute;
+      right: 7px;
+      bottom: 7px;
+      display: none;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 5px;
+      border-radius: 6px;
+      background: rgba(17, 18, 22, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #fff;
+      font-size: 10px;
+      font-family: var(--font-mono);
+    }
+
+    body[data-show-16="on"] .mini-badge {
+      display: inline-flex;
+    }
+
+    .mini-badge img {
+      width: 16px;
+      height: 16px;
+      object-fit: contain;
+      background: #fff;
+      border-radius: 3px;
+      padding: 1px;
+    }
+
+    .card-title-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .card-name {
+      font-weight: 700;
+      font-size: 13px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      cursor: pointer;
+    }
+
+    .star { color: var(--accent); margin-right: 3px; }
+
+    .meta-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .badge {
+      font-size: 11px;
+      padding: 2px 6px;
+      border-radius: 5px;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--muted);
+      line-height: 1.3;
+    }
+
+    .badge-tech {
+      color: var(--ink);
+      border-color: var(--line);
+      background: var(--surface-elev);
+    }
+
+    .note {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.45;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      flex: 1;
+    }
+
+    .card-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 6px;
+      border-top: 1px solid var(--line-soft);
+    }
+
+    .empty {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 48px 16px;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px dashed var(--line);
+      border-radius: var(--radius);
+    }
+
+    /* Sticky Reference Basket */
+    .basket-bar {
+      position: fixed;
+      left: 50%;
+      bottom: 18px;
+      transform: translateX(-50%);
+      width: min(94vw, 880px);
+      background: var(--surface);
+      border: 1px solid var(--accent-line);
+      border-radius: 14px;
+      padding: 10px 14px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.36);
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      z-index: 40;
+    }
+
+    .basket-bar.open { display: flex; flex-wrap: wrap; }
+
+    .basket-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .basket-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .basket-list {
+      font-size: 12px;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .basket-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(8, 10, 14, 0.72);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 60;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal {
+      width: min(100%, 720px);
+      max-height: 90vh;
+      overflow-y: auto;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .modal-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .modal-file {
+      font-size: 12px;
+      color: var(--muted);
+      font-family: var(--font-mono);
+    }
+
+    .modal-stages {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .modal-tile {
+      height: 150px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      border: 1px solid var(--line);
+    }
+
+    .modal-tile.light { background: #ffffff; }
+    .modal-tile.dark { background: #16181d; }
+    .modal-tile img { max-width: 84%; max-height: 84%; object-fit: contain; }
+
+    .ladder {
+      display: flex;
+      align-items: flex-end;
+      gap: 16px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: #ffffff;
+      color: #111216;
+      border: 1px solid rgba(17, 24, 39, 0.10);
+    }
+
+    .ladder-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      font-size: 11px;
+      font-family: var(--font-mono);
+      color: #5a6375;
+    }
+
+    .ladder-item img { object-fit: contain; }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 12px;
+      font-size: 12px;
+    }
+
+    .meta-k { color: var(--muted); font-size: 11px; margin-bottom: 2px; }
+    .swatches { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .swatch {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      font-family: var(--font-mono);
+      padding: 2px 6px;
+      border-radius: 5px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+    }
+    .swatch-dot { width: 10px; height: 10px; border-radius: 999px; border: 1px solid rgba(128,128,128,0.4); }
+
+    .toast {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: var(--ink);
+      color: var(--bg);
+      font-size: 12px;
+      font-weight: 600;
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: opacity 180ms ease, transform 180ms ease;
+      z-index: 90;
+    }
+
+    .toast.show { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body data-preview-bg="light" data-show-16="off">
+  <div class="container">
+    <header class="header">
+      <div class="header-top">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-dot"></span><span>BAILI-LOGO · 典范灵感库（141 精选）</span></div>
+          <h1>LOGO 构造技法与形态参考画廊</h1>
+          <p class="subtitle">浏览 141 份精选标志，挑选心仪的标志类型与构造技法加入参考篮，一键复制给 AI 即可开启一对一深度需求访谈与原创设计。离线双击可用，零外部 CDN 依赖。</p>
+        </div>
+        <div class="header-actions">
+          <a id="back-home-link" href="../index.html" class="btn">← 返回展馆主页</a>
+          <button id="preview-bg-btn" type="button" class="btn">预览底板：浅色</button>
+          <button id="show-16-btn" type="button" class="btn" data-active="false">16px 实寸角标</button>
+          <button id="theme-btn" type="button" class="btn">切换浅色网页</button>
+        </div>
+      </div>
+      <div class="notice">
+        <strong>商标免责声明：</strong>
+        <span>以下 141 枚 SVG 标志均属原品牌权利人商标，不在 MIT 授权范围内。<strong>仅用于学习负空间、双关隐喻、几何构造与行业反俗套研究，严禁直接复制、描摹或微调商用。</strong></span>
+      </div>
+    </header>
+
+    <section class="controls-panel" aria-label="灵感库筛选">
+      <div class="filter-row">
+        <input id="q" type="search" placeholder="搜索品牌 / 主体 / 备注 / 中英文技法..." />
+        <select id="type"><option value="">全部标志类型 (mark_type)</option></select>
+        <select id="tech"><option value="">全部构造技法 (technique)</option></select>
+        <select id="geo"><option value="">全部几何基底 (geometry)</option></select>
+        <select id="ind"><option value="">全部行业领域 (industry)</option></select>
+        <select id="fam"><option value="">全部主色系 (color)</option></select>
+      </div>
+      <div class="toggle-row">
+        <div class="toggle-group">
+          <label class="chip-check"><input type="checkbox" id="only-square" /> 仅方形图标</label>
+          <label class="chip-check"><input type="checkbox" id="only-simple-color" /> 仅 1~2 色</label>
+          <button id="reset-btn" type="button" class="btn btn-sm">重置筛选</button>
+        </div>
+        <span id="count" class="count-label"></span>
+      </div>
+    </section>
+
+    <main id="grid" class="grid" aria-label="典范灵感卡片网格"></main>
+  </div>
+
+  <aside id="basket-bar" class="basket-bar" aria-live="polite">
+    <div class="basket-info">
+      <div class="basket-title">参考灵感篮（已选 <span id="basket-count">0</span> 个）</div>
+      <div id="basket-list" class="basket-list"></div>
+    </div>
+    <div class="basket-actions">
+      <button id="basket-clear" type="button" class="btn btn-sm">清空</button>
+      <button id="basket-copy" type="button" class="btn btn-primary btn-sm">复制参考与访谈 Prompt</button>
+    </div>
+  </aside>
+
+  <div id="modal-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <h2 id="modal-title" class="modal-title"></h2>
+          <div id="modal-file" class="modal-file"></div>
+        </div>
+        <button id="modal-close" type="button" class="btn btn-sm">关闭</button>
+      </div>
+      <div class="modal-stages">
+        <div class="modal-tile light"><img id="modal-img-light" alt="" /></div>
+        <div class="modal-tile dark"><img id="modal-img-dark" alt="" /></div>
+      </div>
+      <div class="ladder" id="modal-ladder"></div>
+      <div class="meta-grid" id="modal-meta"></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+        <span style="font-size:12px;color:var(--muted)">学习提示：关注其锚点数量、留白比例与单色可读性，切勿描摹图形。</span>
+        <button id="modal-pick" type="button" class="btn btn-primary btn-sm">加入参考篮</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const LABELS = {
+      mark_type: {
+        abstract: '抽象符号',
+        pictorial: '具象简形',
+        letterform: '首字母标志',
+        wordmark: '纯文字标',
+        combination: '图文组合',
+        mascot: '极简吉祥物',
+        emblem: '徽章印章',
+        lettermark: '字母缩写',
+      },
+      techniques: {
+        'negative-space': '负空间切割',
+        'hidden-meaning': '双关隐喻',
+        'geometric-construction': '几何构造',
+        containment: '容器包框',
+        'modular-repetition': '模块重复',
+        'line-monoline': '等粗单线',
+        'color-segments': '色块分段',
+        'radial-symmetry': '径向对称',
+        'letter-substitution': '字母替换',
+        'mirror-symmetry': '镜像对称',
+        gradient: '渐变过渡',
+        'isometric-3d': '等距立体',
+        'dimensional-shading': '平面明暗',
+        'overlap-transparency': '叠层透明',
+        'speech-bubble': '气泡语义',
+        arrow: '箭头动势',
+        'stacked-layers': '层叠结构',
+        'infinity-loop': '无限循环',
+        'motion-lines': '速度动线',
+        ligature: '连字合体',
+        pixel: '像素网格',
+        'bracket-code': '代码括号',
+        'impossible-figure': '不可能图形',
+        'hand-drawn': '手绘肌理',
+      },
+      geometry: {
+        circle: '圆形',
+        organic: '有机曲线',
+        triangle: '三角形',
+        'grid-modular': '模块网格',
+        square: '正方形',
+        'rounded-square': '圆角方形',
+        radial: '放射结构',
+        freeform: '自由形态',
+        hexagon: '六边形',
+        diamond: '菱形',
+        shield: '盾形',
+        star: '星形',
+      },
+      industry: {
+        'developer-tools': '开发工具',
+        'framework-library': '框架与库',
+        'os-platform': '操作系统与平台',
+        'programming-language': '编程语言',
+        'social-communication': '社交与通讯',
+        'marketing-analytics': '营销与分析',
+        'payments-fintech': '支付与金融科技',
+        'cloud-infrastructure': '云与基础设施',
+        'media-entertainment': '媒体与娱乐',
+        'productivity-collaboration': '效率与协作',
+        'hardware-devices': '硬件与设备',
+        'design-creative': '设计与创意',
+        'hosting-cdn': '托管与 CDN',
+        'testing-monitoring': '测试与监控',
+        'database-data': '数据库与数据',
+        'security-identity': '安全与身份',
+        'open-source-community': '开源社区',
+        'ai-ml': 'AI 与机器学习',
+        gaming: '游戏',
+        'travel-transport': '出行与交通',
+        education: '教育',
+        'ecommerce-retail': '电商与零售',
+        'finance-banking': '传统金融',
+        health: '健康',
+        other: '其他',
+      },
+      primary_family: {
+        mono: '黑白单色',
+        multi: '多色组合',
+        blue: '蓝色系',
+        red: '红色系',
+        green: '绿色系',
+        cyan: '青色系',
+        orange: '橙色系',
+        purple: '紫色系',
+        yellow: '黄色系',
+        pink: '粉色系',
+      },
+    };
+
+    const INSPIRATION_DATA = [{"file":"100tb.svg","brand":"100tb","mark_type":"wordmark","symbol_type":null,"subject":"numerals 100 with 00 as infinity loop","techniques":["infinity-loop","ligature","letter-substitution"],"geometry":[],"industry":"hosting-cdn","mood":["bold","technical"],"n_colors":2,"colors":["#919fa1","#3390da"],"primary_family":"blue","aspect_class":"horizontal","shapes":3,"anchors":104,"note":"Double zero turned into infinity loop within the numerals","exemplary":true},{"file":"adyen.svg","brand":"adyen","mark_type":"wordmark","symbol_type":null,"subject":"custom squared lowercase green name","techniques":[],"geometry":[],"industry":"payments-fintech","mood":["bold","distinctive"],"n_colors":1,"colors":["#32aa52"],"primary_family":"green","aspect_class":"horizontal","shapes":2,"anchors":71,"note":"Fully custom squared letterforms make a plain name unmistakable","exemplary":true},{"file":"airbnb.svg","brand":"airbnb","mark_type":"abstract","symbol_type":null,"subject":"Belo loop merging pin, heart and A","techniques":["line-monoline","hidden-meaning","mirror-symmetry"],"geometry":["organic"],"industry":"travel-transport","mood":["friendly","warm"],"n_colors":1,"colors":["#e0565b"],"primary_family":"red","aspect_class":"square","shapes":2,"anchors":73,"note":"Single monoline loop encodes location, love and the letter A","exemplary":true},{"file":"amplitude-icon.svg","brand":"amplitude","mark_type":"letterform","symbol_type":null,"subject":"monoline A with wave in circle","techniques":["containment","line-monoline","hidden-meaning"],"geometry":["circle"],"industry":"marketing-analytics","mood":["modern","confident"],"n_colors":1,"colors":["#10069f"],"primary_family":"blue","aspect_class":"square","shapes":2,"anchors":62,"note":"A doubles as a sound wave: letter and meaning in one stroke","exemplary":true},{"file":"android-icon.svg","brand":"android","mark_type":"mascot","symbol_type":null,"subject":"green robot with antennae and eyes","techniques":["modular-repetition","mirror-symmetry"],"geometry":["circle","rounded-square"],"industry":"os-platform","mood":["friendly","playful"],"n_colors":2,"colors":["#ffffff","#a4c639"],"primary_family":"green","aspect_class":"square","shapes":6,"anchors":110,"note":"Character built from simple rounded primitives, instantly readable","exemplary":true},{"file":"apache-camel.svg","brand":"apache-camel","mark_type":"pictorial","symbol_type":null,"subject":"camel silhouette in orange circle","techniques":["negative-space","containment","gradient"],"geometry":["circle"],"industry":"framework-library","mood":["warm","friendly"],"n_colors":6,"colors":["#28170b","#ffffff","#f69923","#f79a23","#e97826","#f6e423"],"primary_family":"multi","aspect_class":"square","shapes":7,"anchors":42,"note":"Camel carved from circle with confident negative space","exemplary":true},{"file":"apple-app-store.svg","brand":"apple-app-store","mark_type":"letterform","symbol_type":null,"subject":"A built from pencil, brush and ruler","techniques":["containment","gradient","hidden-meaning","line-monoline"],"geometry":["rounded-square"],"industry":"os-platform","mood":["clean","creative"],"n_colors":3,"colors":["#ffffff","#17c9fb","#1a74e8"],"primary_family":"multi","aspect_class":"square","shapes":3,"anchors":61,"note":"Letter A assembled from creative tools: layered hidden meaning","exemplary":true},{"file":"apple.svg","brand":"apple","mark_type":"pictorial","symbol_type":null,"subject":"apple silhouette with bite","techniques":["geometric-construction"],"geometry":["organic","circle"],"industry":"hardware-devices","mood":["premium","minimal"],"n_colors":1,"colors":["#000000"],"primary_family":"mono","aspect_class":"square","shapes":2,"anchors":19,"note":"Iconic single silhouette; bite adds scale cue and memorability","exemplary":true},{"file":"arduino.svg","brand":"arduino","mark_type":"combination","symbol_type":"abstract","subject":"infinity loop with minus and plus","techniques":["infinity-loop","hidden-meaning","negative-space"],"geometry":["circle"],"industry":"hardware-devices","mood":["technical","friendly"],"n_colors":1,"colors":["#00979c"],"primary_family":"cyan","aspect_class":"wide","shapes":13,"anchors":210,"note":"Infinity loop holding minus and plus tells the story simply","exemplary":true},{"file":"astro.svg","brand":"astro","mark_type":"combination","symbol_type":"letterform","subject":"A-shaped rocket with flame above name","techniques":["hidden-meaning","letter-substitution"],"geometry":["triangle"],"industry":"framework-library","mood":["bold","modern"],"n_colors":3,"colors":["#000000","#ff5d01","#ff1639"],"primary_family":"multi","aspect_class":"square","shapes":5,"anchors":124,"note":"Letter A becomes a rocket with one added flame","exemplary":true},{"file":"atlassian.svg","brand":"atlassian","mark_type":"abstract","symbol_type":null,"subject":"two gradient blue mountain peaks","techniques":["gradient"],"geometry":["triangle"],"industry":"productivity-collaboration","mood":["confident","modern"],"n_colors":3,"colors":["#2681ff","#0052cc","#2684ff"],"primary_family":"blue","aspect_class":"square","shapes":3,"anchors":17,"note":"Two gradient peaks, strong simplicity scalable to favicon","exemplary":true},{"file":"auth0-icon.svg","brand":"auth0","mark_type":"abstract","symbol_type":null,"subject":"black shield with star cut out","techniques":["negative-space","mirror-symmetry"],"geometry":["shield","star"],"industry":"security-identity","mood":["secure","bold"],"n_colors":1,"colors":["#000000"],"primary_family":"mono","aspect_class":"square","shapes":2,"anchors":21,"note":"Star carved from shield via negative space, strong at any size","exemplary":true},{"file":"aws.svg","brand":"aws","mark_type":"combination","symbol_type":"abstract","subject":"lowercase aws over smile arrow","techniques":["arrow","hidden-meaning"],"geometry":[],"industry":"cloud-infrastructure","mood":["friendly","corporate"],"n_colors":2,"colors":["#252f3e","#ff9900"],"primary_family":"multi","aspect_class":"wide","shapes":3,"anchors":138,"note":"Smile arrow adds warmth and motion under a plain wordmark","exemplary":true},{"file":"basecamp.svg","brand":"basecamp","mark_type":"pictorial","symbol_type":null,"subject":"green hill inside soft smile shape","techniques":["containment","hidden-meaning"],"geometry":["organic"],"industry":"productivity-collaboration","mood":["friendly","calm"],"n_colors":3,"colors":["#b6deff","#66cc66","#17ad49"],"primary_family":"multi","aspect_class":"square","shapes":4,"anchors":24,"note":"Hill silhouette doubles as a smile inside soft container","exemplary":true},{"file":"bluetooth.svg","brand":"bluetooth","mark_type":"letterform","symbol_type":null,"subject":"bind-rune of H and B in blue","techniques":["hidden-meaning","containment","line-monoline"],"geometry":["organic"],"industry":"hardware-devices","mood":["technical","trustworthy"],"n_colors":1,"colors":["#0060a9"],"primary_family":"blue","aspect_class":"tall","shapes":2,"anchors":26,"note":"Runic initials merged into one glyph: history encoded simply","exemplary":true},{"file":"botanalytics.svg","brand":"botanalytics","mark_type":"abstract","symbol_type":null,"subject":"speech bubble with chart-line top edge","techniques":["speech-bubble","line-monoline","hidden-meaning"],"geometry":["freeform"],"industry":"marketing-analytics","mood":["clever","technical"],"n_colors":1,"colors":["#0385cd"],"primary_family":"blue","aspect_class":"square","shapes":2,"anchors":58,"note":"Speech bubble edge doubles as a chart line: two ideas fused","exemplary":true},{"file":"buck.svg","brand":"buck","mark_type":"pictorial","symbol_type":null,"subject":"geometric monoline deer head and antlers","techniques":["line-monoline","geometric-construction","mirror-symmetry"],"geometry":["freeform"],"industry":"developer-tools","mood":["sharp","technical"],"n_colors":1,"colors":["#4a69a5"],"primary_family":"blue","aspect_class":"square","shapes":3,"anchors":45,"note":"Deer head built from strict geometric monoline strokes","exemplary":true},{"file":"buffer.svg","brand":"buffer","mark_type":"abstract","symbol_type":null,"subject":"three stacked rhombus layers","techniques":["stacked-layers","modular-repetition"],"geometry":["diamond"],"industry":"marketing-analytics","mood":["simple","calm"],"n_colors":1,"colors":["#000000"],"primary_family":"mono","aspect_class":"square","shapes":2,"anchors":45,"note":"Three stacked layers: minimal, memorable, name-literal","exemplary":true},{"file":"cardano-icon.svg","brand":"cardano","mark_type":"abstract","symbol_type":null,"subject":"radial pattern of graduated dots","techniques":["radial-symmetry","modular-repetition"],"geometry":["radial","circle"],"industry":"payments-fintech","mood":["technical","precise"],"n_colors":1,"colors":["#0033ad"],"primary_family":"blue","aspect_class":"square","shapes":2,"anchors":186,"note":"Graduated dot sizes build a radial form through pure repetition","exemplary":true},{"file":"centos-icon.svg","brand":"centos","mark_type":"abstract","symbol_type":null,"subject":"pinwheel of colored squares with arrows","techniques":["radial-symmetry","color-segments","arrow","modular-repetition"],"geometry":["diamond","radial"],"industry":"os-platform","mood":["colorful","structured"],"n_colors":5,"colors":["#932279","#efa724","#262577","#9ccd2a","#ffffff"],"primary_family":"multi","aspect_class":"square","shapes":7,"anchors":136,"note":"Rotated modules and arrows create strict radial symmetry","exemplary":true},{"file":"chrome.svg","brand":"chrome","mark_type":"abstract","symbol_type":null,"subject":"tricolor ring segments around blue core","techniques":["color-segments","radial-symmetry","gradient","dimensional-shading"],"geometry":["circle","radial"],"industry":"os-platform","mood":["vibrant","iconic"],"n_colors":9,"colors":["#ef3f36","#fcd900","#61bc5b","#5ab055","#ffffff","#eaca05","#df3a32","#86bbe5","#1072ba"],"primary_family":"multi","aspect_class":"square","shapes":9,"anchors":44,"note":"Three color segments plus core; strong radial construction.","exemplary":true},{"file":"circleci.svg","brand":"circleci","mark_type":"abstract","symbol_type":null,"subject":"notched ring around a solid dot","techniques":["negative-space","geometric-construction"],"geometry":["circle"],"industry":"developer-tools","mood":["minimal","technical"],"n_colors":1,"colors":["#343434"],"primary_family":"mono","aspect_class":"square","shapes":3,"anchors":22,"note":"Pure circle geometry; one notch creates motion and identity.","exemplary":true},{"file":"clojure.svg","brand":"clojure","mark_type":"letterform","symbol_type":null,"subject":"lambda in two-tone circle","techniques":["negative-space","color-segments","hidden-meaning"],"geometry":["circle"],"industry":"programming-language","mood":["clever","balanced"],"n_colors":5,"colors":["#ffffff","#91dc47","#63b132","#90b4fe","#5881d8"],"primary_family":"multi","aspect_class":"square","shapes":7,"anchors":58,"note":"Lambda emerges from negative space between two colored halves.","exemplary":true},{"file":"codecov.svg","brand":"codecov","mark_type":"pictorial","symbol_type":null,"subject":"umbrella outline in magenta","techniques":["line-monoline","hidden-meaning"],"geometry":["organic"],"industry":"testing-monitoring","mood":["clever","friendly"],"n_colors":1,"colors":["#e0225c"],"primary_family":"red","aspect_class":"square","shapes":2,"anchors":63,"note":"Umbrella as coverage metaphor: one simple, memorable idea.","exemplary":true},{"file":"codepen-icon.svg","brand":"codepen","mark_type":"abstract","symbol_type":null,"subject":"wireframe isometric cube","techniques":["isometric-3d","line-monoline","geometric-construction"],"geometry":["hexagon"],"industry":"developer-tools","mood":["technical","minimal"],"n_colors":1,"colors":["#cccccc"],"primary_family":"mono","aspect_class":"square","shapes":2,"anchors":106,"note":"Cube drawn with pure monoline geometry; works at any size.","exemplary":true},{"file":"codesandbox.svg","brand":"codesandbox","mark_type":"abstract","symbol_type":null,"subject":"isometric cube with cut-out faces","techniques":["isometric-3d","negative-space","geometric-construction"],"geometry":["hexagon"],"industry":"developer-tools","mood":["bold","technical"],"n_colors":1,"colors":["#000000"],"primary_family":"mono","aspect_class":"square","shapes":2,"anchors":28,"note":"Cube built purely from negative-space cuts; bold single-color geometry.","exemplary":true},{"file":"couchbase.svg","brand":"couchbase","mark_type":"pictorial","symbol_type":null,"subject":"couch silhouette in red circle","techniques":["negative-space","containment"],"geometry":["circle"],"industry":"database-data","mood":["bold","simple"],"n_colors":1,"colors":["#ed2226"],"primary_family":"red","aspect_class":"square","shapes":2,"anchors":23,"note":"Couch reduced to one rounded negative shape; direct name reference.","exemplary":true},{"file":"cucumber.svg","brand":"cucumber","mark_type":"pictorial","symbol_type":null,"subject":"cucumber slice as speech bubble","techniques":["speech-bubble","radial-symmetry","hidden-meaning"],"geometry":["circle","radial"],"industry":"testing-monitoring","mood":["fresh","friendly"],"n_colors":2,"colors":["#00a818","#ffffff"],"primary_family":"green","aspect_class":"square","shapes":3,"anchors":58,"note":"Cucumber cross-section doubles as speech bubble for plain-language specs.","exemplary":true},{"file":"dashlane-icon.svg","brand":"dashlane","mark_type":"letterform","symbol_type":null,"subject":"letter D built from skewed bars","techniques":["modular-repetition","negative-space"],"geometry":["grid-modular"],"industry":"security-identity","mood":["secure","structured"],"n_colors":1,"colors":["#10363d"],"primary_family":"cyan","aspect_class":"tall","shapes":2,"anchors":56,"note":"Letter D emerges from repeated bars; strong modular construction.","exemplary":true},{"file":"discord-icon.svg","brand":"discord","mark_type":"mascot","symbol_type":null,"subject":"controller-shaped face with two eyes","techniques":["mirror-symmetry","negative-space"],"geometry":["organic"],"industry":"social-communication","mood":["playful","friendly"],"n_colors":1,"colors":["#5865f2"],"primary_family":"blue","aspect_class":"wide","shapes":2,"anchors":27,"note":"Controller shape doubles as friendly face; minimal features, maximum personality.","exemplary":true},{"file":"docker-icon.svg","brand":"docker","mark_type":"pictorial","symbol_type":null,"subject":"whale carrying stacked containers","techniques":["modular-repetition"],"geometry":["organic","grid-modular"],"industry":"cloud-infrastructure","mood":["friendly","memorable"],"n_colors":1,"colors":["#2396ed"],"primary_family":"blue","aspect_class":"wide","shapes":2,"anchors":62,"note":"Whale carrying containers: literal product metaphor, instantly memorable.","exemplary":true},{"file":"doctrine.svg","brand":"doctrine","mark_type":"abstract","symbol_type":null,"subject":"orange teardrop with arrow cutout","techniques":["arrow","negative-space"],"geometry":["organic"],"industry":"framework-library","mood":["dynamic","warm"],"n_colors":2,"colors":["#fe8439","#ffffff"],"primary_family":"orange","aspect_class":"tall","shapes":3,"anchors":27,"note":"Arrow carved from teardrop via negative space; single bold idea.","exemplary":true},{"file":"dreamhost.svg","brand":"dreamhost","mark_type":"pictorial","symbol_type":null,"subject":"dark crescent moon around blue disc","techniques":["negative-space","overlap-transparency"],"geometry":["circle"],"industry":"hosting-cdn","mood":["calm","dreamy"],"n_colors":2,"colors":["#1f3244","#3e95be"],"primary_family":"blue","aspect_class":"square","shapes":3,"anchors":15,"note":"Two circles make a crescent moon; minimal geometry, clear name link.","exemplary":true},{"file":"dropbox.svg","brand":"dropbox","mark_type":"pictorial","symbol_type":null,"subject":"open box built from blue rhombi","techniques":["modular-repetition","isometric-3d"],"geometry":["diamond","grid-modular"],"industry":"productivity-collaboration","mood":["simple","trustworthy"],"n_colors":1,"colors":["#0061ff"],"primary_family":"blue","aspect_class":"square","shapes":6,"anchors":25,"note":"Five rhombi form an open box; modular and instantly legible.","exemplary":true},{"file":"ello.svg","brand":"ello","mark_type":"pictorial","symbol_type":null,"subject":"white smile curve in black disc","techniques":["negative-space","containment"],"geometry":["circle"],"industry":"social-communication","mood":["minimal","friendly"],"n_colors":1,"colors":["#000000"],"primary_family":"mono","aspect_class":"square","shapes":2,"anchors":14,"note":"A single smile arc in a circle; radical reduction of a face.","exemplary":true},{"file":"elm.svg","brand":"elm","mark_type":"abstract","symbol_type":null,"subject":"tangram pieces forming a square","techniques":["geometric-construction","color-segments","modular-repetition"],"geometry":["square","triangle","grid-modular"],"industry":"programming-language","mood":["playful","structured"],"n_colors":4,"colors":["#5fb4cb","#eea400","#596277","#8cd636"],"primary_family":"multi","aspect_class":"square","shapes":8,"anchors":30,"note":"Tangram pieces tile a perfect square; exemplary geometric construction.","exemplary":true},{"file":"esdoc.svg","brand":"esdoc","mark_type":"mascot","symbol_type":null,"subject":"owl face cut into red disc","techniques":["negative-space","containment"],"geometry":["circle"],"industry":"developer-tools","mood":["wise","friendly"],"n_colors":2,"colors":["#e55151","#ffffff"],"primary_family":"red","aspect_class":"square","shapes":3,"anchors":53,"note":"Owl face formed entirely by negative space in a disc.","exemplary":true},{"file":"ethereum.svg","brand":"ethereum","mark_type":"abstract","symbol_type":null,"subject":"faceted grey octahedron","techniques":["dimensional-shading","mirror-symmetry","isometric-3d"],"geometry":["diamond"],"industry":"payments-fintech","mood":["solid","iconic"],"n_colors":5,"colors":["#343434","#8c8c8c","#3c3c3b","#141414","#393939"],"primary_family":"mono","aspect_class":"tall","shapes":7,"anchors":29,"note":"Faceted octahedron from flat tones; iconic, symmetrical, scalable.","exemplary":true},{"file":"fastly.svg","brand":"fastly","mark_type":"wordmark","symbol_type":null,"subject":"name with stopwatch replacing a","techniques":["letter-substitution","hidden-meaning"],"geometry":[],"industry":"hosting-cdn","mood":["fast","bold"],"n_colors":1,"colors":["#d52f2f"],"primary_family":"red","aspect_class":"horizontal","shapes":2,"anchors":130,"note":"Stopwatch folded into a letter conveys speed without extra symbol.","exemplary":true},{"file":"fedora.svg","brand":"fedora","mark_type":"letterform","symbol_type":null,"subject":"infinity f in speech-bubble disc","techniques":["infinity-loop","speech-bubble","negative-space","hidden-meaning"],"geometry":["circle"],"industry":"os-platform","mood":["friendly","open"],"n_colors":3,"colors":["#294172","#3c6eb4","#ffffff"],"primary_family":"blue","aspect_class":"square","shapes":4,"anchors":61,"note":"Letter f, infinity loop and speech bubble fused in one mark.","exemplary":true},{"file":"figma.svg","brand":"figma","mark_type":"abstract","symbol_type":null,"subject":"five colored circles and half-rounds","techniques":["color-segments","modular-repetition","geometric-construction"],"geometry":["grid-modular","circle"],"industry":"design-creative","mood":["playful","creative"],"n_colors":5,"colors":["#0acf83","#a259ff","#f24e1e","#ff7262","#1abcfe"],"primary_family":"multi","aspect_class":"tall","shapes":6,"anchors":29,"note":"Modular circle and half-round units; each color a separate building block.","exemplary":true},{"file":"flutter.svg","brand":"flutter","mark_type":"abstract","symbol_type":null,"subject":"layered blue bars forming chevron","techniques":["overlap-transparency","dimensional-shading","geometric-construction"],"geometry":["triangle","freeform"],"industry":"framework-library","mood":["fast","modern"],"n_colors":3,"colors":["#47c5fb","#00569e","#00b5f8"],"primary_family":"blue","aspect_class":"square","shapes":6,"anchors":25,"note":"Few angled bars suggest F and motion; clean layered geometry.","exemplary":true},{"file":"framer.svg","brand":"framer","mark_type":"abstract","symbol_type":null,"subject":"F-like shape from triangles and squares","techniques":["geometric-construction","negative-space"],"geometry":["square","triangle","grid-modular"],"industry":"design-creative","mood":["bold","minimal"],"n_colors":1,"colors":["#000000"],"primary_family":"mono","aspect_class":"tall","shapes":2,"anchors":12,"note":"Squares and triangles tessellate into an F; rigorous modular geometry.","exemplary":true},{"file":"gatsby.svg","brand":"gatsby","mark_type":"letterform","symbol_type":null,"subject":"G with diagonal cut in purple disc","techniques":["negative-space","geometric-construction"],"geometry":["circle"],"industry":"framework-library","mood":["modern","confident"],"n_colors":1,"colors":["#744c9e"],"primary_family":"purple","aspect_class":"square","shapes":2,"anchors":24,"note":"Letter G built from circle and diagonal negative-space cut.","exemplary":true},{"file":"giantswarm.svg","brand":"giantswarm","mark_type":"mascot","symbol_type":null,"subject":"ant head with terminal-prompt eyes","techniques":["gradient","hidden-meaning","mirror-symmetry"],"geometry":["organic"],"industry":"cloud-infrastructure","mood":["playful","technical"],"n_colors":4,"colors":["#ffffff","#e54d42","#e14760","#fa8816"],"primary_family":"multi","aspect_class":"square","shapes":6,"anchors":57,"note":"Terminal glyphs as eyes merge character with developer meaning.","exemplary":true},{"file":"git-icon.svg","brand":"git","mark_type":"abstract","symbol_type":null,"subject":"branch graph nodes in rotated square","techniques":["negative-space","containment"],"geometry":["diamond","rounded-square"],"industry":"developer-tools","mood":["technical","bold"],"n_colors":1,"colors":["#de4c36"],"primary_family":"red","aspect_class":"square","shapes":2,"anchors":29,"note":"Single memorable idea: version branch diagram in simple diamond.","exemplary":true},{"file":"github-icon.svg","brand":"github","mark_type":"mascot","symbol_type":null,"subject":"octocat silhouette in circle","techniques":["negative-space","containment"],"geometry":["circle"],"industry":"developer-tools","mood":["iconic","bold"],"n_colors":1,"colors":["#161614"],"primary_family":"mono","aspect_class":"square","shapes":2,"anchors":61,"note":"Strong silhouette carved by negative space inside a circle.","exemplary":true},{"file":"gitlab.svg","brand":"gitlab","mark_type":"pictorial","symbol_type":null,"subject":"geometric tanuki head from triangles","techniques":["color-segments","geometric-construction","mirror-symmetry"],"geometry":["triangle"],"industry":"developer-tools","mood":["bold","warm"],"n_colors":3,"colors":["#e24329","#fc6d26","#fca326"],"primary_family":"multi","aspect_class":"square","shapes":8,"anchors":32,"note":"Animal head built purely from faceted triangles.","exemplary":true},{"file":"gnome-icon.svg","brand":"gnome","mark_type":"pictorial","symbol_type":null,"subject":"footprint whose sole forms a G","techniques":["hidden-meaning"],"geometry":["organic"],"industry":"os-platform","mood":["friendly","bold"],"n_colors":1,"colors":["#000000"],"primary_family":"mono","aspect_class":"square","shapes":2,"anchors":19,"note":"Footprint doubles as letter G; clever dual reading.","exemplary":true},{"file":"gnu-net.svg","brand":"gnu-net","mark_type":"combination","symbol_type":"pictorial","subject":"gnu horns drawn as network graph","techniques":["line-monoline","hidden-meaning"],"geometry":["freeform"],"industry":"open-source-community","mood":["technical","light"],"n_colors":3,"colors":["#000000","#666666","#3498db"],"primary_family":"blue","aspect_class":"square","shapes":5,"anchors":585,"note":"Network graph drawn as gnu horns merges subject and name.","exemplary":true},{"file":"go.svg","brand":"go","mark_type":"wordmark","symbol_type":null,"subject":"italic GO with speed lines","techniques":["motion-lines"],"geometry":[],"industry":"programming-language","mood":["fast","bold"],"n_colors":1,"colors":["#00acd7"],"primary_family":"cyan","aspect_class":"horizontal","shapes":2,"anchors":74,"note":"Italic custom letters plus speed lines express speed with minimal means.","exemplary":true},{"file":"google-icon.svg","brand":"google","mark_type":"letterform","symbol_type":null,"subject":"four-color G","techniques":["color-segments","geometric-construction"],"geometry":["circle"],"industry":"other","mood":["iconic","friendly"],"n_colors":4,"colors":["#4285f4","#34a853","#fbbc05","#eb4335"],"primary_family":"multi","aspect_class":"square","shapes":5,"anchors":35,"note":"Geometric G with clean color segmentation; scales well.","exemplary":true},{"file":"google-photos.svg","brand":"google-photos","mark_type":"abstract","symbol_type":null,"subject":"pinwheel of four half-circles","techniques":["radial-symmetry","color-segments","geometric-construction"],"geometry":["radial","circle"],"industry":"media-entertainment","mood":["playful","vibrant"],"n_colors":4,"colors":["#fbbb05","#e94335","#4285f4","#0f9d58"],"primary_family":"multi","aspect_class":"square","shapes":5,"anchors":24,"note":"Pinwheel from four identical half-circles; pure geometric construction.","exemplary":true},{"file":"graphql.svg","brand":"graphql","mark_type":"abstract","symbol_type":null,"subject":"node hexagon with inscribed triangle","techniques":["line-monoline","radial-symmetry","geometric-construction"],"geometry":["hexagon","triangle"],"industry":"programming-language","mood":["technical","precise"],"n_colors":1,"colors":["#e535ab"],"primary_family":"pink","aspect_class":"square","shapes":2,"anchors":65,"note":"Graph nodes and edges as perfect geometric construction.","exemplary":true},{"file":"handlebars.svg","brand":"handlebars","mark_type":"pictorial","symbol_type":null,"subject":"handlebar mustache","techniques":["mirror-symmetry","hidden-meaning"],"geometry":["organic"],"industry":"framework-library","mood":["witty","simple"],"n_colors":1,"colors":["#423426"],"primary_family":"orange","aspect_class":"horizontal","shapes":2,"anchors":39,"note":"Direct visual pun on the name; single memorable shape.","exemplary":true},{"file":"haskell-icon.svg","brand":"haskell","mark_type":"abstract","symbol_type":null,"subject":"chevron, lambda and equals operator","techniques":["hidden-meaning","geometric-construction","color-segments"],"geometry":["triangle"],"industry":"programming-language","mood":["technical","precise"],"n_colors":3,"colors":["#453a62","#5e5086","#8f4e8b"],"primary_family":"multi","aspect_class":"wide","shapes":4,"anchors":27,"note":"Encodes the bind operator and lambda in one geometric mark.","exemplary":true},{"file":"houndci.svg","brand":"houndci","mark_type":"pictorial","symbol_type":null,"subject":"dog head profile cut into square","techniques":["negative-space","containment"],"geometry":["square"],"industry":"developer-tools","mood":["clever","calm"],"n_colors":1,"colors":["#a873d1"],"primary_family":"purple","aspect_class":"square","shapes":2,"anchors":18,"note":"Dog profile formed purely by negative space in square.","exemplary":true},{"file":"hubspot.svg","brand":"hubspot","mark_type":"wordmark","symbol_type":null,"subject":"name with sprocket replacing o","techniques":["letter-substitution"],"geometry":[],"industry":"marketing-analytics","mood":["friendly","approachable"],"n_colors":2,"colors":["#45535e","#f8761f"],"primary_family":"multi","aspect_class":"horizontal","shapes":8,"anchors":133,"note":"Textbook letter substitution: sprocket node graph as the o.","exemplary":true},{"file":"ibm.svg","brand":"ibm","mark_type":"lettermark","symbol_type":null,"subject":"striped IBM letters","techniques":["modular-repetition","motion-lines"],"geometry":["grid-modular"],"industry":"hardware-devices","mood":["corporate","iconic"],"n_colors":1,"colors":["#000000"],"primary_family":"mono","aspect_class":"wide","shapes":2,"anchors":193,"note":"Horizontal stripes unify heavy slab letters; timeless lettermark.","exemplary":true},{"file":"instagram-icon.svg","brand":"instagram","mark_type":"pictorial","symbol_type":null,"subject":"camera outline glyph","techniques":["line-monoline","geometric-construction"],"geometry":["rounded-square","circle"],"industry":"social-communication","mood":["simple","friendly"],"n_colors":1,"colors":["#0a0a08"],"primary_family":"mono","aspect_class":"square","shapes":2,"anchors":65,"note":"Camera reduced to three primitives; strong monoline glyph.","exemplary":true},{"file":"intercom-icon.svg","brand":"intercom","mark_type":"abstract","symbol_type":null,"subject":"vertical bars forming smiling face","techniques":["hidden-meaning","containment","modular-repetition"],"geometry":["rounded-square"],"industry":"social-communication","mood":["friendly","simple"],"n_colors":1,"colors":["#000000"],"primary_family":"mono","aspect_class":"square","shapes":2,"anchors":92,"note":"Plain bars read as a smiling face; simple dual meaning.","exemplary":true},{"file":"jupyter.svg","brand":"jupyter","mark_type":"emblem","symbol_type":null,"subject":"name between orange orbit arcs with moons","techniques":["hidden-meaning","containment"],"geometry":["circle"],"industry":"developer-tools","mood":["academic","warm"],"n_colors":5,"colors":["#4e4e4e","#767677","#f37726","#9e9e9e","#616262"],"primary_family":"orange","aspect_class":"square","shapes":7,"anchors":182,"note":"Orbit arcs and moons evoke Jupiter while framing the name.","exemplary":true},{"file":"khan_academy-icon.svg","brand":"khan_academy","mark_type":"pictorial","symbol_type":null,"subject":"sprout doubling as person in hexagon","techniques":["negative-space","hidden-meaning","containment"],"geometry":["hexagon"],"industry":"education","mood":["hopeful","friendly"],"n_colors":2,"colors":["#14bf96","#ffffff"],"primary_family":"cyan","aspect_class":"square","shapes":4,"anchors":30,"note":"Leaf sprout reads as a person; negative space dual image.","exemplary":true},{"file":"kissmetrics.svg","brand":"kissmetrics","mark_type":"pictorial","symbol_type":null,"subject":"heart containing bar chart","techniques":["negative-space","hidden-meaning","containment"],"geometry":["organic"],"industry":"marketing-analytics","mood":["friendly","clear"],"n_colors":1,"colors":["#4551ff"],"primary_family":"blue","aspect_class":"square","shapes":2,"anchors":33,"note":"Merges heart and bar chart into one simple silhouette.","exemplary":true},{"file":"kotlin-icon.svg","brand":"kotlin","mark_type":"letterform","symbol_type":null,"subject":"gradient square with triangular notch K","techniques":["gradient","negative-space","geometric-construction"],"geometry":["square","triangle"],"industry":"programming-language","mood":["modern","bold"],"n_colors":3,"colors":["#e44857","#c711e1","#7f52ff"],"primary_family":"multi","aspect_class":"square","shapes":2,"anchors":6,"note":"K implied by one triangular cut; extreme geometric economy.","exemplary":true},{"file":"kubernetes.svg","brand":"kubernetes","mark_type":"pictorial","symbol_type":null,"subject":"ship wheel in blue heptagon","techniques":["radial-symmetry","containment","hidden-meaning"],"geometry":["radial","freeform"],"industry":"cloud-infrastructure","mood":["technical","iconic"],"n_colors":2,"colors":["#326de6","#ffffff"],"primary_family":"blue","aspect_class":"square","shapes":4,"anchors":268,"note":"Helm metaphor for orchestration; clean radial construction.","exemplary":true},{"file":"laravel.svg","brand":"laravel","mark_type":"letterform","symbol_type":null,"subject":"isometric outlined cubes forming L","techniques":["isometric-3d","line-monoline","geometric-construction"],"geometry":["square"],"industry":"framework-library","mood":["technical","bold"],"n_colors":1,"colors":["#ff2d20"],"primary_family":"red","aspect_class":"square","shapes":2,"anchors":123,"note":"Monoline isometric construction builds letter L from cubes.","exemplary":true},{"file":"lit-icon.svg","brand":"lit","mark_type":"abstract","symbol_type":null,"subject":"angular flame from stacked parallelograms","techniques":["overlap-transparency","color-segments","geometric-construction","hidden-meaning"],"geometry":["triangle"],"industry":"framework-library","mood":["energetic","modern"],"n_colors":4,"colors":["#00e8ff","#283198","#324fff","#00ffff"],"primary_family":"multi","aspect_class":"square","shapes":5,"anchors":38,"note":"Flame built from overlapping geometric facets; clever 'lit' pun.","exemplary":true},{"file":"loader.svg","brand":"loader","mark_type":"pictorial","symbol_type":null,"subject":"kettlebell with L cut into it","techniques":["negative-space","hidden-meaning","letter-substitution"],"geometry":["triangle"],"industry":"testing-monitoring","mood":["strong","clever"],"n_colors":1,"colors":["#497bbb"],"primary_family":"blue","aspect_class":"square","shapes":5,"anchors":37,"note":"Kettlebell weight equals load testing; L carved in negative space.","exemplary":true},{"file":"logstash.svg","brand":"logstash","mark_type":"letterform","symbol_type":null,"subject":"geometric L from half-round and square","techniques":["geometric-construction","color-segments"],"geometry":["square"],"industry":"database-data","mood":["bold","modern"],"n_colors":3,"colors":["#fec514","#343741","#00bfb3"],"primary_family":"multi","aspect_class":"square","shapes":4,"anchors":16,"note":"Letter L composed from simple colored geometric primitives.","exemplary":true},{"file":"lua.svg","brand":"lua","mark_type":"emblem","symbol_type":null,"subject":"moon orbiting planet with Lua text","techniques":["negative-space","hidden-meaning","containment"],"geometry":["circle"],"industry":"programming-language","mood":["calm","clever"],"n_colors":3,"colors":["#00007d","#ffffff","#929292"],"primary_family":"blue","aspect_class":"square","shapes":8,"anchors":249,"note":"Lua means moon; orbit and crescent cut conveyed simply.","exemplary":true},{"file":"mailgun-icon.svg","brand":"mailgun","mark_type":"pictorial","symbol_type":null,"subject":"at sign shaped like bullseye target","techniques":["line-monoline","hidden-meaning"],"geometry":["circle"],"industry":"developer-tools","mood":["bold","direct"],"n_colors":1,"colors":["#c02428"],"primary_family":"red","aspect_class":"square","shapes":2,"anchors":35,"note":"@ sign merged with bullseye target; email plus precision.","exemplary":true},{"file":"manjaro.svg","brand":"manjaro","mark_type":"letterform","symbol_type":null,"subject":"green blocks forming abstract m","techniques":["negative-space","geometric-construction"],"geometry":["square"],"industry":"os-platform","mood":["minimal","solid"],"n_colors":1,"colors":["#35bf5c"],"primary_family":"green","aspect_class":"square","shapes":2,"anchors":17,"note":"Pure rectangles and gaps build an m; extreme reduction.","exemplary":true},{"file":"markdown.svg","brand":"markdown","mark_type":"emblem","symbol_type":null,"subject":"M and down arrow in rounded frame","techniques":["containment","arrow","letter-substitution"],"geometry":["rounded-square"],"industry":"programming-language","mood":["functional","minimal"],"n_colors":1,"colors":["#000000"],"primary_family":"mono","aspect_class":"wide","shapes":2,"anchors":39,"note":"M plus down-arrow spells 'markdown' with pure simplicity.","exemplary":true},{"file":"mastercard.svg","brand":"mastercard","mark_type":"combination","symbol_type":"abstract","subject":"overlapping red and yellow circles","techniques":["overlap-transparency","mirror-symmetry"],"geometry":["circle"],"industry":"payments-fintech","mood":["trustworthy","warm"],"n_colors":4,"colors":["#000000","#ff5f00","#eb001b","#f79e1b"],"primary_family":"multi","aspect_class":"wide","shapes":5,"anchors":168,"note":"Two overlapping circles: iconic, reducible, color-driven identity.","exemplary":true},{"file":"medium-icon.svg","brand":"medium","mark_type":"abstract","symbol_type":null,"subject":"circle and two ellipses in sequence","techniques":["geometric-construction","modular-repetition"],"geometry":["circle"],"industry":"media-entertainment","mood":["minimal","editorial"],"n_colors":1,"colors":["#000000"],"primary_family":"mono","aspect_class":"wide","shapes":2,"anchors":16,"note":"Three pure ellipses; radical geometric reduction with rhythm.","exemplary":true},{"file":"mesos.svg","brand":"mesos","mark_type":"letterform","symbol_type":null,"subject":"M assembled from cyan triangles","techniques":["modular-repetition","geometric-construction","negative-space"],"geometry":["triangle","grid-modular"],"industry":"cloud-infrastructure","mood":["structured","modern"],"n_colors":2,"colors":["#ffffff","#00aede"],"primary_family":"cyan","aspect_class":"square","shapes":25,"anchors":96,"note":"M assembled from repeated triangles; modular construction lesson.","exemplary":true},{"file":"metabase.svg","brand":"metabase","mark_type":"letterform","symbol_type":null,"subject":"dot grid with darker dots forming M","techniques":["modular-repetition","pixel","hidden-meaning"],"geometry":["grid-modular","circle"],"industry":"marketing-analytics","mood":["analytical","friendly"],"n_colors":1,"colors":["#509ee3"],"primary_family":"blue","aspect_class":"tall","shapes":23,"anchors":110,"note":"Letter M emerges from a uniform dot grid via tone only.","exemplary":true},{"file":"microsoft.svg","brand":"microsoft","mark_type":"combination","symbol_type":"abstract","subject":"four colored squares in grid","techniques":["color-segments","modular-repetition"],"geometry":["square","grid-modular"],"industry":"os-platform","mood":["trustworthy","balanced"],"n_colors":5,"colors":["#706d6e","#f1511b","#80cc28","#00adef","#fbbc09"],"primary_family":"multi","aspect_class":"extra-wide","shapes":6,"anchors":199,"note":"Four colored squares; maximal simplicity with a clear system.","exemplary":true},{"file":"mobx.svg","brand":"mobx","mark_type":"letterform","symbol_type":null,"subject":"brackets and v forming M in orange tile","techniques":["bracket-code","letter-substitution","containment"],"geometry":["rounded-square"],"industry":"framework-library","mood":["technical","clever"],"n_colors":5,"colors":["#ea6618","#d65813","#e05e11","#de5c16","#ffffff"],"primary_family":"orange","aspect_class":"square","shapes":6,"anchors":58,"note":"]v[ reads as M; code brackets double as letter strokes.","exemplary":true},{"file":"mozilla.svg","brand":"mozilla","mark_type":"emblem","symbol_type":null,"subject":"moz://a in black box","techniques":["letter-substitution","containment","hidden-meaning"],"geometry":["square"],"industry":"open-source-community","mood":["bold","witty"],"n_colors":1,"colors":["#000000"],"primary_family":"mono","aspect_class":"horizontal","shapes":2,"anchors":106,"note":"URL syntax :// substitutes letters; clever, ownable type idea.","exemplary":true},{"file":"nextjs.svg","brand":"nextjs","mark_type":"wordmark","symbol_type":null,"subject":"thin NEXT with extended X stroke","techniques":["ligature","geometric-construction"],"geometry":[],"industry":"framework-library","mood":["minimal","sharp"],"n_colors":1,"colors":["#000000"],"primary_family":"mono","aspect_class":"wide","shapes":2,"anchors":74,"note":"Hairline custom letters with an extended X stroke; distinctive type customisation.","exemplary":true},{"file":"nodemon.svg","brand":"nodemon","mark_type":"letterform","symbol_type":null,"subject":"horned demon n in green hexagon","techniques":["hidden-meaning","containment"],"geometry":["hexagon"],"industry":"developer-tools","mood":["playful","mischievous"],"n_colors":2,"colors":["#76d04b","#4f4d3f"],"primary_family":"green","aspect_class":"square","shapes":3,"anchors":46,"note":"Two horns turn an n into a demon; one witty idea.","exemplary":true},{"file":"npm-icon.svg","brand":"npm","mark_type":"letterform","symbol_type":null,"subject":"white n in red square","techniques":["negative-space","containment","geometric-construction"],"geometry":["square"],"industry":"developer-tools","mood":["bold","utilitarian"],"n_colors":2,"colors":["#c12127","#ffffff"],"primary_family":"red","aspect_class":"square","shapes":3,"anchors":14,"note":"n carved from a solid square; pure negative-space simplicity.","exemplary":true},{"file":"openai-icon.svg","brand":"openai","mark_type":"abstract","symbol_type":null,"subject":"hexagonal knot of interlocking strokes","techniques":["radial-symmetry","modular-repetition","line-monoline","impossible-figure"],"geometry":["hexagon","radial"],"industry":"ai-ml","mood":["intelligent","balanced"],"n_colors":1,"colors":["#000000"],"primary_family":"mono","aspect_class":"square","shapes":2,"anchors":80,"note":"One rounded module rotated six times forms an interlaced knot.","exemplary":true},{"file":"openframeworks.svg","brand":"openframeworks","mark_type":"lettermark","symbol_type":null,"subject":"solid circle and blocky F","techniques":["geometric-construction"],"geometry":["circle","square"],"industry":"framework-library","mood":["bold","graphic"],"n_colors":1,"colors":["#000000"],"primary_family":"mono","aspect_class":"wide","shapes":2,"anchors":19,"note":"O and F from primitive circle and blocks; bold geometric reduction.","exemplary":true},{"file":"opensource.svg","brand":"opensource","mark_type":"abstract","symbol_type":null,"subject":"green ring with keyhole opening","techniques":["negative-space","hidden-meaning"],"geometry":["circle"],"industry":"open-source-community","mood":["open","trustworthy"],"n_colors":2,"colors":["#3da639","#1d531d"],"primary_family":"green","aspect_class":"square","shapes":4,"anchors":98,"note":"Keyhole notch opens the ring; open-source idea in one gesture.","exemplary":true},{"file":"oshw.svg","brand":"oshw","mark_type":"combination","symbol_type":"pictorial","subject":"gear with keyhole notch","techniques":["negative-space","hidden-meaning","radial-symmetry"],"geometry":["circle","radial"],"industry":"hardware-devices","mood":["open","technical"],"n_colors":1,"colors":["#0099b0"],"primary_family":"cyan","aspect_class":"square","shapes":19,"anchors":344,"note":"Gear with keyhole notch fuses hardware and openness.","exemplary":true},{"file":"pagekit.svg","brand":"pagekit","mark_type":"letterform","symbol_type":null,"subject":"square frame with notch forming P","techniques":["negative-space","line-monoline","geometric-construction"],"geometry":["square"],"industry":"developer-tools","mood":["minimal","bold"],"n_colors":1,"colors":["#212121"],"primary_family":"mono","aspect_class":"square","shapes":2,"anchors":13,"note":"A single square outline with one notch reads as P.","exemplary":true},{"file":"patreon.svg","brand":"patreon","mark_type":"letterform","symbol_type":null,"subject":"circle beside vertical bar forming P","techniques":["geometric-construction","negative-space"],"geometry":["circle"],"industry":"payments-fintech","mood":["bold","minimal"],"n_colors":1,"colors":["#ff424d"],"primary_family":"red","aspect_class":"square","shapes":2,"anchors":10,"note":"P reduced to a bar and a circle; simplest possible construction.","exemplary":true},{"file":"pinterest.svg","brand":"pinterest","mark_type":"letterform","symbol_type":null,"subject":"P shaped like a pin in red circle","techniques":["negative-space","containment","hidden-meaning"],"geometry":["circle"],"industry":"social-communication","mood":["bold","friendly"],"n_colors":1,"colors":["#cb1f27"],"primary_family":"red","aspect_class":"square","shapes":2,"anchors":27,"note":"P letter doubles as a map pin; subtle hidden meaning.","exemplary":true},{"file":"playwright.svg","brand":"playwright","mark_type":"pictorial","symbol_type":null,"subject":"red and green theater masks","techniques":["overlap-transparency","hidden-meaning"],"geometry":["organic"],"industry":"testing-monitoring","mood":["dramatic","playful"],"n_colors":6,"colors":["#2d4552","#e2574c","#2ead33","#d65348","#1d8d22","#c04b41"],"primary_family":"multi","aspect_class":"wide","shapes":8,"anchors":138,"note":"Theater masks literalize the name; memorable dual-mask idea.","exemplary":true},{"file":"precursor.svg","brand":"precursor","mark_type":"letterform","symbol_type":null,"subject":"P built from open arc and bar","techniques":["geometric-construction","negative-space"],"geometry":["circle"],"industry":"design-creative","mood":["minimal","bold"],"n_colors":1,"colors":["#333333"],"primary_family":"mono","aspect_class":"square","shapes":2,"anchors":16,"note":"P constructed from open arc and bar, pure geometry","exemplary":true},{"file":"prettier.svg","brand":"prettier","mark_type":"abstract","symbol_type":null,"subject":"rows of colored lines like formatted code","techniques":["modular-repetition","color-segments","hidden-meaning"],"geometry":["grid-modular"],"industry":"developer-tools","mood":["orderly","clean"],"n_colors":5,"colors":["#56b3b4","#ea5e5e","#bf85bf","#f7ba3e","#d0d4d8"],"primary_family":"multi","aspect_class":"square","shapes":42,"anchors":369,"note":"Directly visualises tidy formatted code lines","exemplary":true},{"file":"prisma.svg","brand":"prisma","mark_type":"abstract","symbol_type":null,"subject":"prism triangle with inner facet","techniques":["negative-space","isometric-3d"],"geometry":["triangle"],"industry":"database-data","mood":["sharp","minimal"],"n_colors":1,"colors":["#000000"],"primary_family":"mono","aspect_class":"square","shapes":2,"anchors":21,"note":"Single-stroke prism, strong simple silhouette","exemplary":true},{"file":"processwire.svg","brand":"processwire","mark_type":"letterform","symbol_type":null,"subject":"P drawn as continuous spiral stroke","techniques":["line-monoline"],"geometry":["circle"],"industry":"developer-tools","mood":["friendly","fluid"],"n_colors":1,"colors":["#eb1d61"],"primary_family":"red","aspect_class":"square","shapes":2,"anchors":63,"note":"P drawn in one continuous stroke, very economical","exemplary":true},{"file":"python.svg","brand":"python","mark_type":"pictorial","symbol_type":null,"subject":"two interlocking snakes, blue and yellow","techniques":["radial-symmetry","color-segments","negative-space"],"geometry":["organic"],"industry":"programming-language","mood":["friendly","balanced"],"n_colors":4,"colors":["#387eb8","#366994","#ffe052","#ffc331"],"primary_family":"multi","aspect_class":"square","shapes":3,"anchors":40,"note":"Rotational symmetry of two snakes, memorable and simple","exemplary":true},{"file":"rabbitmq-icon.svg","brand":"rabbitmq","mark_type":"abstract","symbol_type":null,"subject":"blocky rabbit-ear silhouette with square hole","techniques":["negative-space","hidden-meaning","geometric-construction"],"geometry":["square","grid-modular"],"industry":"cloud-infrastructure","mood":["bold","simple"],"n_colors":1,"colors":["#ff6600"],"primary_family":"orange","aspect_class":"square","shapes":2,"anchors":44,"note":"Rabbit reduced to rectangles, strong geometric abstraction","exemplary":true},{"file":"ramda.svg","brand":"ramda","mark_type":"letterform","symbol_type":null,"subject":"lambda shaped into ram head with horn","techniques":["hidden-meaning","letter-substitution","negative-space"],"geometry":["organic"],"industry":"framework-library","mood":["clever","bold"],"n_colors":1,"colors":["#11100e"],"primary_family":"mono","aspect_class":"square","shapes":2,"anchors":75,"note":"Lambda doubles as ram: name pun made visual","exemplary":true},{"file":"react.svg","brand":"react","mark_type":"pictorial","symbol_type":null,"subject":"atom with three elliptical orbits","techniques":["radial-symmetry","line-monoline","geometric-construction"],"geometry":["radial","circle"],"industry":"framework-library","mood":["technical","iconic"],"n_colors":1,"colors":["#00d8ff"],"primary_family":"cyan","aspect_class":"square","shapes":2,"anchors":123,"note":"Iconic radial construction, works as single-color line mark","exemplary":true},{"file":"redhat-icon.svg","brand":"redhat","mark_type":"pictorial","symbol_type":null,"subject":"red fedora with black band","techniques":[],"geometry":["organic"],"industry":"os-platform","mood":["confident","iconic"],"n_colors":2,"colors":["#ee0000","#000000"],"primary_family":"red","aspect_class":"wide","shapes":3,"anchors":33,"note":"Single object, flat, instantly recognisable silhouette","exemplary":true},{"file":"rescript-icon.svg","brand":"rescript","mark_type":"letterform","symbol_type":null,"subject":"r from bar and dot in red square","techniques":["containment","geometric-construction"],"geometry":["rounded-square"],"industry":"programming-language","mood":["simple","bold"],"n_colors":1,"colors":["#d44140"],"primary_family":"red","aspect_class":"square","shapes":2,"anchors":37,"note":"Letter r reduced to a bar and a dot","exemplary":true},{"file":"rocky-linux-icon.svg","brand":"rocky-linux","mark_type":"abstract","symbol_type":null,"subject":"green circle cut by mountain chevron","techniques":["negative-space","hidden-meaning"],"geometry":["circle"],"industry":"os-platform","mood":["clean","confident"],"n_colors":1,"colors":["#10b981"],"primary_family":"green","aspect_class":"square","shapes":2,"anchors":13,"note":"Mountain peak carved from circle with one cut","exemplary":true},{"file":"sketch.svg","brand":"sketch","mark_type":"pictorial","symbol_type":null,"subject":"faceted yellow-orange diamond gem","techniques":["dimensional-shading","color-segments","geometric-construction"],"geometry":["diamond"],"industry":"design-creative","mood":["precious","bright"],"n_colors":5,"colors":["#fdb300","#eb6c00","#fdad00","#fdd231","#feeeb7"],"primary_family":"multi","aspect_class":"square","shapes":10,"anchors":39,"note":"Clean faceted construction, shading by flat color only","exemplary":true},{"file":"slack-icon.svg","brand":"slack","mark_type":"abstract","symbol_type":null,"subject":"four-color rounded bars forming hash pinwheel","techniques":["modular-repetition","radial-symmetry","color-segments","hidden-meaning"],"geometry":["radial","rounded-square"],"industry":"productivity-collaboration","mood":["friendly","colorful"],"n_colors":4,"colors":["#e01e5a","#36c5f0","#2eb67d","#ecb22e"],"primary_family":"multi","aspect_class":"square","shapes":5,"anchors":52,"note":"Modular pieces form hashtag and pinwheel","exemplary":true},{"file":"snowpack.svg","brand":"snowpack","mark_type":"pictorial","symbol_type":null,"subject":"black mountain with snow-cap cutout","techniques":["negative-space"],"geometry":["triangle"],"industry":"developer-tools","mood":["bold","minimal"],"n_colors":1,"colors":["#000000"],"primary_family":"mono","aspect_class":"square","shapes":2,"anchors":16,"note":"Mountain and snow cap from one triangle and one cut","exemplary":true},{"file":"socket.io.svg","brand":"socket.io","mark_type":"pictorial","symbol_type":null,"subject":"lightning bolt inside black ring","techniques":["containment","line-monoline"],"geometry":["circle"],"industry":"framework-library","mood":["fast","minimal"],"n_colors":2,"colors":["#010101","#ffffff"],"primary_family":"mono","aspect_class":"square","shapes":4,"anchors":20,"note":"Bolt in ring: simple, scalable, single-color","exemplary":true},{"file":"soundcloud.svg","brand":"soundcloud","mark_type":"combination","symbol_type":"pictorial","subject":"waveform-bar cloud above SOUNDCLOUD","techniques":["gradient","modular-repetition","hidden-meaning"],"geometry":["organic"],"industry":"media-entertainment","mood":["warm","energetic"],"n_colors":4,"colors":["#f04923","#f6871f","#f57e20","#f36621"],"primary_family":"multi","aspect_class":"wide","shapes":16,"anchors":255,"note":"Cloud built from sound bars fuses both halves of name","exemplary":true},{"file":"sparkpost.svg","brand":"sparkpost","mark_type":"wordmark","symbol_type":null,"subject":"SPARKPOST with flame replacing O","techniques":["letter-substitution"],"geometry":[],"industry":"marketing-analytics","mood":["energetic","technical"],"n_colors":2,"colors":["#55555a","#fa6423"],"primary_family":"orange","aspect_class":"horizontal","shapes":3,"anchors":137,"note":"Flame-for-O substitution adds one memorable accent","exemplary":true},{"file":"spidermonkey-icon.svg","brand":"spidermonkey","mark_type":"pictorial","symbol_type":null,"subject":"black monkey silhouette forming an S","techniques":["hidden-meaning","letter-substitution"],"geometry":["organic"],"industry":"developer-tools","mood":["playful","clever"],"n_colors":1,"colors":["#000000"],"primary_family":"mono","aspect_class":"square","shapes":2,"anchors":60,"note":"Monkey silhouette doubles as the letter S","exemplary":true},{"file":"spotify-icon.svg","brand":"spotify","mark_type":"abstract","symbol_type":null,"subject":"three sound-wave arcs in green circle","techniques":["containment","motion-lines"],"geometry":["circle"],"industry":"media-entertainment","mood":["bold","friendly"],"n_colors":1,"colors":["#1ed760"],"primary_family":"green","aspect_class":"square","shapes":2,"anchors":29,"note":"Three arcs in a circle: minimal and instantly readable","exemplary":true},{"file":"square.svg","brand":"square","mark_type":"abstract","symbol_type":null,"subject":"small square inside rounded dark square","techniques":["containment","negative-space"],"geometry":["rounded-square","square"],"industry":"payments-fintech","mood":["minimal","trustworthy"],"n_colors":1,"colors":["#2e3b4e"],"primary_family":"blue","aspect_class":"square","shapes":3,"anchors":28,"note":"Name made literal with two nested squares","exemplary":true},{"file":"squarespace.svg","brand":"squarespace","mark_type":"abstract","symbol_type":null,"subject":"two interlocking black link loops","techniques":["line-monoline","overlap-transparency","modular-repetition"],"geometry":["organic"],"industry":"design-creative","mood":["elegant","bold"],"n_colors":1,"colors":["#1a1918"],"primary_family":"mono","aspect_class":"wide","shapes":2,"anchors":42,"note":"Interlocking modular strokes, strong single-color mark","exemplary":true},{"file":"stackoverflow-icon.svg","brand":"stackoverflow","mark_type":"pictorial","symbol_type":null,"subject":"orange bars fanning out of grey tray","techniques":["stacked-layers","hidden-meaning"],"geometry":["freeform"],"industry":"developer-tools","mood":["friendly","energetic"],"n_colors":2,"colors":["#bcbbbb","#f48023"],"primary_family":"orange","aspect_class":"square","shapes":3,"anchors":34,"note":"Literally depicts a stack overflowing its tray","exemplary":true},{"file":"steam.svg","brand":"steam","mark_type":"pictorial","symbol_type":null,"subject":"piston linkage inside black circle","techniques":["negative-space","containment"],"geometry":["circle"],"industry":"gaming","mood":["mechanical","bold"],"n_colors":1,"colors":["#1a1918"],"primary_family":"mono","aspect_class":"square","shapes":2,"anchors":39,"note":"Steam-engine linkage in negative space, strong silhouette","exemplary":true},{"file":"stripe.svg","brand":"stripe","mark_type":"wordmark","symbol_type":null,"subject":"heavy purple stripe lowercase","techniques":[],"geometry":[],"industry":"payments-fintech","mood":["confident","modern"],"n_colors":1,"colors":["#6772e5"],"primary_family":"blue","aspect_class":"wide","shapes":2,"anchors":74,"note":"Tight custom lowercase, wordmark carries the brand alone","exemplary":true},{"file":"stylelint.svg","brand":"stylelint","mark_type":"pictorial","symbol_type":null,"subject":"tuxedo shirt front with bow tie","techniques":["negative-space","mirror-symmetry"],"geometry":["triangle"],"industry":"developer-tools","mood":["elegant","witty"],"n_colors":1,"colors":["#000000"],"primary_family":"mono","aspect_class":"square","shapes":2,"anchors":68,"note":"Tuxedo metaphor for 'style'; shirt formed by negative space.","exemplary":true},{"file":"supabase-icon.svg","brand":"supabase","mark_type":"pictorial","symbol_type":null,"subject":"split lightning bolt","techniques":["gradient"],"geometry":["freeform"],"industry":"database-data","mood":["fast","modern"],"n_colors":2,"colors":["#3ecf8e","#249361"],"primary_family":"green","aspect_class":"square","shapes":4,"anchors":18,"note":"Bolt split into two offset halves; minimal, memorable.","exemplary":true},{"file":"svelte-icon.svg","brand":"svelte","mark_type":"letterform","symbol_type":null,"subject":"S from interlocking rounded links","techniques":["negative-space","line-monoline"],"geometry":["organic"],"industry":"framework-library","mood":["bold","energetic"],"n_colors":2,"colors":["#ff3e00","#ffffff"],"primary_family":"red","aspect_class":"square","shapes":3,"anchors":60,"note":"S drawn as two interlocking rounded links; strong negative space.","exemplary":true},{"file":"swift.svg","brand":"swift","mark_type":"pictorial","symbol_type":null,"subject":"swift bird in rounded square","techniques":["negative-space","gradient","containment"],"geometry":["rounded-square"],"industry":"programming-language","mood":["fast","sleek"],"n_colors":5,"colors":["#ffffff","#faae42","#ef3e31","#e39f3a","#d33929"],"primary_family":"multi","aspect_class":"square","shapes":4,"anchors":55,"note":"Name-literal bird in negative space; simple swoosh construction.","exemplary":true},{"file":"tableau.svg","brand":"tableau","mark_type":"combination","symbol_type":"abstract","subject":"plus-sign cluster with +ableau name","techniques":["letter-substitution","modular-repetition","color-segments"],"geometry":["grid-modular"],"industry":"marketing-analytics","mood":["analytical","clean"],"n_colors":7,"colors":["#7099a6","#eb912c","#59879b","#e8762c","#5b6591","#c72035","#1f447e"],"primary_family":"multi","aspect_class":"extra-wide","shapes":11,"anchors":376,"note":"t replaced by plus sign, echoing symbol; coherent system.","exemplary":true},{"file":"tailwindcss-icon.svg","brand":"tailwindcss","mark_type":"abstract","symbol_type":null,"subject":"two stacked wind waves","techniques":["modular-repetition","gradient"],"geometry":["organic"],"industry":"framework-library","mood":["fluid","fresh"],"n_colors":2,"colors":["#2298bd","#0ed7b5"],"primary_family":"cyan","aspect_class":"wide","shapes":2,"anchors":18,"note":"Two repeated wave strokes; minimal, memorable, name-literal.","exemplary":true},{"file":"tensorflow.svg","brand":"tensorflow","mark_type":"lettermark","symbol_type":null,"subject":"isometric blocks reading as T and F","techniques":["isometric-3d","dimensional-shading","hidden-meaning"],"geometry":["freeform"],"industry":"ai-ml","mood":["technical","bold"],"n_colors":3,"colors":["#e55b2d","#ed8e24","#f8bf3c"],"primary_family":"multi","aspect_class":"square","shapes":4,"anchors":53,"note":"One isometric form reads as T and F from different sides.","exemplary":true},{"file":"threejs.svg","brand":"threejs","mark_type":"abstract","symbol_type":null,"subject":"triangle subdivided into wireframe mesh","techniques":["line-monoline","geometric-construction","isometric-3d"],"geometry":["triangle","grid-modular"],"industry":"framework-library","mood":["technical","precise"],"n_colors":1,"colors":["#000000"],"primary_family":"mono","aspect_class":"square","shapes":2,"anchors":77,"note":"Subdivided triangle mesh signals 3D in pure line geometry.","exemplary":true},{"file":"tidal-icon.svg","brand":"tidal","mark_type":"abstract","symbol_type":null,"subject":"four diamonds in tight cluster","techniques":["modular-repetition","negative-space"],"geometry":["diamond","grid-modular"],"industry":"media-entertainment","mood":["minimal","bold"],"n_colors":1,"colors":["#0a0b09"],"primary_family":"mono","aspect_class":"wide","shapes":2,"anchors":19,"note":"Four identical diamonds; extreme simplicity, scales perfectly.","exemplary":true},{"file":"tiktok-icon.svg","brand":"tiktok","mark_type":"pictorial","symbol_type":null,"subject":"music note with cyan-red glitch offset","techniques":["stacked-layers","hidden-meaning"],"geometry":["freeform"],"industry":"social-communication","mood":["energetic","youthful"],"n_colors":3,"colors":["#ff004f","#000000","#00f2ea"],"primary_family":"multi","aspect_class":"square","shapes":4,"anchors":69,"note":"Chromatic offset layers evoke motion; note doubles as d.","exemplary":true},{"file":"tor.svg","brand":"tor","mark_type":"wordmark","symbol_type":null,"subject":"name with onion replacing o","techniques":["letter-substitution","hidden-meaning"],"geometry":[],"industry":"security-identity","mood":["trustworthy","bold"],"n_colors":4,"colors":["#68b044","#f5f8de","#7e4798","#010101"],"primary_family":"multi","aspect_class":"wide","shapes":7,"anchors":175,"note":"Onion substitutes the o, explaining onion routing at a glance.","exemplary":true},{"file":"trello.svg","brand":"trello","mark_type":"pictorial","symbol_type":null,"subject":"kanban board with two cards","techniques":["containment","negative-space","gradient"],"geometry":["rounded-square"],"industry":"productivity-collaboration","mood":["organized","simple"],"n_colors":3,"colors":["#ffffff","#0091e6","#0079bf"],"primary_family":"blue","aspect_class":"square","shapes":4,"anchors":27,"note":"Product's own board UI reduced to two bars; instantly explanatory.","exemplary":true},{"file":"tsuru.svg","brand":"tsuru","mark_type":"pictorial","symbol_type":null,"subject":"origami crane of flat triangles","techniques":["geometric-construction","hidden-meaning"],"geometry":["triangle"],"industry":"cloud-infrastructure","mood":["light","elegant"],"n_colors":1,"colors":["#33dd99"],"primary_family":"green","aspect_class":"wide","shapes":2,"anchors":30,"note":"Name-literal origami crane from flat triangles; clean construction.","exemplary":true},{"file":"twitch.svg","brand":"twitch","mark_type":"pictorial","symbol_type":null,"subject":"glitch speech bubble with eyes","techniques":["speech-bubble","negative-space"],"geometry":["freeform"],"industry":"media-entertainment","mood":["playful","bold"],"n_colors":1,"colors":["#5a3e85"],"primary_family":"purple","aspect_class":"square","shapes":2,"anchors":30,"note":"Speech bubble with two eyes: chat and character in one shape.","exemplary":true},{"file":"twitter.svg","brand":"twitter","mark_type":"pictorial","symbol_type":null,"subject":"blue bird in flight","techniques":["geometric-construction"],"geometry":["organic","circle"],"industry":"social-communication","mood":["friendly","light"],"n_colors":1,"colors":["#55acee"],"primary_family":"blue","aspect_class":"square","shapes":2,"anchors":22,"note":"Bird constructed entirely from overlapping circle arcs.","exemplary":true},{"file":"ubuntu.svg","brand":"ubuntu","mark_type":"abstract","symbol_type":null,"subject":"circle of three friends in orange disc","techniques":["radial-symmetry","negative-space","containment","hidden-meaning"],"geometry":["circle","radial"],"industry":"os-platform","mood":["friendly","communal"],"n_colors":2,"colors":["#dd4814","#ffffff"],"primary_family":"orange","aspect_class":"square","shapes":3,"anchors":49,"note":"Three abstract figures form a ring; radial symmetry carries 'community'.","exemplary":true},{"file":"unity.svg","brand":"unity","mark_type":"abstract","symbol_type":null,"subject":"cube implied by three arrow shapes","techniques":["negative-space","isometric-3d","radial-symmetry"],"geometry":["triangle"],"industry":"gaming","mood":["technical","bold"],"n_colors":1,"colors":["#222c37"],"primary_family":"blue","aspect_class":"square","shapes":2,"anchors":29,"note":"Cube emerges from negative space between three angular pieces.","exemplary":true},{"file":"vercel-icon.svg","brand":"vercel","mark_type":"abstract","symbol_type":null,"subject":"solid black equilateral triangle","techniques":["geometric-construction"],"geometry":["triangle"],"industry":"hosting-cdn","mood":["minimal","confident"],"n_colors":1,"colors":["#000000"],"primary_family":"mono","aspect_class":"square","shapes":2,"anchors":4,"note":"A single equilateral triangle; reduction to the absolute minimum.","exemplary":true},{"file":"vue.svg","brand":"vue","mark_type":"letterform","symbol_type":null,"subject":"nested green and navy chevrons","techniques":["stacked-layers","mirror-symmetry","negative-space"],"geometry":["triangle"],"industry":"framework-library","mood":["clean","friendly"],"n_colors":2,"colors":["#41b883","#35495e"],"primary_family":"multi","aspect_class":"square","shapes":4,"anchors":23,"note":"Two nested chevrons make a V; flat geometry, instantly recognisable.","exemplary":true},{"file":"webpack.svg","brand":"webpack","mark_type":"pictorial","symbol_type":null,"subject":"cube inside isometric hexagon shell","techniques":["isometric-3d","containment","dimensional-shading"],"geometry":["hexagon"],"industry":"developer-tools","mood":["technical","solid"],"n_colors":3,"colors":["#ffffff","#8ed6fb","#1c78c0"],"primary_family":"blue","aspect_class":"square","shapes":4,"anchors":54,"note":"Cube in cube reads as 'package'; clean isometric construction.","exemplary":true},{"file":"whatsapp.svg","brand":"whatsapp","mark_type":"pictorial","symbol_type":null,"subject":"phone handset inside speech bubble","techniques":["speech-bubble","negative-space","containment"],"geometry":["circle"],"industry":"social-communication","mood":["friendly","approachable"],"n_colors":2,"colors":["#00e676","#ffffff"],"primary_family":"green","aspect_class":"square","shapes":3,"anchors":74,"note":"Phone plus speech bubble fuses call and chat in one silhouette.","exemplary":true},{"file":"wire.svg","brand":"wire","mark_type":"wordmark","symbol_type":null,"subject":"thin continuous monoline name","techniques":["line-monoline"],"geometry":[],"industry":"social-communication","mood":["minimal","elegant"],"n_colors":1,"colors":["#000000"],"primary_family":"mono","aspect_class":"horizontal","shapes":2,"anchors":56,"note":"Single-weight wire-like strokes literally embody the name.","exemplary":true},{"file":"youtube-icon.svg","brand":"youtube","mark_type":"pictorial","symbol_type":null,"subject":"play triangle in red rounded screen","techniques":["negative-space","containment"],"geometry":["rounded-square","triangle"],"industry":"media-entertainment","mood":["bold","iconic"],"n_colors":2,"colors":["#ff0000","#ffffff"],"primary_family":"red","aspect_class":"wide","shapes":3,"anchors":15,"note":"Universal play symbol in a TV-shaped container; radical simplicity.","exemplary":true},{"file":"zendesk-icon.svg","brand":"zendesk","mark_type":"letterform","symbol_type":null,"subject":"Z from two triangles and semicircles","techniques":["geometric-construction","negative-space","mirror-symmetry"],"geometry":["triangle","circle"],"industry":"productivity-collaboration","mood":["balanced","calm"],"n_colors":1,"colors":["#03363d"],"primary_family":"cyan","aspect_class":"wide","shapes":2,"anchors":16,"note":"Z built from two triangles and two semicircles; pure geometric construction.","exemplary":true},{"file":"zorin-os.svg","brand":"zorin-os","mark_type":"letterform","symbol_type":null,"subject":"Z carved from cyan hexagon bands","techniques":["negative-space","geometric-construction"],"geometry":["hexagon"],"industry":"os-platform","mood":["clean","modern"],"n_colors":1,"colors":["#00aaff"],"primary_family":"blue","aspect_class":"square","shapes":2,"anchors":24,"note":"Z appears only through negative space between stacked bands.","exemplary":true}];
+
+    const $ = (id) => document.getElementById(id);
+    const zh = (g, k) => (LABELS[g] && LABELS[g][k]) || k || '';
+    const escHtml = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+    const selected = new Set();
+    let activeItem = null;
+    let toastTimer = 0;
+
+    function showToast(msg) {
+      const el = $('toast');
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
+    }
+
+    function filterRows(data, filters) {
+      const q = String(filters.q || '').trim().toLowerCase();
+      const words = q ? q.split(/\s+/).filter(Boolean) : [];
+      return data.filter((d) => {
+        if (filters.type && d.mark_type !== filters.type) return false;
+        if (filters.tech && !(d.techniques || []).includes(filters.tech)) return false;
+        if (filters.geo && !(d.geometry || []).includes(filters.geo)) return false;
+        if (filters.ind && d.industry !== filters.ind) return false;
+        if (filters.fam && d.primary_family !== filters.fam) return false;
+        if (filters.onlySquare && d.aspect_class !== 'square') return false;
+        if (filters.onlySimpleColor && (d.n_colors ?? 99) > 2) return false;
+        if (words.length) {
+          const techStr = (d.techniques || []).map((t) => `${t} ${zh('techniques', t)}`).join(' ');
+          const geoStr = (d.geometry || []).map((g) => `${g} ${zh('geometry', g)}`).join(' ');
+          const hay = [d.file, d.brand, d.subject, d.note, (d.mood || []).join(' '), techStr, geoStr, d.industry, zh('industry', d.industry), d.mark_type, zh('mark_type', d.mark_type)]
+            .filter(Boolean)
+            .join(' ')
+            .toLowerCase();
+          if (!words.every((w) => hay.includes(w))) return false;
+        }
+        return true;
+      });
+    }
+
+    function buildReferencePrompt(items) {
+      const lines = [
+        '请使用技能 baili-logo 为我设计 LOGO。',
+        '',
+        '以下是我在 baili-logo 典范灵感库中挑选的参考方向（仅借鉴标志类型、构造技法、几何比例与留白思维，严禁复制或描摹具体图形）：',
+        '',
+      ];
+      items.forEach((d, idx) => {
+        const techs = (d.techniques || []).map((t) => `${zh('techniques', t)}(${t})`).join('、') || '无';
+        const geos = (d.geometry || []).map((g) => `${zh('geometry', g)}(${g})`).join('、') || '无';
+        lines.push(`${idx + 1}. **${d.brand}**（\`${d.file}\`）— ${zh('mark_type', d.mark_type)} · ${d.n_colors}色 / ${d.anchors}锚点`);
+        lines.push(`   - 技法：${techs} | 几何：${geos}`);
+        if (d.note) lines.push(`   - 可借鉴要点：${d.note}`);
+      });
+      lines.push('');
+      lines.push('开工前，请先就本 LOGO 设计的各方面对我进行犀利追问，沿设计树各分支按依赖顺序逐一敲定决策，直到达成共识——一次只问 1 题，每题请给出你的推荐答案。');
+      lines.push('达成共识后，再提炼上述参考的技法规律，为我原创设计 3 套结构差异化且符合七大设计原则的矢量方案。');
+      return lines.join('\n');
+    }
+
+    function fillSelect(sel, vals, group) {
+      if (!sel || !sel.appendChild) return;
+      [...new Set(vals)].filter(Boolean).sort().forEach((v) => {
+        const o = document.createElement('option');
+        o.value = v;
+        o.textContent = `${zh(group, v)} (${v})`;
+        sel.appendChild(o);
+      });
+    }
+
+    function updateBasketUI() {
+      const items = INSPIRATION_DATA.filter((d) => selected.has(d.file));
+      const bar = $('basket-bar');
+      if (!bar) return;
+      $('basket-count').textContent = String(items.length);
+      $('basket-list').textContent = items.map((d) => d.brand).join(' · ');
+      if (items.length) bar.classList.add('open');
+      else bar.classList.remove('open');
+    }
+
+    function togglePick(file) {
+      if (selected.has(file)) selected.delete(file);
+      else selected.add(file);
+      render();
+      updateBasketUI();
+      if (activeItem && activeItem.file === file) {
+        $('modal-pick').textContent = selected.has(file) ? '已加入（点击移除）' : '加入参考篮';
+      }
+    }
+
+    function openModal(file) {
+      const d = INSPIRATION_DATA.find((x) => x.file === file);
+      if (!d) return;
+      activeItem = d;
+      $('modal-title').textContent = d.brand;
+      $('modal-file').textContent = `${d.file} · ${zh('mark_type', d.mark_type)} · ${zh('industry', d.industry)}`;
+      $('modal-img-light').src = `svg/${d.file}`;
+      $('modal-img-light').alt = d.brand;
+      $('modal-img-dark').src = `svg/${d.file}`;
+      $('modal-img-dark').alt = d.brand;
+      $('modal-ladder').innerHTML = [64, 32, 16]
+        .map((sz) => `<div class="ladder-item"><img src="svg/${escHtml(d.file)}" width="${sz}" height="${sz}" alt="${sz}px" /><span>${sz}px</span></div>`)
+        .join('') + `<div style="margin-left:auto;font-size:12px;color:#5a6375;max-width:340px">${escHtml(d.note || d.subject || '')}</div>`;
+      const swatches = (d.colors || [])
+        .slice(0, 8)
+        .map((c) => `<span class="swatch"><span class="swatch-dot" style="background:${escHtml(c)}"></span>${escHtml(c)}</span>`)
+        .join('');
+      const techs = (d.techniques || []).map((t) => `${zh('techniques', t)} (${t})`).join('、') || '无';
+      const geos = (d.geometry || []).map((g) => `${zh('geometry', g)} (${g})`).join('、') || '无';
+      $('modal-meta').innerHTML = `
+        <div><div class="meta-k">画面主体</div><div>${escHtml(d.subject || '-')}</div></div>
+        <div><div class="meta-k">构造技法</div><div>${escHtml(techs)}</div></div>
+        <div><div class="meta-k">几何基底</div><div>${escHtml(geos)}</div></div>
+        <div><div class="meta-k">结构复杂度</div><div>${escHtml(d.shapes)} 图形 / ${escHtml(d.anchors)} 锚点 / ${escHtml(d.n_colors)} 色</div></div>
+        <div style="grid-column:1 / -1"><div class="meta-k">色板</div><div class="swatches">${swatches || '<span>-</span>'}</div></div>
+      `;
+      $('modal-pick').textContent = selected.has(d.file) ? '已加入（点击移除）' : '加入参考篮';
+      $('modal-backdrop').classList.add('open');
+    }
+
+    function closeModal() {
+      activeItem = null;
+      $('modal-backdrop').classList.remove('open');
+    }
+
+    function render() {
+      const filters = {
+        q: $('q').value,
+        type: $('type').value,
+        tech: $('tech').value,
+        geo: $('geo').value,
+        ind: $('ind').value,
+        fam: $('fam').value,
+        onlySquare: $('only-square').checked,
+        onlySimpleColor: $('only-simple-color').checked,
+      };
+      const rows = filterRows(INSPIRATION_DATA, filters);
+      $('count').textContent = `${rows.length} / ${INSPIRATION_DATA.length}`;
+      if (!rows.length) {
+        $('grid').innerHTML = '<div class="empty">没有匹配的典范标志，请尝试放宽筛选条件或点击「重置筛选」。</div>';
+        return;
+      }
+      $('grid').innerHTML = rows.map((d) => {
+        const isSel = selected.has(d.file);
+        const techTags = (d.techniques || []).slice(0, 3).map((t) => `<span class="badge badge-tech">${escHtml(zh('techniques', t))}</span>`).join('');
+        return `<article class="card${isSel ? ' is-selected' : ''}" data-file="${escHtml(d.file)}">
+          <div class="thumb" data-open="${escHtml(d.file)}">
+            <img class="main-svg" loading="lazy" src="svg/${escHtml(d.file)}" alt="${escHtml(d.brand)}" />
+            <span class="mini-badge"><img loading="lazy" src="svg/${escHtml(d.file)}" alt="16px" />16px</span>
+          </div>
+          <div class="card-title-row">
+            <div class="card-name" data-open="${escHtml(d.file)}" title="${escHtml(d.file)}"><span class="star">★</span>${escHtml(d.brand)}</div>
+            <span class="badge">${escHtml(zh('mark_type', d.mark_type))}</span>
+          </div>
+          <div class="meta-badges">
+            <span class="badge">${escHtml(zh('industry', d.industry))}</span>
+            <span class="badge">${escHtml(d.n_colors)}色 · ${escHtml(d.anchors)}锚点</span>
+            ${techTags}
+          </div>
+          <div class="note">${escHtml(d.note || d.subject || '')}</div>
+          <div class="card-foot">
+            <button type="button" class="btn btn-sm" data-open="${escHtml(d.file)}">详情 / 压测</button>
+            <button type="button" class="btn btn-sm${isSel ? '' : ''}" data-active="${isSel ? 'true' : 'false'}" data-pick="${escHtml(d.file)}">${isSel ? '已选' : '+ 加入参考'}</button>
+          </div>
+        </article>`;
+      }).join('');
+    }
+
+    async function copyText(text) {
+      if (typeof navigator !== 'undefined' && navigator.clipboard && navigator.clipboard.writeText) {
+        try {
+          await navigator.clipboard.writeText(text);
+          return true;
+        } catch {}
+      }
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        const ok = document.execCommand && document.execCommand('copy');
+        ta.remove();
+        return Boolean(ok);
+      } catch {
+        return false;
+      }
+    }
+
+    function init() {
+      const backHome = $('back-home-link');
+      try {
+        if (backHome && typeof window !== 'undefined' && window.self && window.top && window.self !== window.top) {
+          backHome.style.display = 'none';
+        }
+      } catch {
+        if (backHome) backHome.style.display = 'none';
+      }
+
+      fillSelect($('type'), INSPIRATION_DATA.map((d) => d.mark_type), 'mark_type');
+      fillSelect($('tech'), INSPIRATION_DATA.flatMap((d) => d.techniques || []), 'techniques');
+      fillSelect($('geo'), INSPIRATION_DATA.flatMap((d) => d.geometry || []), 'geometry');
+      fillSelect($('ind'), INSPIRATION_DATA.map((d) => d.industry), 'industry');
+      fillSelect($('fam'), INSPIRATION_DATA.map((d) => d.primary_family), 'primary_family');
+
+      ['q', 'type', 'tech', 'geo', 'ind', 'fam', 'only-square', 'only-simple-color'].forEach((id) => {
+        const el = $(id);
+        if (el && el.addEventListener) el.addEventListener('input', render);
+      });
+
+      const resetBtn = $('reset-btn');
+      if (resetBtn && resetBtn.addEventListener) {
+        resetBtn.addEventListener('click', () => {
+          ['q', 'type', 'tech', 'geo', 'ind', 'fam'].forEach((id) => { $(id).value = ''; });
+          $('only-square').checked = false;
+          $('only-simple-color').checked = false;
+          render();
+        });
+      }
+
+      const previewBtn = $('preview-bg-btn');
+      if (previewBtn && previewBtn.addEventListener) {
+        previewBtn.addEventListener('click', () => {
+          const next = document.body.dataset.previewBg === 'dark' ? 'light' : 'dark';
+          document.body.dataset.previewBg = next;
+          previewBtn.textContent = next === 'dark' ? '预览底板：深色' : '预览底板：浅色';
+        });
+      }
+
+      const show16Btn = $('show-16-btn');
+      if (show16Btn && show16Btn.addEventListener) {
+        show16Btn.addEventListener('click', () => {
+          const on = document.body.dataset.show16 === 'on' ? 'off' : 'on';
+          document.body.dataset.show16 = on;
+          show16Btn.setAttribute('data-active', on === 'on' ? 'true' : 'false');
+        });
+      }
+
+      const themeBtn = $('theme-btn');
+      if (themeBtn && themeBtn.addEventListener) {
+        themeBtn.addEventListener('click', () => {
+          const cur = document.documentElement.getAttribute('data-page-theme') || 'dark';
+          const next = cur === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-page-theme', next);
+          themeBtn.textContent = next === 'dark' ? '切换浅色网页' : '切换深色网页';
+        });
+      }
+
+      const grid = $('grid');
+      if (grid && grid.addEventListener) {
+        grid.addEventListener('click', (e) => {
+          const pickEl = e.target.closest && e.target.closest('[data-pick]');
+          if (pickEl) {
+            togglePick(pickEl.dataset.pick);
+            return;
+          }
+          const openEl = e.target.closest && e.target.closest('[data-open]');
+          if (openEl) openModal(openEl.dataset.open);
+        });
+      }
+
+      const modalClose = $('modal-close');
+      if (modalClose && modalClose.addEventListener) modalClose.addEventListener('click', closeModal);
+      const modalBackdrop = $('modal-backdrop');
+      if (modalBackdrop && modalBackdrop.addEventListener) {
+        modalBackdrop.addEventListener('click', (e) => { if (e.target === modalBackdrop) closeModal(); });
+      }
+      const modalPick = $('modal-pick');
+      if (modalPick && modalPick.addEventListener) {
+        modalPick.addEventListener('click', () => { if (activeItem) togglePick(activeItem.file); });
+      }
+
+      const basketClear = $('basket-clear');
+      if (basketClear && basketClear.addEventListener) {
+        basketClear.addEventListener('click', () => {
+          selected.clear();
+          render();
+          updateBasketUI();
+        });
+      }
+
+      const basketCopy = $('basket-copy');
+      if (basketCopy && basketCopy.addEventListener) {
+        basketCopy.addEventListener('click', async () => {
+          const items = INSPIRATION_DATA.filter((d) => selected.has(d.file));
+          if (!items.length) return;
+          const ok = await copyText(buildReferencePrompt(items));
+          showToast(ok ? `已复制 ${items.length} 个参考方向与深度访谈 Prompt，直接粘贴给 AI 即可` : '复制失败，请手动选中复制');
+        });
+      }
+
+      render();
+      updateBasketUI();
+    }
+
+    init();
+
+    window.__BAILI_INSPIRATION_GALLERY__ = {
+      INSPIRATION_DATA,
+      LABELS,
+      filterRows,
+      buildReferencePrompt,
+    };
+  </script>
+</body>
+</html>

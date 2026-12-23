@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BAILI LOGO ATELIER · 原创矢量标志流动展馆</title>
+  <link rel="stylesheet" href="./showcase/styles.css" />
+</head>
+<body>
+  <!-- Fluid Luminous Silk Background Canvas -->
+  <canvas id="silk-canvas" aria-hidden="true"></canvas>
+  <div class="atmosphere-vignette" aria-hidden="true"></div>
+  <div class="atmosphere-grain" aria-hidden="true"></div>
+
+  <div class="page-shell">
+    <!-- Floating Architectural Glass Topbar -->
+    <header class="topbar-wrap">
+      <nav class="topbar" aria-label="主导航">
+        <a class="brand-mark-link" href="#top">
+          <svg class="brand-mark-svg" viewBox="0 0 160 160" aria-hidden="true">
+            <rect width="160" height="160" rx="36" fill="#151821" />
+            <rect x="2" y="2" width="156" height="156" rx="34" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="3" />
+            <g transform="translate(80 80) scale(0.76) translate(-80 -80)">
+              <path fill="#F5F6F8" d="M 30 92 A 4 4 0 0 1 26 88 L 26 60 A 34 34 0 0 1 60 26 L 130 26 A 4 4 0 0 1 134 30 L 134 46 A 4 4 0 0 1 130 50 L 60 50 A 10 10 0 0 0 50 60 L 50 88 A 4 4 0 0 1 46 92 Z" />
+              <path fill="#F5F6F8" d="M 130 68 A 4 4 0 0 1 134 72 L 134 100 A 34 34 0 0 1 100 134 L 30 134 A 4 4 0 0 1 26 130 L 26 114 A 4 4 0 0 1 30 110 L 100 110 A 10 10 0 0 0 110 100 L 110 72 A 4 4 0 0 1 114 68 Z" />
+              <circle fill="#F0A32A" cx="80" cy="80" r="14" />
+            </g>
+          </svg>
+          <span class="brand-wordmark">
+            <strong>BAILI LOGO</strong>
+            <span>ATELIER</span>
+          </span>
+        </a>
+
+        <div class="nav-links">
+          <a href="#stream">作品流</a>
+          <a href="#archive">档案库</a>
+          <a href="#inspiration-guide">选参考灵感</a>
+          <a href="#principles">七大原则</a>
+          <a href="#extend">扩容导入</a>
+        </div>
+
+        <div class="topbar-actions">
+          <button type="button" class="pill-btn hide-xs" data-xray-toggle="1" data-active="false" title="切换所有标志的数学构造网格">
+            <span class="dot-live"></span>构造线
+          </button>
+          <button type="button" class="pill-btn" id="theme-toggle-btn" title="切换曜黑 / 纸感主题">纸感</button>
+          <button type="button" class="pill-btn pill-btn-accent" id="topbar-drop-btn">＋ 拖入预览</button>
+          <a class="pill-btn hide-xs" href="./inspiration/gallery.html">挑选参考 LOGO ↗</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- Act I: Asymmetric Editorial Kinetic Hero -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <div class="eyebrow-badge">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <span>BAILI-LOGO-SKILL · 数学化原创矢量展馆</span>
+              </div>
+
+              <h1 class="hero-title">
+                <span class="reveal-line"><span>让每一枚标志，</span></span>
+                <span class="reveal-line"><span>在几何与光流中</span></span>
+                <span class="reveal-line"><span class="shimmer-word">历久弥新</span></span>
+              </h1>
+
+              <p class="hero-subtitle">
+                集中陈列已生成的原创品牌 LOGO 提案集。每一枚矢量均严格基于 <span class="mono">160×160</span> 数学网格构建，经得起 <span class="mono">16px</span> 系统托盘压测与 <span class="mono">1-Bit</span> 纯单色退化，并支持离线一键导出全套资产。
+              </p>
+
+              <div class="hero-cta-row">
+                <a class="btn-hero-primary" href="#archive">
+                  <span>探索作品档案</span>
+                  <span aria-hidden="true">↓</span>
+                </a>
+                <a class="btn-hero-secondary" href="#inspiration-guide">
+                  <span>挑选参考 LOGO</span>
+                  <span aria-hidden="true">✦</span>
+                </a>
+                <button type="button" class="btn-cmd-copy" data-copy-text="npx -y skills add bailicode/baili-logo-skill" data-copy-label="已复制安装命令">
+                  <span class="cmd-prompt">$</span>
+                  <span class="cmd-text">npx -y skills add bailicode/baili-logo-skill</span>
+                  <span class="cmd-tag">复制</span>
+                </button>
+              </div>
+
+              <div class="hero-telemetry">
+                <div class="telemetry-item">
+                  <span class="telemetry-val" id="stat-suites">03</span>
+                  <span class="telemetry-label">品牌提案集</span>
+                </div>
+                <div class="telemetry-item">
+                  <span class="telemetry-val" id="stat-logos">09</span>
+                  <span class="telemetry-label">原创矢量标志</span>
+                </div>
+                <div class="telemetry-item">
+                  <span class="telemetry-val" id="stat-insp">141</span>
+                  <span class="telemetry-label">典范灵感库</span>
+                </div>
+                <div class="telemetry-item">
+                  <span class="telemetry-val">00</span>
+                  <span class="telemetry-label">外部依赖 / CDN</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Orbital Spotlight Pedestal -->
+            <div class="hero-stage">
+              <div class="pedestal-card" id="pedestal-card">
+                <div class="pedestal-head">
+                  <span class="pedestal-coord" id="pedestal-coord">VIEWBOX 160×160 · 01/06</span>
+                  <div class="pedestal-mini-actions">
+                    <button type="button" class="micro-btn" id="hero-xray-btn" data-active="false">X-Ray</button>
+                  </div>
+                </div>
+
+                <div class="orbital-viewport" id="orbital-viewport" title="点击深度检视当前标志">
+                  <svg class="orbit-crosshair" viewBox="0 0 320 320" aria-hidden="true">
+                    <line x1="160" y1="12" x2="160" y2="308" stroke="currentColor" stroke-width="0.6" stroke-dasharray="3 6" />
+                    <line x1="12" y1="160" x2="308" y2="160" stroke="currentColor" stroke-width="0.6" stroke-dasharray="3 6" />
+                  </svg>
+                  <div class="orbit-ring orbit-ring-outer" aria-hidden="true"></div>
+                  <div class="orbit-ring orbit-ring-inner" aria-hidden="true"></div>
+                  <div class="spotlight-glyph-wrap" id="spotlight-glyph"></div>
+                </div>
+
+                <div class="pedestal-foot">
+                  <div class="pedestal-info-row">
+                    <div>
+                      <div class="pedestal-brand" id="pedestal-brand">加载中…</div>
+                      <h2 class="pedestal-name" id="pedestal-name">LOGO SPOTLIGHT</h2>
+                    </div>
+                    <span class="pedestal-score-pill" id="pedestal-score">-- / 35</span>
+                  </div>
+                  <div class="pedestal-controls">
+                    <div class="orbital-dots" id="orbital-dots" aria-label="焦点标志切换"></div>
+                    <div class="nav-arrows">
+                      <button type="button" class="arrow-btn" id="hero-prev" aria-label="上一枚">‹</button>
+                      <button type="button" class="arrow-btn" id="hero-next" aria-label="下一枚">›</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Act II: Full-Bleed Dual-Track Counter-Flowing Kinetic Stream -->
+      <section class="stream-section" id="stream">
+        <div class="container">
+          <div class="section-kicker-bar reveal-on-scroll">
+            <div>
+              <span class="section-label">KINETIC SHOWCASE STREAM</span>
+              <h2 class="section-heading">流动展示长廊</h2>
+            </div>
+            <p class="section-hint">上轨曜黑成品 · 下轨蓝图构造线与纸感交替 · 悬停静观，点击检视细节</p>
+          </div>
+        </div>
+
+        <div class="marquee-viewport">
+          <div class="marquee-row marquee-row-left" id="marquee-top"></div>
+          <div class="marquee-row marquee-row-right" id="marquee-bottom"></div>
+        </div>
+      </section>
+
+      <!-- Act III: Curated Brand Archive -->
+      <section class="archive-section" id="archive">
+        <div class="container">
+          <div class="section-kicker-bar reveal-on-scroll">
+            <div>
+              <span class="section-label">CURATED BRAND ARCHIVE</span>
+              <h2 class="section-heading">已生成 LOGO 策展档案</h2>
+            </div>
+            <p class="section-hint">实时切换底板模式与数学构造线，一键检视 16px 像素格、字标组合与评分</p>
+          </div>
+
+          <div class="lab-toolbar" role="region" aria-label="展馆筛选与表面模式控制">
+            <div class="toolbar-group" id="suite-filters"></div>
+            <div class="toolbar-divider" aria-hidden="true"></div>
+            <div class="toolbar-group">
+              <div class="segmented" role="group" aria-label="标志表面模式">
+                <button type="button" class="seg-btn" data-surface-btn="obsidian" data-active="true">曜黑图标</button>
+                <button type="button" class="seg-btn" data-surface-btn="paper" data-active="false">浅色纸感</button>
+                <button type="button" class="seg-btn" data-surface-btn="mono-dark" data-active="false">1-Bit 黑</button>
+                <button type="button" class="seg-btn" data-surface-btn="mono-light" data-active="false">1-Bit 白</button>
+              </div>
+              <button type="button" class="pill-btn" data-xray-toggle="1" data-active="false">构造网格 X-Ray</button>
+            </div>
+          </div>
+
+          <div class="suites-stack" id="suites-container"></div>
+        </div>
+      </section>
+
+      <!-- Guided Reference LOGO Picker (141 Inspiration Library) -->
+      <section class="guide-section" id="inspiration-guide">
+        <div class="container">
+          <div class="section-kicker-bar reveal-on-scroll">
+            <div>
+              <span class="section-label">START YOUR LOGO · 141 典范灵感引导</span>
+              <h2 class="section-heading">挑选参考 LOGO，开启一对一深度共创</h2>
+            </div>
+            <p class="section-hint">点击下方经典标志即可快捷选中，或展开完整 141 画廊按类型 / 技法 / 行业筛选</p>
+          </div>
+
+          <div class="guide-steps-grid reveal-on-scroll">
+            <div class="guide-step-card">
+              <span class="guide-step-num">01</span>
+              <div>
+                <h3>挑选结构参考</h3>
+                <p>从 141 份典范标志中勾离心仪的标志类型、负空间与几何构造方法。</p>
+              </div>
+            </div>
+            <div class="guide-step-card">
+              <span class="guide-step-num">02</span>
+              <div>
+                <h3>复制深度访谈 Prompt</h3>
+                <p>一键导出含参考清单与犀利逐题追问指令的 Prompt，粘贴给 AI。</p>
+              </div>
+            </div>
+            <div class="guide-step-card">
+              <span class="guide-step-num">03</span>
+              <div>
+                <h3>共识后输出 3 套矢量方案</h3>
+                <p>按设计树逐枝敲定需求后，提炼技法原创交付 3 套差异化方案。</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="guide-action-row reveal-on-scroll">
+            <a class="btn-hero-primary" href="./inspiration/gallery.html">
+              <span>进入 141 典范灵感画廊 · 筛选全部</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <button type="button" class="btn-hero-secondary" id="toggle-inline-gallery" aria-expanded="false" aria-controls="inline-gallery-panel">
+              <span id="toggle-inline-gallery-label">在当前页展开完整 141 画廊</span>
+              <span aria-hidden="true" id="toggle-inline-gallery-icon">▾</span>
+            </button>
+          </div>
+
+          <div class="inline-gallery-wrap" id="inline-gallery-panel" hidden></div>
+
+          <div class="insp-preview-header reveal-on-scroll">
+            <span class="section-label">精选速选墙 · 点击加入参考篮</span>
+            <span class="section-hint">以下 12 枚代表不同标志类型与构造技法（浅色底托保证纯黑矢量清晰）</span>
+          </div>
+
+          <div class="insp-preview-grid reveal-on-scroll" id="insp-preview-grid"></div>
+
+          <div class="insp-quick-bar" id="insp-quick-bar" aria-live="polite" hidden>
+            <div class="insp-quick-info">
+              <strong>已选 <span id="insp-quick-count">0</span> 个参考方向</strong>
+              <span id="insp-quick-names" class="insp-quick-names"></span>
+            </div>
+            <div class="insp-quick-actions">
+              <button type="button" class="pill-btn" id="insp-quick-clear">清空</button>
+              <button type="button" class="btn-hero-primary btn-sm-cta" id="insp-quick-copy">复制参考与访谈 Prompt</button>
+            </div>
+          </div>
+
+          <p class="insp-trademark-note">
+            商标说明：141 份典范灵感库 SVG 均属原品牌权利人商标，不在 MIT 授权范围内，仅用于学习负空间、双关隐喻与几何构造规律，严禁直接复制、描摹或微调商用。
+          </p>
+        </div>
+      </section>
+
+      <!-- Act V: Seven Classic Design Principles -->
+      <section class="principles-section" id="principles">
+        <div class="container">
+          <div class="section-kicker-bar reveal-on-scroll">
+            <div>
+              <span class="section-label">DESIGN METHODOLOGY</span>
+              <h2 class="section-heading">七大经典设计原则</h2>
+            </div>
+            <p class="section-hint">每一套归档提案均接受同口径七维定量评审</p>
+          </div>
+
+          <div class="principles-grid reveal-on-scroll" id="principles-grid"></div>
+        </div>
+      </section>
+
+      <!-- Act VI: Future Extensibility Dropzone & CLI Sync -->
+      <section class="extend-section" id="extend">
+        <div class="container">
+          <div class="section-kicker-bar reveal-on-scroll">
+            <div>
+              <span class="section-label">CONTINUOUS COLLECTION</span>
+              <h2 class="section-heading">后续扩容 · 零门槛同步</h2>
+            </div>
+            <p class="section-hint">未来生成的新 LOGO 既可拖入即看，也可一条命令自动去重归档</p>
+          </div>
+
+          <div class="extend-grid reveal-on-scroll">
+            <div class="dropzone-card" id="dropzone-card" role="button" tabindex="0" aria-label="点击或拖入 LOGO 提案文件进行即时预览">
+              <div class="dropzone-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 16V4" />
+                  <path d="m7 9 5-5 5 5" />
+                  <path d="M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
+                </svg>
+              </div>
+              <h3>拖入任意新生成的 LOGO 文件，即时入展</h3>
+              <p>支持 <span class="mono">*-logo-proposals*.html</span> 提案页与独立 <span class="mono">.svg</span> 矢量文件。文件仅在浏览器本地解析，即时加入上方流动长廊与策展网格。</p>
+              <span class="pill-btn pill-btn-accent">选择本地文件</span>
+              <input id="drop-file-input" type="file" accept=".html,.svg" multiple hidden />
+            </div>
+
+            <div class="cli-card">
+              <div>
+                <h3>命令行自动去重归档</h3>
+                <p>将新产出的提案页或 SVG 放进 <span class="mono">D:\图片\LOGO</span> 后，执行一条命令即可按 SHA-256 自动去重并重建展馆索引。</p>
+              </div>
+              <div class="cli-box">
+                <code>node scripts/build-showcase.mjs --from "D:\图片\LOGO"</code>
+                <button type="button" class="pill-btn" data-copy-text='node scripts/build-showcase.mjs --from "D:\图片\LOGO"' data-copy-label="已复制同步命令">复制</button>
+              </div>
+              <ol class="cli-steps">
+                <li>自动跳过内容完全相同的重复文件（SHA-256 校验）。</li>
+                <li>自动识别品牌名与色系变体，生成 <code>showcase/proposals/</code> 档案。</li>
+                <li>输出零依赖 <code>showcase/data.js</code>，双击本地 <code>index.html</code> 即可打开。</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-inner">
+          <div>
+            <strong>BAILI LOGO ATELIER</strong> · 基于 <span class="mono">baili-logo-skill</span>（零外部 CDN，离线可用）
+          </div>
+          <div class="footer-links">
+            <span id="footer-updated">索引已就绪</span>
+            <a href="https://github.com/bailicode/baili-logo-skill" target="_blank" rel="noopener">GitHub / SKILL</a>
+            <a href="./inspiration/gallery.html" target="_blank" rel="noopener">灵感库</a>
+            <a href="./showcase/proposals/baili-desk-amber.html" target="_blank" rel="noopener">百里工作台案例</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Act IV: Deep Inspector Modal -->
+  <div class="modal-backdrop" id="inspector-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-stage-col">
+        <div class="modal-stage-toolbar">
+          <div class="segmented" role="group" aria-label="检视底板模式">
+            <button type="button" class="seg-btn" data-modal-surface="obsidian">曜黑图标</button>
+            <button type="button" class="seg-btn" data-modal-surface="mark-dark">透明亮标</button>
+            <button type="button" class="seg-btn" data-modal-surface="paper">浅色纸感</button>
+            <button type="button" class="seg-btn" data-modal-surface="mono-dark">1-Bit 黑</button>
+            <button type="button" class="seg-btn" data-modal-surface="mono-light">1-Bit 白</button>
+          </div>
+          <button type="button" class="micro-btn" id="modal-xray-btn" data-active="false">X-Ray 网格</button>
+        </div>
+
+        <div class="modal-preview-box" id="modal-preview-box" data-surface="obsidian">
+          <button type="button" class="modal-step-btn modal-step-prev" id="modal-prev-btn" aria-label="上一枚">‹</button>
+          <div id="modal-glyph-slot"></div>
+          <button type="button" class="modal-step-btn modal-step-next" id="modal-next-btn" aria-label="下一枚">›</button>
+        </div>
+
+        <div class="modal-test-grid">
+          <div class="sub-panel">
+            <div class="sub-panel-title"><span>关键尺度压测</span><span>16 → 64 px</span></div>
+            <div class="scale-row" id="modal-scale-row"></div>
+          </div>
+          <div class="sub-panel">
+            <div class="sub-panel-title"><span>16px 像素格</span><span>4× RASTER</span></div>
+            <div class="pixel-wrap">
+              <canvas class="pixel-canvas" id="modal-pixel-canvas" width="16" height="16"></canvas>
+              <span style="font-size:11px;color:var(--muted);line-height:1.45">真实离屏光栅<br />锐度放大检视</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sub-panel">
+          <div class="sub-panel-title"><span>横向字标组合</span><span>DARK / LIGHT</span></div>
+          <div class="wordmark-stack">
+            <div class="wordmark-box" id="modal-wm-dark"></div>
+            <div class="wordmark-box" id="modal-wm-light" style="background:#FFFFFF"></div>
+          </div>
+        </div>
+
+        <div class="sub-panel" id="modal-legacy-wrap" style="display:none"></div>
+      </div>
+
+      <div class="modal-info-col">
+        <div class="modal-header-row">
+          <div>
+            <div class="modal-eyebrow" id="modal-eyebrow">BRAND · EDITION</div>
+            <h2 class="modal-title" id="modal-title">方案标题</h2>
+            <div class="modal-en" id="modal-en">English Title</div>
+          </div>
+          <button type="button" class="modal-close" id="modal-close-btn" aria-label="关闭检视器">✕</button>
+        </div>
+
+        <p class="modal-summary" id="modal-summary"></p>
+
+        <div class="swatch-row" id="modal-swatches"></div>
+
+        <div>
+          <div class="sub-panel-title" style="margin-bottom:8px"><span>为什么这样设计</span><span>RATIONALE</span></div>
+          <ul class="rationale-list" id="modal-why-list"></ul>
+        </div>
+
+        <div>
+          <div class="sub-panel-title" style="margin-bottom:10px"><span>七大原则量化评分</span><span id="modal-score-total">-- / 35</span></div>
+          <div class="score-bars-list" id="modal-score-bars"></div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="modal-action-btn primary" id="modal-copy-svg">复制 SVG 代码</button>
+          <button type="button" class="modal-action-btn" id="modal-dl-svg">下载 SVG</button>
+          <button type="button" class="modal-action-btn" id="modal-dl-png">下载 512px PNG</button>
+          <a class="modal-action-btn" id="modal-open-proposal" href="#" target="_blank" rel="noopener">完整提案页 (ZIP) ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Global Window Drag Overlay -->
+  <div class="global-drop-overlay" id="global-drop-overlay" aria-hidden="true">
+    <div class="global-drop-box">
+      <div style="font-size:36px">✦</div>
+      <h2>松开即可即时载入展馆</h2>
+      <p>支持 *-logo-proposals*.html 提案页或独立 .svg 矢量文件（仅本地解析）</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Classic offline-safe scripts (no ES module / fetch required) -->
+  <script src="./showcase/data.js"></script>
+  <script src="./showcase/app.js"></script>
+</body>
+</html>

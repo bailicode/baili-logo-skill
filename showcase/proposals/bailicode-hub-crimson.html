@@ -1,0 +1,1703 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-page-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LOGO 提案画廊模板 · baili-logo</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+
+    :root {
+      --bg: var(--background, #0d0f14);
+      --surface: var(--card, #14171f);
+      --surface-elev: var(--content, #1a1e28);
+      --line: var(--border, rgba(255, 255, 255, 0.10));
+      --line-soft: rgba(255, 255, 255, 0.06);
+      --ink: var(--foreground, #eef0f4);
+      --muted: var(--muted-foreground, #9299a8);
+      --accent: #f0a32a;
+      --accent-ink: #111216;
+      --accent-soft: rgba(240, 163, 42, 0.14);
+      --accent-line: rgba(240, 163, 42, 0.45);
+      --success: #22c55e;
+      --radius: 16px;
+      --radius-sm: 10px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei UI", "Hiragino Sans GB", system-ui, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace;
+    }
+
+    html[data-page-theme="light"] {
+      --bg: var(--background, #f5f6f8);
+      --surface: var(--card, #ffffff);
+      --surface-elev: var(--content, #f0f2f5);
+      --line: var(--border, rgba(17, 24, 39, 0.11));
+      --line-soft: rgba(17, 24, 39, 0.06);
+      --ink: var(--foreground, #111216);
+      --muted: var(--muted-foreground, #5a6375);
+      --accent: #d97706;
+      --accent-ink: #ffffff;
+      --accent-soft: rgba(217, 119, 6, 0.12);
+      --accent-line: rgba(217, 119, 6, 0.48);
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 28px 20px 56px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    @media (min-width: 640px) {
+      .container { padding: 34px 28px 64px; gap: 28px; }
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 14px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .eyebrow-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--accent);
+    }
+
+    h1 {
+      margin: 6px 0 8px;
+      font-size: 26px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    @media (min-width: 640px) {
+      h1 { font-size: 32px; }
+    }
+
+    .subtitle {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+      max-width: 780px;
+    }
+
+    .meta-box {
+      font-size: 12px;
+      color: var(--muted);
+      text-align: left;
+      line-height: 1.65;
+    }
+
+    @media (min-width: 768px) {
+      .meta-box { text-align: right; }
+    }
+
+    .mono { font-family: var(--font-mono); }
+
+    /* Controls bar */
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .tab-strip {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      white-space: nowrap;
+      max-width: 100%;
+      padding-bottom: 2px;
+    }
+
+    .toolbar-right {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 9px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.2;
+      cursor: pointer;
+      transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, opacity 160ms ease;
+      white-space: nowrap;
+    }
+
+    .btn:hover:not(:disabled) {
+      border-color: var(--accent-line);
+      background: var(--surface-elev);
+    }
+
+    .btn:disabled {
+      opacity: 0.6;
+      cursor: wait;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      filter: brightness(1.06);
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .btn[data-active="true"] {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+
+    .btn-soft[data-active="true"] {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: var(--accent-line);
+    }
+
+    /* Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 1024px) {
+      .cards-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .card.is-rec {
+      border-color: var(--accent-line);
+      box-shadow: 0 0 0 1px var(--accent-soft);
+    }
+
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .badge {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    .badge-rec {
+      background: var(--accent-soft);
+      border-color: var(--accent-line);
+      color: var(--accent);
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .card-en {
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--muted);
+      font-family: var(--font-mono);
+      margin-left: 4px;
+    }
+
+    .card-archetype {
+      margin: 3px 0 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .score-box {
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .score-num {
+      font-size: 20px;
+      font-weight: 700;
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.1;
+    }
+
+    .score-label {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Visual Stages */
+    .stage {
+      border-radius: 12px;
+      border: 1px solid var(--line-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 26px 16px;
+      transition: background-color 200ms ease, border-color 200ms ease;
+    }
+
+    .size-strip {
+      border-radius: 12px;
+      border: 1px solid var(--line-soft);
+      padding: 12px 14px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 8px;
+      transition: background-color 200ms ease, border-color 200ms ease;
+    }
+
+    .size-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .size-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .size-label {
+      font-size: 12px;
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .lockup {
+      border-radius: 12px;
+      border: 1px solid var(--line-soft);
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      transition: background-color 200ms ease, border-color 200ms ease;
+    }
+
+    .lockup-text { min-width: 0; line-height: 1.25; }
+    .lockup-zh { font-size: 14px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .lockup-en { font-size: 12px; font-family: var(--font-mono); letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+    /* Construction grid overlay */
+    .construction-layer {
+      opacity: 0;
+      transition: opacity 200ms ease;
+      pointer-events: none;
+    }
+    body[data-grid="on"] .construction-layer { opacity: 1; }
+
+    /* Rationale */
+    .rationale {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+
+    .summary {
+      margin: 0;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .why-box {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+
+    .why-title {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 5px;
+    }
+
+    .why-list {
+      margin: 0;
+      padding-left: 16px;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .why-list li + li { margin-top: 2px; }
+
+    .traits {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .trait {
+      font-size: 12px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    .palette-note {
+      margin: 0;
+      font-size: 12px;
+      color: var(--muted);
+      padding-top: 8px;
+      border-top: 1px solid var(--line);
+    }
+
+    .card-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding-top: 4px;
+    }
+
+    .card-actions-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    /* Section Panels */
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      min-width: 0;
+    }
+
+    .panel-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 10px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .panel-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .panel-desc {
+      margin: 4px 0 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Comparison Strip */
+    .compare-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .compare-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (min-width: 1024px) {
+      .compare-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+
+    .compare-card {
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      background: #101217;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      text-align: center;
+    }
+
+    .compare-sizes {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .compare-slot {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .tray-slot {
+      width: 34px;
+      height: 34px;
+      border-radius: 7px;
+      background: #1b1f27;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .px-zoom {
+      width: 64px;
+      height: 64px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: #1b1f27;
+      image-rendering: pixelated;
+    }
+
+    .compare-name { font-size: 12px; font-weight: 600; color: #f5f6f8; }
+    .compare-note { font-size: 12px; color: #9299a8; }
+
+    /* README Showcase */
+    .readme-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .readme-frame {
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      overflow: hidden;
+      transition: background-color 200ms ease, color 200ms ease;
+    }
+
+    .readme-frame[data-gh-theme="dark"] {
+      background: #0d1117;
+      color: #e6edf3;
+      border-color: #30363d;
+    }
+
+    .readme-frame[data-gh-theme="light"] {
+      background: #ffffff;
+      color: #1f2328;
+      border-color: #d0d7de;
+    }
+
+    .readme-chrome {
+      padding: 8px 14px;
+      font-size: 12px;
+      font-family: var(--font-mono);
+      border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      opacity: 0.8;
+    }
+
+    .readme-body {
+      padding: 28px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 12px;
+    }
+
+    .readme-hero-title {
+      margin: 4px 0 0;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .readme-tagline {
+      margin: 0;
+      font-size: 13px;
+      opacity: 0.8;
+      max-width: 600px;
+    }
+
+    .readme-badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 4px;
+    }
+
+    .gh-badge {
+      font-size: 12px;
+      font-family: var(--font-mono);
+      padding: 3px 9px;
+      border-radius: 5px;
+      background: rgba(128, 128, 128, 0.16);
+      border: 1px solid rgba(128, 128, 128, 0.25);
+    }
+
+    .readme-banner-wrap {
+      width: 100%;
+      max-width: 960px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid rgba(128, 128, 128, 0.25);
+    }
+
+    .readme-banner-wrap svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .code-wrap {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .code-head {
+      padding: 8px 12px;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    pre.snippet {
+      margin: 0;
+      padding: 12px;
+      font-size: 12px;
+      font-family: var(--font-mono);
+      line-height: 1.55;
+      color: var(--ink);
+      overflow-x: auto;
+      white-space: pre;
+    }
+
+    /* Matrix Table */
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      min-width: 680px;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+
+    th, td {
+      padding: 10px 12px;
+      text-align: left;
+      border-bottom: 1px solid var(--line);
+      vertical-align: middle;
+    }
+
+    th {
+      color: var(--muted);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    th.col-rec { color: var(--accent); }
+
+    tr.row-avg td {
+      font-weight: 700;
+      border-bottom: none;
+      background: var(--bg);
+    }
+
+    .p-name { font-weight: 600; color: var(--ink); }
+    .p-desc { font-size: 12px; color: var(--muted); }
+
+    .dots {
+      display: inline-flex;
+      gap: 3px;
+      align-items: center;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--line);
+    }
+
+    .dot.on { background: var(--ink); }
+    .dot.on.rec { background: var(--accent); }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: var(--ink);
+      color: var(--bg);
+      font-size: 12px;
+      font-weight: 600;
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: opacity 180ms ease, transform 180ms ease;
+      z-index: 100;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body data-mode="obsidian" data-grid="off">
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-top">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span id="hdr-eyebrow"></span>
+          </div>
+          <h1 id="hdr-title"></h1>
+          <p class="subtitle" id="hdr-subtitle"></p>
+        </div>
+        <div class="meta-box" id="hdr-meta"></div>
+      </div>
+
+      <div class="toolbar">
+        <div class="tab-strip" role="tablist" aria-label="预览模式切换">
+          <button type="button" class="btn mode-btn" data-mode="obsidian" data-active="true">App 图标（深底）</button>
+          <button type="button" class="btn mode-btn" data-mode="paper" data-active="false">浅色纸感</button>
+          <button type="button" class="btn mode-btn" data-mode="mono-dark" data-active="false">纯黑单色（1-Bit）</button>
+          <button type="button" class="btn mode-btn" data-mode="mono-light" data-active="false">纯白反色（1-Bit）</button>
+        </div>
+        <div class="toolbar-right">
+          <button id="grid-btn" type="button" class="btn btn-soft" data-active="false" aria-pressed="false">结构网格线</button>
+          <button id="page-theme-btn" type="button" class="btn">切换浅色网页</button>
+          <button id="download-all-btn" type="button" class="btn btn-primary">打包下载全部提案 (.zip)</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Proposal Cards -->
+    <section id="proposals-grid" class="cards-grid" aria-label="LOGO 提案列表"></section>
+
+    <!-- Scale Comparison (16~64 + 16px pixel zoom + optional Legacy) -->
+    <section class="panel" aria-label="关键尺度对比">
+      <div class="panel-head">
+        <div>
+          <h2 class="panel-title" id="compare-title">旧版 vs 新版 · 关键尺度对比</h2>
+          <p class="panel-desc" id="compare-desc"></p>
+        </div>
+        <span class="mono" style="font-size:12px;color:var(--muted)">64px 桌面 / 16px 托盘实寸 / 16→64px 像素放大</span>
+      </div>
+      <div id="compare-grid" class="compare-grid"></div>
+    </section>
+
+    <!-- README.md Display Preview -->
+    <section class="panel" aria-label="README.md 大图与横幅展示预览">
+      <div class="panel-head">
+        <div>
+          <h2 class="panel-title">README.md 展示预览（大 LOGO &amp; 顶部横幅）</h2>
+          <p class="panel-desc">模拟 GitHub Dark / Light 渲染效果；下载的 ZIP 包已内置 <span class="mono">readme-logo-512.png</span> 与 <span class="mono">readme-banner-dark/light.png</span>（1280×360）。</p>
+        </div>
+        <div class="readme-controls">
+          <div id="readme-proposal-tabs" class="tab-strip"></div>
+          <div class="tab-strip">
+            <button type="button" class="btn readme-style-btn" data-style="hero" data-active="true">居中大 LOGO</button>
+            <button type="button" class="btn readme-style-btn" data-style="banner" data-active="false">顶部横幅</button>
+            <button type="button" class="btn readme-gh-btn" data-gh="dark" data-active="true">GitHub 暗色</button>
+            <button type="button" class="btn readme-gh-btn" data-gh="light" data-active="false">GitHub 亮色</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="readme-frame" class="readme-frame" data-gh-theme="dark">
+        <div class="readme-chrome">
+          <span id="readme-repo-label">README.md</span>
+          <span id="readme-size-label">Preview · GitHub Dark</span>
+        </div>
+        <div id="readme-body" class="readme-body"></div>
+      </div>
+
+      <div class="code-wrap">
+        <div class="code-head">
+          <span>Markdown 暗/亮自适应嵌入代码（可随 ZIP 中的 README-SNIPPET.md 直接使用）</span>
+          <button id="copy-readme-btn" type="button" class="btn">复制 Markdown</button>
+        </div>
+        <pre id="readme-snippet" class="snippet"></pre>
+      </div>
+    </section>
+
+    <!-- 7 Principles Matrix -->
+    <section class="panel" aria-label="七大设计原则横向评估">
+      <div class="panel-head">
+        <div>
+          <h2 class="panel-title">七大设计原则横向评估</h2>
+          <p class="panel-desc">满分 5 分 · 按跨平台、多语言、16px 极小尺寸、1-Bit 单色与 10 年耐久性评估。</p>
+        </div>
+        <span style="font-size:12px;color:var(--muted)">均分最高方案以琥珀金标注</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead id="matrix-head"></thead>
+          <tbody id="matrix-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // =========================================================================
+    // LOGO_STUDIO_DATA — 替换此数据块即可生成任意品牌的新版离线提案画廊
+    // =========================================================================
+    const LOGO_STUDIO_DATA = {
+      brand: {
+        nameZh: "百里觅码",
+        nameEn: "BailiCode",
+        slug: "bailicode-hub",
+        tagline: "开源仓库全览索引 —— 每期一个硬核 GitHub 开源项目，直出中文核心用途，免翻简介一眼挑中趁手工具。",
+        repoLabel: "bailicode/hub",
+        date: "2026-12-23",
+        palette: {
+          darkBgTop: "#1B222C",
+          darkBgBottom: "#0D1015",
+          lightBg: "#F6F3EC",
+          accentDark: "#F06449",
+          accentLight: "#C93B2B",
+          inkDark: "#EDEAE1",
+          inkLight: "#15161A",
+        },
+      },
+      legacy: {
+        enabled: true,
+        label: "旧版 · 放大镜代码",
+        note: "16×16 下 </> 与手柄粘连糊成灰团；依赖深绿渐变底，无法退化为 1-Bit 单色。",
+        scores: [1, 2, 1, 2, 1, 2, 2],
+        svgInner: `<rect x="0" y="0" width="160" height="160" rx="36" fill="#0F3D3E"/><circle cx="74" cy="72" r="40" fill="#F5B942"/><path d="M 103 101 L 134 132" fill="none" stroke="#F5B942" stroke-width="14" stroke-linecap="round"/><path d="M 62 58 L 48 72 L 62 86 M 86 58 L 100 72 L 86 86 M 82 52 L 66 92" fill="none" stroke="#0F3D3E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>`,
+      },
+      principles: [
+        { name: "1. 独特性", desc: "是否摆脱高频模板符号" },
+        { name: "2. 辨识度", desc: "16px / 远距瞬间可辨" },
+        { name: "3. 延展性", desc: "暗/亮/单色/印制通吃" },
+        { name: "4. 记忆度", desc: "5 秒餐巾纸默画测试" },
+        { name: "5. 普适性", desc: "超越单一功能、跨语言" },
+        { name: "6. 前瞻性", desc: "10 年后依然不过时" },
+        { name: "7. 简洁性", desc: "无多余修饰与渐变依赖" },
+      ],
+      proposals: [
+        {
+          id: "a",
+          tag: "方案一",
+          archetype: "麦当劳范式 · 建筑级首字母",
+          recommended: false,
+          title: "百字骨架",
+          enTitle: "The Bai Monolith",
+          summary: "以「百」字极简建筑骨架为骨，顶横与中横以印章红点睛，两道留白暗藏期号条目。",
+          whyDesigned: [
+            "直接取品牌名「百里觅码」首字的雕塑化骨架，中文受众一眼建立名称直觉，顶横如印章盖下的期号标头。",
+            "「日」形内腔由 14 单位中横分为上下两格，隐喻按期号编排的索引条目；中横以印章红点亮，呼应站点 --seal 变量。",
+            "主笔触 22 单位、关键负空间通道 15 单位，均高于 16px 阈值；1-Bit 单色下全靠两道留白即可读出「百」字。",
+          ],
+          traits: ["中文名强关联", "建筑级厚重", "印章红点睛"],
+          paletteNote: "深底为朱红顶横＋米白字身＋朱红中横；浅底为墨黑字身＋印章红中横；1-Bit 单色无损。",
+          scores: [4, 4, 5, 5, 4, 5, 5],
+          renderGlyph(c) {
+            return `<rect x="28" y="22" width="104" height="22" fill="${c.main}"/><path fill="${c.arm}" fill-rule="evenodd" d="M 38 58 H 122 V 138 H 38 Z M 60 78 V 120 H 100 V 78 Z"/><rect x="60" y="93" width="40" height="14" fill="${c.core}"/>`;
+          },
+          renderGrid(g) {
+            return `<rect x="20" y="20" width="120" height="120" fill="none" stroke="${g.axis}" stroke-width="0.7" stroke-dasharray="3 3"/><line x1="80" y1="10" x2="80" y2="150" stroke="${g.stroke}" stroke-width="0.7" stroke-dasharray="2 2"/><line x1="28" y1="100" x2="132" y2="100" stroke="${g.stroke}" stroke-width="0.7" stroke-dasharray="2 2"/>`;
+          },
+        },
+        {
+          id: "b",
+          tag: "方案二",
+          archetype: "奥迪范式 · 纯粹几何结构",
+          recommended: true,
+          title: "开卷索引",
+          enTitle: "Open Index",
+          summary: "零字母开口方环与中心锚定方块：右上缺口象征持续收录的开放目录，中心朱红方块即「一眼觅得」的当期仓库。",
+          whyDesigned: [
+            "彻底去字母、去行业符号，仅用两个基础几何形承载「按期号编排 + 一眼觅得」的核心价值，跨中/英/日零文化壁垒。",
+            "右上 20 单位开口把封闭方框转为「开放目录 / 反索引」的动词感；中心 30×30 朱红方块是被高亮命中的条目，四周 15 单位等距留白形成精密同心秩序。",
+            "主环厚 20 单位、四个内腔通道 ≥15 单位，16×16 下开口与中心红点均不粘连；1-Bit 纯黑/纯白仅靠留白即可分出三层结构。",
+          ],
+          traits: ["零字母跨语言", "开口目录隐喻", "16px 极锐利"],
+          paletteNote: "深底为米白开口环＋朱红锚点；浅底为墨黑开口环＋印章红锚点；1-Bit 单色三层结构完整保留。",
+          scores: [5, 5, 5, 5, 5, 5, 5],
+          renderGlyph(c) {
+            return `<path fill="${c.arm}" fill-rule="evenodd" d="M 30 30 H 110 V 50 H 130 V 130 H 30 Z M 50 50 H 110 V 110 H 50 Z"/><rect x="65" y="65" width="30" height="30" rx="4" fill="${c.core}"/>`;
+          },
+          renderGrid(g) {
+            return `<rect x="20" y="20" width="120" height="120" fill="none" stroke="${g.axis}" stroke-width="0.7" stroke-dasharray="3 3"/><rect x="30" y="30" width="100" height="100" fill="none" stroke="${g.stroke}" stroke-width="0.8"/><rect x="50" y="50" width="60" height="60" fill="none" stroke="${g.stroke}" stroke-width="0.8"/><line x1="80" y1="10" x2="80" y2="150" stroke="${g.axis}" stroke-width="0.7" stroke-dasharray="2 2"/>`;
+          },
+        },
+        {
+          id: "c",
+          tag: "方案三",
+          archetype: "包豪斯范式 · 朱文圆印",
+          recommended: false,
+          title: "斜切鉴章",
+          enTitle: "Split Seal",
+          summary: "以 45° 斜缝一分为二的圆形鉴章，呼应站点印章红与「逐期翻页、倒序收录」的编辑部节奏。",
+          whyDesigned: [
+            "用一枚斜切圆印转译「百里觅码」的编辑部认证感，与站点 --seal 朱红及按期号倒序的短视频节奏同源。",
+            "45° 倾角带来「翻页 / 检索」的势能，同时保持圆形外轮廓的高度对称；16 单位斜缝以镜像留白切开两半，等粗饱满、无细碎笔画。",
+            "整体为 r=62 的单一圆轮廓，5 秒餐巾纸默画即可复述；1-Bit 单色下斜缝仍是唯一且锐利的识别特征。",
+          ],
+          traits: ["编辑部印章感", "45° 翻页势能", "一笔可默画"],
+          paletteNote: "深底为米白上弧＋朱红下弧；浅底为墨黑上弧＋印章红下弧；1-Bit 单色靠斜缝维持完整识别。",
+          scores: [5, 5, 5, 4, 5, 5, 5],
+          renderGlyph(c) {
+            return `<g transform="rotate(-45 80 80)"><path fill="${c.arm}" d="M 18.52 72 A 62 62 0 0 1 141.48 72 Z"/><path fill="${c.core}" d="M 18.52 88 A 62 62 0 0 0 141.48 88 Z"/></g>`;
+          },
+          renderGrid(g) {
+            return `<rect x="20" y="20" width="120" height="120" fill="none" stroke="${g.axis}" stroke-width="0.7" stroke-dasharray="3 3"/><circle cx="80" cy="80" r="62" fill="none" stroke="${g.stroke}" stroke-width="0.8"/><g transform="rotate(-45 80 80)"><line x1="18.52" y1="72" x2="141.48" y2="72" stroke="${g.axis}" stroke-width="0.7" stroke-dasharray="2 2"/><line x1="18.52" y1="88" x2="141.48" y2="88" stroke="${g.axis}" stroke-width="0.7" stroke-dasharray="2 2"/></g>`;
+          },
+        },
+      ],
+    };
+
+    // =========================================================================
+    // 零依赖纯 JS 引擎：SVG 构建、UTF-8 Base64、多分辨率 ICO 与 ZIP 打包
+    // =========================================================================
+    const PAL = LOGO_STUDIO_DATA.brand.palette;
+    let uidSeq = 0;
+
+    function xmlEsc(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function utf8Bytes(str) {
+      if (typeof TextEncoder !== 'undefined') return new TextEncoder().encode(str);
+      const out = [];
+      for (let i = 0; i < str.length; i++) {
+        let code = str.charCodeAt(i);
+        if (code < 0x80) out.push(code);
+        else if (code < 0x800) out.push(0xc0 | (code >> 6), 0x80 | (code & 0x3f));
+        else if (code < 0xd800 || code >= 0xe000) out.push(0xe0 | (code >> 12), 0x80 | ((code >> 6) & 0x3f), 0x80 | (code & 0x3f));
+        else {
+          i++;
+          code = 0x10000 + (((code & 0x3ff) << 10) | (str.charCodeAt(i) & 0x3ff));
+          out.push(0xf0 | (code >> 18), 0x80 | ((code >> 12) & 0x3f), 0x80 | ((code >> 6) & 0x3f), 0x80 | (code & 0x3f));
+        }
+      }
+      return new Uint8Array(out);
+    }
+
+    function utf8ToBase64(str) {
+      const bytes = utf8Bytes(str);
+      let bin = '';
+      const chunk = 0x8000;
+      for (let i = 0; i < bytes.length; i += chunk) {
+        bin += String.fromCharCode.apply(null, bytes.subarray(i, i + chunk));
+      }
+      return btoa(bin);
+    }
+
+    function colorsForMode(mode) {
+      if (mode === 'paper') return { main: PAL.inkLight, arm: PAL.inkLight, core: PAL.accentLight };
+      if (mode === 'mono-dark') return { main: '#111216', arm: '#111216', core: '#111216' };
+      if (mode === 'mono-light') return { main: '#FFFFFF', arm: '#FFFFFF', core: '#FFFFFF' };
+      return { main: PAL.accentDark, arm: PAL.inkDark, core: PAL.accentDark };
+    }
+
+    function modeTheme(mode) {
+      if (mode === 'paper') {
+        return { stageBg: PAL.lightBg, stageBorder: 'rgba(17,24,39,0.10)', labelColor: '#47505e', lockupBg: '#FFFFFF', lockupText: '#111216', lockupSub: '#697385', squircle: false, stroke: 'rgba(217,119,6,0.58)', axis: 'rgba(3,105,161,0.45)' };
+      }
+      if (mode === 'mono-dark') {
+        return { stageBg: '#FFFFFF', stageBorder: 'rgba(17,24,39,0.14)', labelColor: '#47505e', lockupBg: '#FFFFFF', lockupText: '#111216', lockupSub: '#47505e', squircle: false, stroke: 'rgba(217,119,6,0.58)', axis: 'rgba(17,24,39,0.34)' };
+      }
+      if (mode === 'mono-light') {
+        return { stageBg: '#0C0D10', stageBorder: 'rgba(255,255,255,0.12)', labelColor: '#b6bcc8', lockupBg: '#0C0D10', lockupText: '#FFFFFF', lockupSub: '#b6bcc8', squircle: false, stroke: 'rgba(240,163,42,0.58)', axis: 'rgba(255,255,255,0.36)' };
+      }
+      return { stageBg: '#16181D', stageBorder: 'rgba(255,255,255,0.09)', labelColor: '#a6aebf', lockupBg: '#0C0D10', lockupText: '#f5f6f8', lockupSub: '#8b93a5', squircle: true, stroke: 'rgba(240,163,42,0.56)', axis: 'rgba(125,211,252,0.48)' };
+    }
+
+    function buildStandaloneSVG(proposal, mode, size = 160, includeGrid = false) {
+      const gradId = `bl-bg-${proposal.id}-${++uidSeq}`;
+      const colors = colorsForMode(mode);
+      const t = modeTheme(mode);
+      const title = xmlEsc(`${LOGO_STUDIO_DATA.brand.nameZh} · ${proposal.title}`);
+      const glyph = proposal.renderGlyph(colors);
+      const grid = includeGrid && proposal.renderGrid ? `<g class="construction-layer">${proposal.renderGrid(t)}</g>` : '';
+
+      if (mode === 'obsidian') {
+        return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="${size}" height="${size}" role="img"><title>${title}</title><defs><linearGradient id="${gradId}" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="${PAL.darkBgTop}"/><stop offset="100%" stop-color="${PAL.darkBgBottom}"/></linearGradient></defs><rect x="0" y="0" width="160" height="160" rx="36" fill="url(#${gradId})"/><rect x="1" y="1" width="158" height="158" rx="35" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1.5"/><g transform="translate(80 80) scale(0.78) translate(-80 -80)">${glyph}${grid}</g></svg>`;
+      }
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="${size}" height="${size}" role="img"><title>${title}</title>${glyph}${grid}</svg>`;
+    }
+
+    function buildWordmarkSVG(proposal, theme = 'dark') {
+      const isDark = theme === 'dark';
+      const gradId = `wm-bg-${proposal.id}-${++uidSeq}`;
+      const colors = isDark ? colorsForMode('obsidian') : colorsForMode('paper');
+      const bg = isDark ? '#0D1117' : '#FFFFFF';
+      const ink = isDark ? '#F5F6F8' : '#111216';
+      const sub = isDark ? '#8B93A5' : '#5A6375';
+      const b = LOGO_STUDIO_DATA.brand;
+      const iconBlock = isDark
+        ? `<defs><linearGradient id="${gradId}" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="${PAL.darkBgTop}"/><stop offset="100%" stop-color="${PAL.darkBgBottom}"/></linearGradient></defs><g transform="translate(36 28) scale(0.65)"><rect x="0" y="0" width="160" height="160" rx="36" fill="url(#${gradId})"/><rect x="1" y="1" width="158" height="158" rx="35" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="1.5"/><g transform="translate(80 80) scale(0.78) translate(-80 -80)">${proposal.renderGlyph(colors)}</g></g>`
+        : `<g transform="translate(36 28) scale(0.65)">${proposal.renderGlyph(colors)}</g>`;
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160" role="img"><title>${xmlEsc(b.nameZh)} ${xmlEsc(b.nameEn)}</title><rect x="0" y="0" width="640" height="160" rx="18" fill="${bg}"/>${iconBlock}<text x="166" y="84" fill="${ink}" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.5">${xmlEsc(b.nameZh)}</text><text x="168" y="116" fill="${sub}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" letter-spacing="4">${xmlEsc(b.nameEn.toUpperCase())}</text></svg>`;
+    }
+
+    function buildReadmeBannerSVG(proposal, theme = 'dark') {
+      const isDark = theme === 'dark';
+      const gradId = `bn-bg-${proposal.id}-${++uidSeq}`;
+      const icoGradId = `bn-ico-${proposal.id}-${++uidSeq}`;
+      const colors = isDark ? colorsForMode('obsidian') : colorsForMode('paper');
+      const bgA = isDark ? '#12151c' : '#f8f9fb';
+      const bgB = isDark ? '#090b0f' : '#eef0f4';
+      const border = isDark ? 'rgba(255,255,255,0.10)' : 'rgba(17,24,39,0.10)';
+      const ink = isDark ? '#f5f6f8' : '#111216';
+      const sub = isDark ? '#98a1b3' : '#4f5869';
+      const accent = isDark ? PAL.accentDark : PAL.accentLight;
+      const b = LOGO_STUDIO_DATA.brand;
+      const shortTag = b.tagline.length > 54 ? b.tagline.slice(0, 54) + '…' : b.tagline;
+
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img"><title>${xmlEsc(b.nameZh)} ${xmlEsc(b.nameEn)} Banner</title><defs><linearGradient id="${gradId}" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${bgA}"/><stop offset="100%" stop-color="${bgB}"/></linearGradient><linearGradient id="${icoGradId}" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="${PAL.darkBgTop}"/><stop offset="100%" stop-color="${PAL.darkBgBottom}"/></linearGradient></defs><rect x="0" y="0" width="1280" height="360" rx="22" fill="url(#${gradId})"/><rect x="1" y="1" width="1278" height="358" rx="21" fill="none" stroke="${border}" stroke-width="2"/><circle cx="1140" cy="70" r="190" fill="${accent}" opacity="${isDark ? '0.09' : '0.07'}"/><g transform="translate(86 90) scale(1.125)"><rect x="0" y="0" width="160" height="160" rx="36" fill="url(#${icoGradId})"/><rect x="1" y="1" width="158" height="158" rx="35" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="1.5"/><g transform="translate(80 80) scale(0.78) translate(-80 -80)">${proposal.renderGlyph(isDark ? colors : colorsForMode('obsidian'))}</g></g><rect x="316" y="106" width="84" height="4" rx="2" fill="${accent}"/><text x="316" y="176" fill="${ink}" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="64" font-weight="700" letter-spacing="-1">${xmlEsc(b.nameZh)}</text><text x="318" y="218" fill="${accent}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="600" letter-spacing="5">${xmlEsc(b.nameEn.toUpperCase())}  ·  ${xmlEsc(b.repoLabel)}</text><text x="318" y="264" fill="${sub}" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="24">${xmlEsc(shortTag)}</text></svg>`;
+    }
+
+    function buildLegacySVG(size = 160) {
+      if (!LOGO_STUDIO_DATA.legacy || !LOGO_STUDIO_DATA.legacy.enabled) return '';
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="${size}" height="${size}" role="img"><title>${xmlEsc(LOGO_STUDIO_DATA.legacy.label)}</title>${LOGO_STUDIO_DATA.legacy.svgInner}</svg>`;
+    }
+
+    function buildReadmeSnippet(proposal) {
+      const b = LOGO_STUDIO_DATA.brand;
+      return [
+        `<!-- 方案：${proposal.tag} · ${proposal.title} (${proposal.enTitle}) -->`,
+        `<!-- 方式 A：居中大 LOGO（适合简洁开源主页） -->`,
+        `<p align="center">`,
+        `  <picture>`,
+        `    <source media="(prefers-color-scheme: dark)" srcset="./assets/svg/logo-app-icon.svg">`,
+        `    <source media="(prefers-color-scheme: light)" srcset="./assets/svg/logo-mark-light.svg">`,
+        `    <img alt="${b.nameZh} ${b.nameEn}" src="./assets/png/readme-logo-512.png" width="128">`,
+        `  </picture>`,
+        `</p>`,
+        `<h1 align="center">${b.nameZh} · ${b.nameEn}</h1>`,
+        `<p align="center">${b.tagline}</p>`,
+        ``,
+        `<!-- 方式 B：顶部高清自适应横幅（1280×360，GitHub 暗/亮自动切换） -->`,
+        `<p align="center">`,
+        `  <picture>`,
+        `    <source media="(prefers-color-scheme: dark)" srcset="./assets/png/readme-banner-dark.png">`,
+        `    <source media="(prefers-color-scheme: light)" srcset="./assets/png/readme-banner-light.png">`,
+        `    <img alt="${b.nameZh} Banner" src="./assets/png/readme-banner-dark.png" width="100%">`,
+        `  </picture>`,
+        `</p>`,
+      ].join('\n');
+    }
+
+    // CRC32 table (IEEE 802.3)
+    const CRC_TABLE = (() => {
+      const t = new Uint32Array(256);
+      for (let i = 0; i < 256; i++) {
+        let c = i;
+        for (let k = 0; k < 8; k++) c = (c & 1) ? (0xedb88320 ^ (c >>> 1)) : (c >>> 1);
+        t[i] = c >>> 0;
+      }
+      return t;
+    })();
+
+    function crc32(bytes) {
+      let c = 0xffffffff;
+      for (let i = 0; i < bytes.length; i++) c = CRC_TABLE[(c ^ bytes[i]) & 0xff] ^ (c >>> 8);
+      return (c ^ 0xffffffff) >>> 0;
+    }
+
+    // Pure zero-dependency ZIP writer (STORE method, UTF-8 filenames flag 0x0800)
+    function createZip(entries) {
+      const locals = [];
+      const centrals = [];
+      let offset = 0;
+
+      for (const entry of entries) {
+        const nameBytes = utf8Bytes(entry.name.replace(/^\/+/, ''));
+        const data = typeof entry.data === 'string' ? utf8Bytes(entry.data) : (entry.data instanceof Uint8Array ? entry.data : new Uint8Array(entry.data));
+        const crc = crc32(data);
+        const size = data.length;
+
+        const lh = new Uint8Array(30 + nameBytes.length);
+        const lv = new DataView(lh.buffer);
+        lv.setUint32(0, 0x04034b50, true);
+        lv.setUint16(4, 20, true);
+        lv.setUint16(6, 0x0800, true);
+        lv.setUint16(8, 0, true);
+        lv.setUint16(10, 0, true);
+        lv.setUint16(12, 0x5521, true);
+        lv.setUint32(14, crc, true);
+        lv.setUint32(18, size, true);
+        lv.setUint32(22, size, true);
+        lv.setUint16(26, nameBytes.length, true);
+        lv.setUint16(28, 0, true);
+        lh.set(nameBytes, 30);
+
+        locals.push(lh, data);
+
+        const ch = new Uint8Array(46 + nameBytes.length);
+        const cv = new DataView(ch.buffer);
+        cv.setUint32(0, 0x02014b50, true);
+        cv.setUint16(4, 20, true);
+        cv.setUint16(6, 20, true);
+        cv.setUint16(8, 0x0800, true);
+        cv.setUint16(10, 0, true);
+        cv.setUint16(12, 0, true);
+        cv.setUint16(14, 0x5521, true);
+        cv.setUint32(16, crc, true);
+        cv.setUint32(20, size, true);
+        cv.setUint32(24, size, true);
+        cv.setUint16(28, nameBytes.length, true);
+        cv.setUint16(30, 0, true);
+        cv.setUint16(32, 0, true);
+        cv.setUint16(34, 0, true);
+        cv.setUint16(36, 0, true);
+        cv.setUint32(38, 0, true);
+        cv.setUint32(42, offset, true);
+        ch.set(nameBytes, 46);
+
+        centrals.push(ch);
+        offset += lh.length + data.length;
+      }
+
+      const cdSize = centrals.reduce((s, b) => s + b.length, 0);
+      const eocd = new Uint8Array(22);
+      const ev = new DataView(eocd.buffer);
+      ev.setUint32(0, 0x06054b50, true);
+      ev.setUint16(4, 0, true);
+      ev.setUint16(6, 0, true);
+      ev.setUint16(8, entries.length, true);
+      ev.setUint16(10, entries.length, true);
+      ev.setUint32(12, cdSize, true);
+      ev.setUint32(16, offset, true);
+      ev.setUint16(20, 0, true);
+
+      const total = offset + cdSize + eocd.length;
+      const out = new Uint8Array(total);
+      let pos = 0;
+      for (const b of locals) { out.set(b, pos); pos += b.length; }
+      for (const b of centrals) { out.set(b, pos); pos += b.length; }
+      out.set(eocd, pos);
+      return out;
+    }
+
+    // Standard PNG-in-ICO multi-resolution container
+    function createIco(frames) {
+      const count = frames.length;
+      const headerSize = 6 + count * 16;
+      const total = headerSize + frames.reduce((s, f) => s + f.bytes.length, 0);
+      const out = new Uint8Array(total);
+      const dv = new DataView(out.buffer);
+      dv.setUint16(0, 0, true);
+      dv.setUint16(2, 1, true);
+      dv.setUint16(4, count, true);
+
+      let offset = headerSize;
+      frames.forEach((f, i) => {
+        const entryOff = 6 + i * 16;
+        out[entryOff] = f.size >= 256 ? 0 : f.size;
+        out[entryOff + 1] = f.size >= 256 ? 0 : f.size;
+        out[entryOff + 2] = 0;
+        out[entryOff + 3] = 0;
+        dv.setUint16(entryOff + 4, 1, true);
+        dv.setUint16(entryOff + 6, 32, true);
+        dv.setUint32(entryOff + 8, f.bytes.length, true);
+        dv.setUint32(entryOff + 12, offset, true);
+        out.set(f.bytes, offset);
+        offset += f.bytes.length;
+      });
+      return out;
+    }
+
+    function svgToPngBytes(svgText, width, height = width) {
+      return new Promise((resolve, reject) => {
+        const img = new Image();
+        img.onload = () => {
+          const canvas = document.createElement('canvas');
+          canvas.width = width;
+          canvas.height = height;
+          const ctx = canvas.getContext('2d');
+          ctx.imageSmoothingEnabled = true;
+          ctx.imageSmoothingQuality = 'high';
+          ctx.clearRect(0, 0, width, height);
+          ctx.drawImage(img, 0, 0, width, height);
+          canvas.toBlob((blob) => {
+            if (!blob) { reject(new Error('PNG export failed')); return; }
+            blob.arrayBuffer().then((buf) => resolve(new Uint8Array(buf))).catch(reject);
+          }, 'image/png');
+        };
+        img.onerror = () => reject(new Error('SVG rasterize failed'));
+        img.src = 'data:image/svg+xml;base64,' + utf8ToBase64(svgText);
+      });
+    }
+
+    function triggerDownload(bytes, filename, mime = 'application/octet-stream') {
+      const blob = bytes instanceof Blob ? bytes : new Blob([bytes], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1500);
+    }
+
+    // Export pure helpers for automated verification (scripts/validate.mjs)
+    if (typeof window !== 'undefined') {
+      window.__BAILI_LOGO_ENGINE__ = {
+        LOGO_STUDIO_DATA,
+        crc32,
+        createZip,
+        createIco,
+        utf8ToBase64,
+        buildStandaloneSVG,
+        buildWordmarkSVG,
+        buildReadmeBannerSVG,
+        buildReadmeSnippet,
+      };
+    }
+
+    async function collectProposalEntries(proposal, fullPack = true, prefix = '') {
+      const p = prefix ? `${prefix}/` : '';
+      const appSvg = buildStandaloneSVG(proposal, 'obsidian', 160, false);
+      const markDarkSvg = buildStandaloneSVG(proposal, 'mono-light', 160, false);
+      const markLightSvg = buildStandaloneSVG(proposal, 'paper', 160, false);
+      const monoBlackSvg = buildStandaloneSVG(proposal, 'mono-dark', 160, false);
+      const monoWhiteSvg = buildStandaloneSVG(proposal, 'mono-light', 160, false);
+      const heroSvg = buildStandaloneSVG(proposal, 'obsidian', 512, false);
+      const wordDarkSvg = buildWordmarkSVG(proposal, 'dark');
+      const wordLightSvg = buildWordmarkSVG(proposal, 'light');
+      const bannerDarkSvg = buildReadmeBannerSVG(proposal, 'dark');
+      const bannerLightSvg = buildReadmeBannerSVG(proposal, 'light');
+
+      const entries = [
+        { name: `${p}svg/logo-app-icon.svg`, data: appSvg },
+        { name: `${p}svg/logo-mark-dark.svg`, data: markDarkSvg },
+        { name: `${p}svg/logo-mark-light.svg`, data: markLightSvg },
+        { name: `${p}svg/logo-mono-black.svg`, data: monoBlackSvg },
+        { name: `${p}svg/logo-mono-white.svg`, data: monoWhiteSvg },
+        { name: `${p}svg/logo-readme-hero.svg`, data: heroSvg },
+        { name: `${p}svg/logo-wordmark-dark.svg`, data: wordDarkSvg },
+        { name: `${p}svg/logo-wordmark-light.svg`, data: wordLightSvg },
+        { name: `${p}README-SNIPPET.md`, data: buildReadmeSnippet(proposal) },
+      ];
+
+      const sizes = fullPack ? [16, 24, 32, 48, 64, 128, 256, 512, 1024] : [16, 32, 64, 512];
+      const pngMap = {};
+      for (const sz of sizes) {
+        const bytes = await svgToPngBytes(appSvg, sz, sz);
+        pngMap[sz] = bytes;
+        entries.push({ name: `${p}png/icon-${sz}.png`, data: bytes });
+      }
+
+      if (fullPack) {
+        entries.push({ name: `${p}png/mark-64.png`, data: await svgToPngBytes(markLightSvg, 64, 64) });
+        entries.push({ name: `${p}png/mark-512.png`, data: await svgToPngBytes(markLightSvg, 512, 512) });
+        entries.push({ name: `${p}png/readme-logo-512.png`, data: pngMap[512] });
+        entries.push({ name: `${p}png/readme-banner-dark.png`, data: await svgToPngBytes(bannerDarkSvg, 1280, 360) });
+        entries.push({ name: `${p}png/readme-banner-light.png`, data: await svgToPngBytes(bannerLightSvg, 1280, 360) });
+        entries.push({
+          name: `${p}ico/favicon.ico`,
+          data: createIco([16, 24, 32, 48, 64].map((sz) => ({ size: sz, bytes: pngMap[sz] }))),
+        });
+        entries.push({
+          name: `${p}ico/appicon.ico`,
+          data: createIco([16, 24, 32, 48, 64, 128, 256].map((sz) => ({ size: sz, bytes: pngMap[sz] }))),
+        });
+      } else {
+        entries.push({
+          name: `${p}ico/favicon.ico`,
+          data: createIco([16, 32, 64].map((sz) => ({ size: sz, bytes: pngMap[sz] }))),
+        });
+      }
+      return entries;
+    }
+
+    // =========================================================================
+    // UI 渲染与交互
+    // =========================================================================
+    let currentMode = 'obsidian';
+    let readmeProposalId = (LOGO_STUDIO_DATA.proposals.find((p) => p.recommended) || LOGO_STUDIO_DATA.proposals[0]).id;
+    let readmeStyle = 'hero';
+    let readmeGhTheme = 'dark';
+    let toastTimer = null;
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2400);
+    }
+
+    async function copyText(text, successMsg) {
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(successMsg);
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+        showToast(successMsg);
+      }
+    }
+
+    function renderHeader() {
+      const b = LOGO_STUDIO_DATA.brand;
+      document.getElementById('hdr-eyebrow').textContent = `${b.nameZh} · ${b.nameEn} (${b.repoLabel}) 视觉识别重塑`;
+      document.getElementById('hdr-title').textContent = `${LOGO_STUDIO_DATA.proposals.length} 套经典范式 LOGO 提案`;
+      document.getElementById('hdr-subtitle').textContent = `围绕七大设计原则（独特性 / 辨识度 / 延展性 / 记忆度 / 普适性 / 前瞻性 / 简洁性）构建，内置 16~64 实寸压测、README 暗/亮展示预览与零依赖离线 ZIP/PNG/ICO 一键打包下载。`;
+      document.getElementById('hdr-meta').innerHTML = `
+        <div>基准画布：<span class="mono" style="color:var(--ink)">160 × 160</span> 矢量母版</div>
+        <div>交付日期：<span class="mono" style="color:var(--ink)">${xmlEsc(b.date)}</span> · 离线单文件可用</div>
+      `;
+    }
+
+    function renderCards() {
+      const t = modeTheme(currentMode);
+      const sizes = [16, 24, 32, 48, 64];
+      const grid = document.getElementById('proposals-grid');
+
+      grid.innerHTML = LOGO_STUDIO_DATA.proposals.map((p) => {
+        const avg = (p.scores.reduce((a, b) => a + b, 0) / p.scores.length).toFixed(1);
+        return `
+          <article class="card ${p.recommended ? 'is-rec' : ''}">
+            <div class="card-head">
+              <div>
+                <div class="badge-row">
+                  <span class="badge">${xmlEsc(p.tag)}</span>
+                  ${p.recommended ? '<span class="badge badge-rec">首选推荐</span>' : ''}
+                </div>
+                <h2 class="card-title">${xmlEsc(p.title)}<span class="card-en">${xmlEsc(p.enTitle)}</span></h2>
+                <p class="card-archetype">${xmlEsc(p.archetype)}</p>
+              </div>
+              <div class="score-box">
+                <div class="score-num">${avg}</div>
+                <div class="score-label">原则均分</div>
+              </div>
+            </div>
+
+            <div class="stage" style="background:${t.stageBg};border-color:${t.stageBorder}">
+              ${buildStandaloneSVG(p, currentMode, 152, true)}
+            </div>
+
+            <div class="size-strip" style="background:${t.stageBg};border-color:${t.stageBorder}">
+              ${sizes.map((sz) => `
+                <div class="size-item">
+                  <div class="size-box" style="width:${sz}px;height:${sz}px">
+                    ${buildStandaloneSVG(p, currentMode, sz, false)}
+                  </div>
+                  <span class="size-label" style="color:${t.labelColor}">${sz}</span>
+                </div>
+              `).join('')}
+            </div>
+
+            <div class="lockup" style="background:${t.lockupBg};border-color:${t.stageBorder}">
+              ${buildStandaloneSVG(p, currentMode, 32, false)}
+              <div class="lockup-text">
+                <div class="lockup-zh" style="color:${t.lockupText}">${xmlEsc(LOGO_STUDIO_DATA.brand.nameZh)}</div>
+                <div class="lockup-en" style="color:${t.lockupSub}">${xmlEsc(LOGO_STUDIO_DATA.brand.nameEn)}</div>
+              </div>
+            </div>
+
+            <div class="rationale">
+              <p class="summary">${xmlEsc(p.summary)}</p>
+              <div class="why-box">
+                <div class="why-title">为什么这样设计</div>
+                <ul class="why-list">
+                  ${p.whyDesigned.map((w) => `<li>${xmlEsc(w)}</li>`).join('')}
+                </ul>
+              </div>
+              <div class="traits">
+                ${p.traits.map((tr) => `<span class="trait">${xmlEsc(tr)}</span>`).join('')}
+              </div>
+              <p class="palette-note">${xmlEsc(p.paletteNote)}</p>
+            </div>
+
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary" data-action="zip" data-id="${p.id}">打包下载可用包 (.zip)</button>
+              <div class="card-actions-row">
+                <button type="button" class="btn" data-action="svg" data-id="${p.id}">下载 SVG</button>
+                <button type="button" class="btn" data-action="copy" data-id="${p.id}">复制 SVG</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function drawPixelZoomCanvas(canvas, svgText) {
+      const ctx = canvas.getContext('2d');
+      const img = new Image();
+      img.onload = () => {
+        const tmp = document.createElement('canvas');
+        tmp.width = 16;
+        tmp.height = 16;
+        const tctx = tmp.getContext('2d');
+        tctx.clearRect(0, 0, 16, 16);
+        tctx.drawImage(img, 0, 0, 16, 16);
+        ctx.clearRect(0, 0, 64, 64);
+        ctx.imageSmoothingEnabled = false;
+        ctx.drawImage(tmp, 0, 0, 16, 16, 0, 0, 64, 64);
+      };
+      img.src = 'data:image/svg+xml;base64,' + utf8ToBase64(svgText);
+    }
+
+    function renderCompareStrip() {
+      const hasLegacy = LOGO_STUDIO_DATA.legacy && LOGO_STUDIO_DATA.legacy.enabled;
+      document.getElementById('compare-title').textContent = hasLegacy
+        ? '旧版 vs 新版 · 关键尺度对比'
+        : '全提案 · 16px 像素级锐度横评';
+      document.getElementById('compare-desc').textContent = hasLegacy
+        ? '旧版墨绿放大镜 + </> 在 16×16 托盘 / Favicon 下线条坍缩成灰团；新版三套提案均以单一厚重轮廓穿透极小尺寸。'
+        : '实时将矢量标志光栅化到 16×16 像素格并最近邻放大 4×，直观检查托盘与 Favicon 下的真实清晰度。';
+
+      const items = [];
+      if (hasLegacy) {
+        items.push({
+          key: 'legacy',
+          label: LOGO_STUDIO_DATA.legacy.label,
+          note: LOGO_STUDIO_DATA.legacy.note,
+          svg64: buildLegacySVG(64),
+          svg16: buildLegacySVG(16),
+        });
+      }
+      for (const p of LOGO_STUDIO_DATA.proposals) {
+        items.push({
+          key: p.id,
+          label: `${p.tag} · ${p.title}`,
+          note: p.recommended ? '16px 像素格锐度与层次最优' : '16px 轮廓扎实清晰',
+          svg64: buildStandaloneSVG(p, 'obsidian', 64, false),
+          svg16: buildStandaloneSVG(p, 'obsidian', 16, false),
+        });
+      }
+
+      document.getElementById('compare-grid').innerHTML = items.map((it) => `
+        <div class="compare-card">
+          <div class="compare-sizes">
+            <div class="compare-slot">
+              ${it.svg64}
+              <span class="mono" style="font-size:12px;color:#8b93a5">64px</span>
+            </div>
+            <div class="compare-slot">
+              <div class="tray-slot">${it.svg16}</div>
+              <span class="mono" style="font-size:12px;color:#8b93a5">16px</span>
+            </div>
+            <div class="compare-slot">
+              <canvas class="px-zoom" width="64" height="64" data-px="${it.key}" aria-label="${xmlEsc(it.label)} 16px 放大4倍"></canvas>
+              <span class="mono" style="font-size:12px;color:#8b93a5">4×</span>
+            </div>
+          </div>
+          <div>
+            <div class="compare-name">${xmlEsc(it.label)}</div>
+            <div class="compare-note">${xmlEsc(it.note)}</div>
+          </div>
+        </div>
+      `).join('');
+
+      items.forEach((it) => {
+        const cv = document.querySelector(`canvas[data-px="${it.key}"]`);
+        if (cv) drawPixelZoomCanvas(cv, it.svg16);
+      });
+    }
+
+    function renderReadmePreview() {
+      const proposal = LOGO_STUDIO_DATA.proposals.find((p) => p.id === readmeProposalId) || LOGO_STUDIO_DATA.proposals[0];
+      const b = LOGO_STUDIO_DATA.brand;
+
+      document.getElementById('readme-proposal-tabs').innerHTML = LOGO_STUDIO_DATA.proposals.map((p) => `
+        <button type="button" class="btn readme-prop-btn" data-id="${p.id}" data-active="${p.id === proposal.id}">${xmlEsc(p.tag)} · ${xmlEsc(p.title)}</button>
+      `).join('');
+
+      document.getElementById('readme-frame').dataset.ghTheme = readmeGhTheme;
+      document.getElementById('readme-repo-label').textContent = `${b.repoLabel} · README.md`;
+      document.getElementById('readme-size-label').textContent = `${readmeStyle === 'hero' ? '居中大 LOGO（128px）' : '顶部横幅（1280×360）'} · GitHub ${readmeGhTheme === 'dark' ? 'Dark' : 'Light'}`;
+
+      const body = document.getElementById('readme-body');
+      if (readmeStyle === 'hero') {
+        const logoMode = readmeGhTheme === 'dark' ? 'obsidian' : 'paper';
+        body.innerHTML = `
+          ${buildStandaloneSVG(proposal, logoMode, 128, false)}
+          <h3 class="readme-hero-title">${xmlEsc(b.nameZh)} · ${xmlEsc(b.nameEn)}</h3>
+          <p class="readme-tagline">${xmlEsc(b.tagline)}</p>
+          <div class="readme-badges">
+            <span class="gh-badge">License: Apache-2.0 / MIT</span>
+            <span class="gh-badge">Logo: ${xmlEsc(proposal.enTitle)}</span>
+            <span class="gh-badge">Dark / Light Ready</span>
+          </div>
+        `;
+      } else {
+        body.innerHTML = `<div class="readme-banner-wrap">${buildReadmeBannerSVG(proposal, readmeGhTheme)}</div>`;
+      }
+
+      document.getElementById('readme-snippet').textContent = buildReadmeSnippet(proposal);
+    }
+
+    function renderMatrix() {
+      const hasLegacy = LOGO_STUDIO_DATA.legacy && LOGO_STUDIO_DATA.legacy.enabled;
+      const head = document.getElementById('matrix-head');
+      const body = document.getElementById('matrix-body');
+
+      head.innerHTML = `
+        <tr>
+          <th>评估维度</th>
+          ${hasLegacy ? `<th>${xmlEsc(LOGO_STUDIO_DATA.legacy.label)}</th>` : ''}
+          ${LOGO_STUDIO_DATA.proposals.map((p) => `<th class="${p.recommended ? 'col-rec' : ''}">${xmlEsc(p.tag)} · ${xmlEsc(p.title)}${p.recommended ? ' ★' : ''}</th>`).join('')}
+        </tr>
+      `;
+
+      const dots = (n, rec) => {
+        let s = `<span class="dots" aria-label="${n}分">`;
+        for (let i = 1; i <= 5; i++) s += `<span class="dot ${i <= n ? 'on' : ''} ${rec ? 'rec' : ''}"></span>`;
+        return s + `<span class="mono" style="margin-left:5px;color:var(--muted)">${n}</span></span>`;
+      };
+
+      const rows = LOGO_STUDIO_DATA.principles.map((pr, idx) => `
+        <tr>
+          <td>
+            <div class="p-name">${xmlEsc(pr.name)}</div>
+            <div class="p-desc">${xmlEsc(pr.desc)}</div>
+          </td>
+          ${hasLegacy ? `<td>${dots(LOGO_STUDIO_DATA.legacy.scores[idx], false)}</td>` : ''}
+          ${LOGO_STUDIO_DATA.proposals.map((p) => `<td>${dots(p.scores[idx], p.recommended)}</td>`).join('')}
+        </tr>
+      `).join('');
+
+      const avgOf = (arr) => (arr.reduce((a, b) => a + b, 0) / arr.length).toFixed(2);
+      const avgRow = `
+        <tr class="row-avg">
+          <td>综合均分（满分 5.00）</td>
+          ${hasLegacy ? `<td class="mono">${avgOf(LOGO_STUDIO_DATA.legacy.scores)}</td>` : ''}
+          ${LOGO_STUDIO_DATA.proposals.map((p) => `<td class="mono" style="${p.recommended ? 'color:var(--accent)' : ''}">${avgOf(p.scores)}</td>`).join('')}
+        </tr>
+      `;
+      body.innerHTML = rows + avgRow;
+    }
+
+    // Event bindings
+    document.querySelectorAll('.mode-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        currentMode = btn.dataset.mode;
+        document.body.dataset.mode = currentMode;
+        document.querySelectorAll('.mode-btn').forEach((b) => { b.dataset.active = String(b === btn); });
+        renderCards();
+      });
+    });
+
+    document.getElementById('grid-btn').addEventListener('click', (e) => {
+      const btn = e.currentTarget;
+      const next = document.body.dataset.grid === 'on' ? 'off' : 'on';
+      document.body.dataset.grid = next;
+      btn.dataset.active = String(next === 'on');
+      btn.setAttribute('aria-pressed', String(next === 'on'));
+    });
+
+    document.getElementById('page-theme-btn').addEventListener('click', (e) => {
+      const root = document.documentElement;
+      const next = root.getAttribute('data-page-theme') === 'light' ? 'dark' : 'light';
+      root.setAttribute('data-page-theme', next);
+      e.currentTarget.textContent = next === 'light' ? '切换深色网页' : '切换浅色网页';
+    });
+
+    document.getElementById('proposals-grid').addEventListener('click', async (e) => {
+      const btn = e.target.closest('button[data-action]');
+      if (!btn) return;
+      const proposal = LOGO_STUDIO_DATA.proposals.find((p) => p.id === btn.dataset.id);
+      if (!proposal) return;
+      const action = btn.dataset.action;
+
+      if (action === 'copy') {
+        await copyText(buildStandaloneSVG(proposal, currentMode, 160, false), `已复制「${proposal.title}」SVG 代码`);
+      } else if (action === 'svg') {
+        const svg = buildStandaloneSVG(proposal, currentMode, 160, false);
+        triggerDownload(utf8Bytes(svg), `${LOGO_STUDIO_DATA.brand.slug}-${proposal.id}-${currentMode}.svg`, 'image/svg+xml;charset=utf-8');
+        showToast(`已下载 ${proposal.tag} SVG`);
+      } else if (action === 'zip') {
+        const orig = btn.textContent;
+        btn.disabled = true;
+        btn.textContent = '正在渲染 PNG / ICO...';
+        try {
+          const folder = `${LOGO_STUDIO_DATA.brand.slug}-${proposal.id}-logo-pack`;
+          const entries = await collectProposalEntries(proposal, true, folder);
+          const zipBytes = createZip(entries);
+          triggerDownload(zipBytes, `${folder}.zip`, 'application/zip');
+          showToast(`已打包下载 ${entries.length} 份可用资产`);
+        } catch (err) {
+          showToast('打包失败：' + (err && err.message ? err.message : err));
+        } finally {
+          btn.disabled = false;
+          btn.textContent = orig;
+        }
+      }
+    });
+
+    document.getElementById('download-all-btn').addEventListener('click', async (e) => {
+      const btn = e.currentTarget;
+      const orig = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = '正在打包全部提案...';
+      try {
+        const root = `${LOGO_STUDIO_DATA.brand.slug}-all-logo-proposals`;
+        const allEntries = [];
+        for (const p of LOGO_STUDIO_DATA.proposals) {
+          const entries = await collectProposalEntries(p, false, `${root}/proposal-${p.id}-${p.enTitle.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`);
+          allEntries.push(...entries);
+        }
+        const zipBytes = createZip(allEntries);
+        triggerDownload(zipBytes, `${root}.zip`, 'application/zip');
+        showToast(`已打包全部 ${LOGO_STUDIO_DATA.proposals.length} 套提案（${allEntries.length} 份文件）`);
+      } catch (err) {
+        showToast('批量打包失败：' + (err && err.message ? err.message : err));
+      } finally {
+        btn.disabled = false;
+        btn.textContent = orig;
+      }
+    });
+
+    document.getElementById('readme-proposal-tabs').addEventListener('click', (e) => {
+      const btn = e.target.closest('.readme-prop-btn');
+      if (!btn) return;
+      readmeProposalId = btn.dataset.id;
+      renderReadmePreview();
+    });
+
+    document.querySelectorAll('.readme-style-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        readmeStyle = btn.dataset.style;
+        document.querySelectorAll('.readme-style-btn').forEach((b) => { b.dataset.active = String(b === btn); });
+        renderReadmePreview();
+      });
+    });
+
+    document.querySelectorAll('.readme-gh-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        readmeGhTheme = btn.dataset.gh;
+        document.querySelectorAll('.readme-gh-btn').forEach((b) => { b.dataset.active = String(b === btn); });
+        renderReadmePreview();
+      });
+    });
+
+    document.getElementById('copy-readme-btn').addEventListener('click', () => {
+      copyText(document.getElementById('readme-snippet').textContent, '已复制 GitHub README Markdown 代码');
+    });
+
+    // Init
+    renderHeader();
+    renderCards();
+    renderCompareStrip();
+    renderReadmePreview();
+    renderMatrix();
+  </script>
+</body>
+</html>
