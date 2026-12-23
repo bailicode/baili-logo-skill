@@ -5,7 +5,7 @@
 <p align="center">
   <strong>简体中文</strong> ·
   <a href="./README.en.md">English</a> ·
-  <a href="https://bailicode.github.io/baili-logo-skill/">在线作品展馆</a> ·
+  <a href="https://bailicode.github.io/baili-logo-skill/">在线作品展馆</a>（<a href="https://logo.bailicode.com/">CF 镜像</a>）·
   <a href="https://bailicode.github.io/baili-logo-skill/inspiration/gallery.html">141 典范灵感画廊</a> ·
   <a href="https://bailicode.github.io/baili-logo-skill/showcase/proposals/baili-desk-amber.html">百里工作台案例</a> ·
   <a href="./LICENSE">MIT License</a>
@@ -45,7 +45,15 @@
 
 ## 30 秒安装与开聊（零填表）
 
-### 1. 一键安装
+### 1. 安装
+
+**Agent 一句话自动安装**（直接复制发给支持 Skills 的 AI Agent）：
+
+```text
+请帮我安装这个 GitHub 仓库里的 skill：https://github.com/bailicode/baili-logo-skill
+```
+
+**命令行一键安装**：
 
 ```bash
 npx -y skills add bailicode/baili-logo-skill
@@ -68,7 +76,9 @@ Copy-Item -Recurse -Force .\baili-logo-skill\skills\baili-logo "$HOME\.agents\sk
 
 </details>
 
-### 2. 直接开聊
+### 2. 开始设计
+
+#### 方式一：零填表直接开聊
 
 不需要提前写需求文档。在项目目录中直接唤起 Skill，AI 会先扫描仓库色板与旧图标，再以评审者姿态逐题提问并给出推荐默认项，你只需确认、修正或否决：
 
@@ -77,6 +87,42 @@ Copy-Item -Recurse -Force .\baili-logo-skill\skills\baili-logo "$HOME\.agents\sk
 ```
 
 > 若在空目录纯聊天，只需补一句话说明项目名与定位，其余流程完全一致。
+
+#### 方式二：在「挑选参考 LOGO，开启一对一深度共创」里先选样式
+
+打开在线作品展馆的 [**挑选参考 LOGO，开启一对一深度共创**](https://bailicode.github.io/baili-logo-skill/#inspiration-guide)（[CF 镜像](https://logo.bailicode.com/#inspiration-guide)）（或直接进入 [**141 典范灵感画廊**](https://bailicode.github.io/baili-logo-skill/inspiration/gallery.html) 筛选全部），勾选 2~3 枚心仪的参考标志加入参考篮，点击 **「复制参考与访谈 Prompt」** 直接粘贴给 AI 即可。
+
+以下是 3 组可直接照抄的选样思路实例：
+
+| 适用定位 | 推荐勾选参考（典范库真实条目） | 借鉴结构与技法 |
+| :--- | :--- | :--- |
+| **开发工具 / 安全基础设施**<br>极简几何负空间 | `Auth0`（21 锚点）+ `Framer`（12 锚点）+ `CircleCI`（22 锚点） | 负空间切割 + 纯粹几何构造，单色极锐利、`16px` 与 `1-Bit` 表现极稳 |
+| **现代产品 / 具象双关品牌**<br>首字母与语义融合 | `Airbnb`（单线闭环）+ `Amplitude`（A × 声波）+ `Astro`（A × 火箭） | 双关隐喻 + 等粗单线 / 字母替换，一笔同时交代首字母与产品意象 |
+| **效率协作 / 多模块平台**<br>模块化几何拼合 | `Figma`（29 锚点）+ `Dropbox`（25 锚点）+ `Slack`（径向模块） | 模块重复 + 几何拼合 / 等距或径向对称，适合承载多模块平台定位 |
+
+<details>
+<summary>示例：点击「复制参考与访谈 Prompt」后发给 AI 的真实内容</summary>
+
+```text
+请使用技能 baili-logo 为我设计 LOGO。
+
+以下是我在 baili-logo 典范灵感库中挑选的参考方向（仅借鉴标志类型、构造技法、几何比例与留白思维，严禁复制或描摹具体图形）：
+
+1. **auth0**（`auth0-icon.svg`）— 抽象符号 · 1色 / 21锚点
+   - 技法：负空间切割(negative-space)、镜像对称(mirror-symmetry) | 几何：盾形(shield)、星形(star)
+   - 可借鉴要点：Star carved from shield via negative space, strong at any size
+2. **framer**（`framer.svg`）— 抽象符号 · 1色 / 12锚点
+   - 技法：几何构造(geometric-construction)、负空间切割(negative-space) | 几何：正方形(square)、三角形(triangle)、模块网格(grid-modular)
+   - 可借鉴要点：Squares and triangles tessellate into an F; rigorous modular geometry.
+3. **circleci**（`circleci.svg`）— 抽象符号 · 1色 / 22锚点
+   - 技法：负空间切割(negative-space)、几何构造(geometric-construction) | 几何：圆形(circle)
+   - 可借鉴要点：Pure circle geometry; one notch creates motion and identity.
+
+开工前，请先就本 LOGO 设计的各方面对我进行犀利追问，沿设计树各分支按依赖顺序逐一敲定决策，直到达成共识——一次只问 1 题，每题请给出你的推荐答案。
+达成共识后，再提炼上述参考的技法规律，为我原创设计 3 套结构差异化且符合七大设计原则的矢量方案。
+```
+
+</details>
 
 ---
 
@@ -142,8 +188,19 @@ node scripts/validate.mjs
 
 ---
 
+## 致谢与参考
+
+本项目在方法论、SVG 工艺与参考库设计上参考了以下开源项目：
+
+- [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill)
+
+---
+
 ## License
 
 [MIT](./LICENSE) © 2026 BailiCode
 
-<sub><strong>分支与商标说明</strong>：在线作品展馆与 141 灵感画廊托管于独立的 <a href="https://github.com/bailicode/baili-logo-skill/tree/gh-pages"><code>gh-pages</code> 分支</a>；<code>main</code> 分支仅保留纯粹的 Skill 源码、模板与检索数据。<code>skills/baili-logo/assets/inspiration/svg/</code> 中的 141 份 SVG 标志属原品牌权利人商标，<strong>不在 MIT 授权范围内</strong>，仅限学习构造技法与反俗套研究之用（详见 <a href="./skills/baili-logo/assets/inspiration/NOTICE.md">NOTICE.md</a>）。</sub>
+<sub><strong>分支与商标说明</strong>：在线作品展馆与 141 灵感画廊托管于独立的 <a href="https://github.com/bailicode/baili-logo-skill/tree/gh-pages"><code>gh-pages</code> 分支</a>（同时提供 Cloudflare Pages 镜像：<a href="https://logo.bailicode.com/">logo.bailicode.com</a>）；<code>main</code> 分支仅保留纯粹的 Skill 源码、模板与检索数据。<code>skills/baili-logo/assets/inspiration/svg/</code> 中的 141 份 SVG 标志属原品牌权利人商标，<strong>不在 MIT 授权范围内</strong>，仅限学习构造技法与反俗套研究之用（详见 <a href="./skills/baili-logo/assets/inspiration/NOTICE.md">NOTICE.md</a>）。</sub>
+
+
+

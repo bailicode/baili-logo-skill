@@ -5,7 +5,7 @@
 <p align="center">
   <a href="./README.md">简体中文</a> ·
   <strong>English</strong> ·
-  <a href="https://bailicode.github.io/baili-logo-skill/">Live Showcase</a> ·
+  <a href="https://bailicode.github.io/baili-logo-skill/">Live Showcase</a> (<a href="https://logo.bailicode.com/">CF Mirror</a>) ·
   <a href="https://bailicode.github.io/baili-logo-skill/inspiration/gallery.html">141 Inspiration Gallery</a> ·
   <a href="https://bailicode.github.io/baili-logo-skill/showcase/proposals/baili-desk-amber.html">Bailiwork Case Study</a> ·
   <a href="./LICENSE">MIT License</a>
@@ -47,6 +47,14 @@ Typical AI-generated logos are shiny raster PNGs that collapse into blurry smudg
 
 ### 1. Install
 
+**Ask your AI Agent to install it** (copy and paste to any Skills-compatible agent):
+
+```text
+Please install the skill from this GitHub repository: https://github.com/bailicode/baili-logo-skill
+```
+
+**One-line CLI install**:
+
 ```bash
 npx -y skills add bailicode/baili-logo-skill
 ```
@@ -68,7 +76,9 @@ Copy-Item -Recurse -Force .\baili-logo-skill\skills\baili-logo "$HOME\.agents\sk
 
 </details>
 
-### 2. Start chatting (no brief required)
+### 2. Start designing
+
+#### Option A: Zero-form kickoff
 
 Invoke the skill inside any repository. The agent scans your README, UI palette, and legacy icon first, then probes only the decisions that matter one question at a time with `(recommended)` defaults:
 
@@ -77,6 +87,42 @@ Invoke the skill inside any repository. The agent scans your README, UI palette,
 ```
 
 > Starting from an empty folder? Just add one sentence with your project name and positioning.
+
+#### Option B: Pick reference styles in the Inspiration Picker first
+
+Open [**Pick Reference LOGOs · Start 1-on-1 Co-Creation**](https://bailicode.github.io/baili-logo-skill/#inspiration-guide) ([CF Mirror](https://logo.bailicode.com/#inspiration-guide)) on the live showcase (or browse all 141 marks in the [**141 Inspiration Gallery**](https://bailicode.github.io/baili-logo-skill/inspiration/gallery.html)). Select 2–3 marks into the reference basket, click **Copy Reference & Interview Prompt**, and paste it straight into your AI chat.
+
+Here are 3 real picking combinations you can start from:
+
+| Project Type | Picked References (from the 141-mark library) | Structure & Techniques to Study |
+| :--- | :--- | :--- |
+| **Developer Tools / Security**<br>Minimal geometric negative space | `Auth0` (21 anchors) + `Framer` (12 anchors) + `CircleCI` (22 anchors) | Negative space + pure geometric construction; razor-sharp at `16px` and `1-Bit` |
+| **Modern Product / Dual-Meaning**<br>Letterform fused with metaphor | `Airbnb` (monoline loop) + `Amplitude` (A × wave) + `Astro` (A × rocket) | Hidden meaning + monoline / letter substitution; initial and meaning in one gesture |
+| **Collaboration / Multi-Module**<br>Modular geometric assembly | `Figma` (29 anchors) + `Dropbox` (25 anchors) + `Slack` (radial modules) | Modular repetition + isometric/radial symmetry; ideal for multi-module platforms |
+
+<details>
+<summary>Example prompt copied from the Inspiration Picker</summary>
+
+```text
+请使用技能 baili-logo 为我设计 LOGO。
+
+以下是我在 baili-logo 典范灵感库中挑选的参考方向（仅借鉴标志类型、构造技法、几何比例与留白思维，严禁复制或描摹具体图形）：
+
+1. **auth0**（`auth0-icon.svg`）— 抽象符号 · 1色 / 21锚点
+   - 技法：负空间切割(negative-space)、镜像对称(mirror-symmetry) | 几何：盾形(shield)、星形(star)
+   - 可借鉴要点：Star carved from shield via negative space, strong at any size
+2. **framer**（`framer.svg`）— 抽象符号 · 1色 / 12锚点
+   - 技法：几何构造(geometric-construction)、负空间切割(negative-space) | 几何：正方形(square)、三角形(triangle)、模块网格(grid-modular)
+   - 可借鉴要点：Squares and triangles tessellate into an F; rigorous modular geometry.
+3. **circleci**（`circleci.svg`）— 抽象符号 · 1色 / 22锚点
+   - 技法：负空间切割(negative-space)、几何构造(geometric-construction) | 几何：圆形(circle)
+   - 可借鉴要点：Pure circle geometry; one notch creates motion and identity.
+
+开工前，请先就本 LOGO 设计的各方面对我进行犀利追问，沿设计树各分支按依赖顺序逐一敲定决策，直到达成共识——一次只问 1 题，每题请给出你的推荐答案。
+达成共识后，再提炼上述参考的技法规律，为我原创设计 3 套结构差异化且符合七大设计原则的矢量方案。
+```
+
+</details>
 
 ---
 
@@ -135,8 +181,17 @@ node scripts/validate.mjs
 
 ---
 
+## Acknowledgements
+
+This project takes inspiration from and references:
+
+- [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill)
+
+---
+
 ## License
 
 [MIT](./LICENSE) © 2026 BailiCode
 
-<sub><strong>Branches &amp; Trademark Notice</strong>: The live showcase and 141-mark gallery live on the independent <a href="https://github.com/bailicode/baili-logo-skill/tree/gh-pages"><code>gh-pages</code> branch</a>; <code>main</code> keeps only the pure Skill, template, and CLI data. The 141 third-party SVGs in <code>skills/baili-logo/assets/inspiration/svg/</code> belong to their respective owners, are <strong>excluded from the MIT License</strong>, and are provided strictly for structural study (see <a href="./skills/baili-logo/assets/inspiration/NOTICE.md">NOTICE.md</a>).</sub>
+<sub><strong>Branches &amp; Trademark Notice</strong>: The live showcase and 141-mark gallery live on the independent <a href="https://github.com/bailicode/baili-logo-skill/tree/gh-pages"><code>gh-pages</code> branch</a> (also mirrored on Cloudflare Pages at <a href="https://logo.bailicode.com/">logo.bailicode.com</a>); <code>main</code> keeps only the pure Skill, template, and CLI data. The 141 third-party SVGs in <code>skills/baili-logo/assets/inspiration/svg/</code> belong to their respective owners, are <strong>excluded from the MIT License</strong>, and are provided strictly for structural study (see <a href="./skills/baili-logo/assets/inspiration/NOTICE.md">NOTICE.md</a>).</sub>
+
