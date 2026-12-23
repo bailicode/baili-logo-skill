@@ -1,0 +1,6378 @@
+[
+  {
+    "file": "100tb.svg",
+    "brand": "100tb",
+    "variant": "main",
+    "pair": null,
+    "width": 512,
+    "height": 190,
+    "aspect": 2.695,
+    "aspect_class": "horizontal",
+    "bytes": 3862,
+    "shapes": 3,
+    "anchors": 104,
+    "colors": [
+      "#919fa1",
+      "#3390da"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "blue",
+      "gray"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "wordmark",
+    "symbol_type": null,
+    "subject": "numerals 100 with 00 as infinity loop",
+    "geometry": [],
+    "techniques": [
+      "infinity-loop",
+      "ligature",
+      "letter-substitution"
+    ],
+    "type_style": "display-custom",
+    "case": "uppercase",
+    "mood": [
+      "bold",
+      "technical"
+    ],
+    "industry": "hosting-cdn",
+    "exemplary": true,
+    "note": "Double zero turned into infinity loop within the numerals"
+  },
+  {
+    "file": "adyen.svg",
+    "brand": "adyen",
+    "variant": "main",
+    "pair": null,
+    "width": 512,
+    "height": 166,
+    "aspect": 3.084,
+    "aspect_class": "horizontal",
+    "bytes": 1542,
+    "shapes": 2,
+    "anchors": 71,
+    "colors": [
+      "#32aa52"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "green"
+    ],
+    "primary_family": "green",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "wordmark",
+    "symbol_type": null,
+    "subject": "custom squared lowercase green name",
+    "geometry": [],
+    "techniques": [],
+    "type_style": "display-custom",
+    "case": "lowercase",
+    "mood": [
+      "bold",
+      "distinctive"
+    ],
+    "industry": "payments-fintech",
+    "exemplary": true,
+    "note": "Fully custom squared letterforms make a plain name unmistakable"
+  },
+  {
+    "file": "airbnb.svg",
+    "brand": "airbnb",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 276,
+    "aspect": 0.928,
+    "aspect_class": "square",
+    "bytes": 3377,
+    "shapes": 2,
+    "anchors": 73,
+    "colors": [
+      "#e0565b"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "red"
+    ],
+    "primary_family": "red",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "Belo loop merging pin, heart and A",
+    "geometry": [
+      "organic"
+    ],
+    "techniques": [
+      "line-monoline",
+      "hidden-meaning",
+      "mirror-symmetry"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "friendly",
+      "warm"
+    ],
+    "industry": "travel-transport",
+    "exemplary": true,
+    "note": "Single monoline loop encodes location, love and the letter A"
+  },
+  {
+    "file": "amplitude-icon.svg",
+    "brand": "amplitude",
+    "variant": "icon",
+    "pair": "amplitude.svg",
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 2253,
+    "shapes": 2,
+    "anchors": 62,
+    "colors": [
+      "#10069f"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "blue"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "monoline A with wave in circle",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "containment",
+      "line-monoline",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "modern",
+      "confident"
+    ],
+    "industry": "marketing-analytics",
+    "exemplary": true,
+    "note": "A doubles as a sound wave: letter and meaning in one stroke"
+  },
+  {
+    "file": "android-icon.svg",
+    "brand": "android",
+    "variant": "icon",
+    "pair": "android.svg",
+    "width": 256,
+    "height": 301,
+    "aspect": 0.85,
+    "aspect_class": "square",
+    "bytes": 3945,
+    "shapes": 6,
+    "anchors": 110,
+    "colors": [
+      "#ffffff",
+      "#a4c639"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "green",
+      "white"
+    ],
+    "primary_family": "green",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "mascot",
+    "symbol_type": null,
+    "subject": "green robot with antennae and eyes",
+    "geometry": [
+      "circle",
+      "rounded-square"
+    ],
+    "techniques": [
+      "modular-repetition",
+      "mirror-symmetry"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "friendly",
+      "playful"
+    ],
+    "industry": "os-platform",
+    "exemplary": true,
+    "note": "Character built from simple rounded primitives, instantly readable"
+  },
+  {
+    "file": "apache-camel.svg",
+    "brand": "apache-camel",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 3183,
+    "shapes": 7,
+    "anchors": 42,
+    "colors": [
+      "#28170b",
+      "#ffffff",
+      "#f69923",
+      "#f79a23",
+      "#e97826",
+      "#f6e423"
+    ],
+    "n_colors": 6,
+    "color_families": [
+      "orange",
+      "white",
+      "yellow"
+    ],
+    "primary_family": "multi",
+    "gradients": 3,
+    "has_mask": true,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "camel silhouette in orange circle",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "negative-space",
+      "containment",
+      "gradient"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "warm",
+      "friendly"
+    ],
+    "industry": "framework-library",
+    "exemplary": true,
+    "note": "Camel carved from circle with confident negative space"
+  },
+  {
+    "file": "apple-app-store.svg",
+    "brand": "apple-app-store",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 2226,
+    "shapes": 3,
+    "anchors": 61,
+    "colors": [
+      "#ffffff",
+      "#17c9fb",
+      "#1a74e8"
+    ],
+    "n_colors": 3,
+    "color_families": [
+      "blue",
+      "cyan",
+      "white"
+    ],
+    "primary_family": "multi",
+    "gradients": 1,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "A built from pencil, brush and ruler",
+    "geometry": [
+      "rounded-square"
+    ],
+    "techniques": [
+      "containment",
+      "gradient",
+      "hidden-meaning",
+      "line-monoline"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "clean",
+      "creative"
+    ],
+    "industry": "os-platform",
+    "exemplary": true,
+    "note": "Letter A assembled from creative tools: layered hidden meaning"
+  },
+  {
+    "file": "apple.svg",
+    "brand": "apple",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 315,
+    "aspect": 0.813,
+    "aspect_class": "square",
+    "bytes": 1068,
+    "shapes": 2,
+    "anchors": 19,
+    "colors": [
+      "#000000"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "apple silhouette with bite",
+    "geometry": [
+      "organic",
+      "circle"
+    ],
+    "techniques": [
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "premium",
+      "minimal"
+    ],
+    "industry": "hardware-devices",
+    "exemplary": true,
+    "note": "Iconic single silhouette; bite adds scale cue and memorability"
+  },
+  {
+    "file": "arduino.svg",
+    "brand": "arduino",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 174,
+    "aspect": 1.471,
+    "aspect_class": "wide",
+    "bytes": 6269,
+    "shapes": 13,
+    "anchors": 210,
+    "colors": [
+      "#00979c"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "cyan"
+    ],
+    "primary_family": "cyan",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "combination",
+    "symbol_type": "abstract",
+    "subject": "infinity loop with minus and plus",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "infinity-loop",
+      "hidden-meaning",
+      "negative-space"
+    ],
+    "type_style": "display-custom",
+    "case": "uppercase",
+    "mood": [
+      "technical",
+      "friendly"
+    ],
+    "industry": "hardware-devices",
+    "exemplary": true,
+    "note": "Infinity loop holding minus and plus tells the story simply"
+  },
+  {
+    "file": "astro.svg",
+    "brand": "astro",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 264,
+    "aspect": 0.97,
+    "aspect_class": "square",
+    "bytes": 5005,
+    "shapes": 5,
+    "anchors": 124,
+    "colors": [
+      "#000000",
+      "#ff5d01",
+      "#ff1639"
+    ],
+    "n_colors": 3,
+    "color_families": [
+      "black",
+      "orange",
+      "red"
+    ],
+    "primary_family": "multi",
+    "gradients": 1,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "combination",
+    "symbol_type": "letterform",
+    "subject": "A-shaped rocket with flame above name",
+    "geometry": [
+      "triangle"
+    ],
+    "techniques": [
+      "hidden-meaning",
+      "letter-substitution"
+    ],
+    "type_style": "geometric-sans",
+    "case": "lowercase",
+    "mood": [
+      "bold",
+      "modern"
+    ],
+    "industry": "framework-library",
+    "exemplary": true,
+    "note": "Letter A becomes a rocket with one added flame"
+  },
+  {
+    "file": "atlassian.svg",
+    "brand": "atlassian",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 1145,
+    "shapes": 3,
+    "anchors": 17,
+    "colors": [
+      "#2681ff",
+      "#0052cc",
+      "#2684ff"
+    ],
+    "n_colors": 3,
+    "color_families": [
+      "blue"
+    ],
+    "primary_family": "blue",
+    "gradients": 1,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "two gradient blue mountain peaks",
+    "geometry": [
+      "triangle"
+    ],
+    "techniques": [
+      "gradient"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "confident",
+      "modern"
+    ],
+    "industry": "productivity-collaboration",
+    "exemplary": true,
+    "note": "Two gradient peaks, strong simplicity scalable to favicon"
+  },
+  {
+    "file": "auth0-icon.svg",
+    "brand": "auth0",
+    "variant": "icon",
+    "pair": "auth0.svg",
+    "width": 256,
+    "height": 285,
+    "aspect": 0.898,
+    "aspect_class": "square",
+    "bytes": 623,
+    "shapes": 2,
+    "anchors": 21,
+    "colors": [
+      "#000000"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "black shield with star cut out",
+    "geometry": [
+      "shield",
+      "star"
+    ],
+    "techniques": [
+      "negative-space",
+      "mirror-symmetry"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "secure",
+      "bold"
+    ],
+    "industry": "security-identity",
+    "exemplary": true,
+    "note": "Star carved from shield via negative space, strong at any size"
+  },
+  {
+    "file": "aws.svg",
+    "brand": "aws",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 153,
+    "aspect": 1.673,
+    "aspect_class": "wide",
+    "bytes": 5846,
+    "shapes": 3,
+    "anchors": 138,
+    "colors": [
+      "#252f3e",
+      "#ff9900"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "blue",
+      "orange"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "combination",
+    "symbol_type": "abstract",
+    "subject": "lowercase aws over smile arrow",
+    "geometry": [],
+    "techniques": [
+      "arrow",
+      "hidden-meaning"
+    ],
+    "type_style": "geometric-sans",
+    "case": "lowercase",
+    "mood": [
+      "friendly",
+      "corporate"
+    ],
+    "industry": "cloud-infrastructure",
+    "exemplary": true,
+    "note": "Smile arrow adds warmth and motion under a plain wordmark"
+  },
+  {
+    "file": "basecamp.svg",
+    "brand": "basecamp",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 213,
+    "aspect": 1.202,
+    "aspect_class": "square",
+    "bytes": 1294,
+    "shapes": 4,
+    "anchors": 24,
+    "colors": [
+      "#b6deff",
+      "#66cc66",
+      "#17ad49"
+    ],
+    "n_colors": 3,
+    "color_families": [
+      "blue",
+      "green"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "green hill inside soft smile shape",
+    "geometry": [
+      "organic"
+    ],
+    "techniques": [
+      "containment",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "friendly",
+      "calm"
+    ],
+    "industry": "productivity-collaboration",
+    "exemplary": true,
+    "note": "Hill silhouette doubles as a smile inside soft container"
+  },
+  {
+    "file": "bluetooth.svg",
+    "brand": "bluetooth",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 348,
+    "aspect": 0.736,
+    "aspect_class": "tall",
+    "bytes": 757,
+    "shapes": 2,
+    "anchors": 26,
+    "colors": [
+      "#0060a9"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "blue"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "bind-rune of H and B in blue",
+    "geometry": [
+      "organic"
+    ],
+    "techniques": [
+      "hidden-meaning",
+      "containment",
+      "line-monoline"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "technical",
+      "trustworthy"
+    ],
+    "industry": "hardware-devices",
+    "exemplary": true,
+    "note": "Runic initials merged into one glyph: history encoded simply"
+  },
+  {
+    "file": "botanalytics.svg",
+    "brand": "botanalytics",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 300,
+    "aspect": 0.853,
+    "aspect_class": "square",
+    "bytes": 1979,
+    "shapes": 2,
+    "anchors": 58,
+    "colors": [
+      "#0385cd"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "blue"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "speech bubble with chart-line top edge",
+    "geometry": [
+      "freeform"
+    ],
+    "techniques": [
+      "speech-bubble",
+      "line-monoline",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "clever",
+      "technical"
+    ],
+    "industry": "marketing-analytics",
+    "exemplary": true,
+    "note": "Speech bubble edge doubles as a chart line: two ideas fused"
+  },
+  {
+    "file": "buck.svg",
+    "brand": "buck",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 223,
+    "aspect": 1.148,
+    "aspect_class": "square",
+    "bytes": 817,
+    "shapes": 3,
+    "anchors": 45,
+    "colors": [
+      "#4a69a5"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "blue"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "geometric monoline deer head and antlers",
+    "geometry": [
+      "freeform"
+    ],
+    "techniques": [
+      "line-monoline",
+      "geometric-construction",
+      "mirror-symmetry"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "sharp",
+      "technical"
+    ],
+    "industry": "developer-tools",
+    "exemplary": true,
+    "note": "Deer head built from strict geometric monoline strokes"
+  },
+  {
+    "file": "buffer.svg",
+    "brand": "buffer",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 262,
+    "aspect": 0.977,
+    "aspect_class": "square",
+    "bytes": 2352,
+    "shapes": 2,
+    "anchors": 45,
+    "colors": [
+      "#000000"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "three stacked rhombus layers",
+    "geometry": [
+      "diamond"
+    ],
+    "techniques": [
+      "stacked-layers",
+      "modular-repetition"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "simple",
+      "calm"
+    ],
+    "industry": "marketing-analytics",
+    "exemplary": true,
+    "note": "Three stacked layers: minimal, memorable, name-literal"
+  },
+  {
+    "file": "cardano-icon.svg",
+    "brand": "cardano",
+    "variant": "icon",
+    "pair": "cardano.svg",
+    "width": 256,
+    "height": 237,
+    "aspect": 1.08,
+    "aspect_class": "square",
+    "bytes": 7852,
+    "shapes": 2,
+    "anchors": 186,
+    "colors": [
+      "#0033ad"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "blue"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "radial pattern of graduated dots",
+    "geometry": [
+      "radial",
+      "circle"
+    ],
+    "techniques": [
+      "radial-symmetry",
+      "modular-repetition"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "technical",
+      "precise"
+    ],
+    "industry": "payments-fintech",
+    "exemplary": true,
+    "note": "Graduated dot sizes build a radial form through pure repetition"
+  },
+  {
+    "file": "centos-icon.svg",
+    "brand": "centos",
+    "variant": "icon",
+    "pair": "centos.svg",
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 2080,
+    "shapes": 7,
+    "anchors": 136,
+    "colors": [
+      "#932279",
+      "#efa724",
+      "#262577",
+      "#9ccd2a",
+      "#ffffff"
+    ],
+    "n_colors": 5,
+    "color_families": [
+      "blue",
+      "green",
+      "orange",
+      "pink",
+      "white"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "pinwheel of colored squares with arrows",
+    "geometry": [
+      "diamond",
+      "radial"
+    ],
+    "techniques": [
+      "radial-symmetry",
+      "color-segments",
+      "arrow",
+      "modular-repetition"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "colorful",
+      "structured"
+    ],
+    "industry": "os-platform",
+    "exemplary": true,
+    "note": "Rotated modules and arrows create strict radial symmetry"
+  },
+  {
+    "file": "chrome.svg",
+    "brand": "chrome",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 257,
+    "aspect": 0.996,
+    "aspect_class": "square",
+    "bytes": 2373,
+    "shapes": 9,
+    "anchors": 44,
+    "colors": [
+      "#ef3f36",
+      "#fcd900",
+      "#61bc5b",
+      "#5ab055",
+      "#ffffff",
+      "#eaca05",
+      "#df3a32",
+      "#86bbe5",
+      "#1072ba"
+    ],
+    "n_colors": 9,
+    "color_families": [
+      "blue",
+      "green",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "primary_family": "multi",
+    "gradients": 1,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "tricolor ring segments around blue core",
+    "geometry": [
+      "circle",
+      "radial"
+    ],
+    "techniques": [
+      "color-segments",
+      "radial-symmetry",
+      "gradient",
+      "dimensional-shading"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "vibrant",
+      "iconic"
+    ],
+    "industry": "os-platform",
+    "exemplary": true,
+    "note": "Three color segments plus core; strong radial construction."
+  },
+  {
+    "file": "circleci.svg",
+    "brand": "circleci",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 259,
+    "aspect": 0.988,
+    "aspect_class": "square",
+    "bytes": 1206,
+    "shapes": 3,
+    "anchors": 22,
+    "colors": [
+      "#343434"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "gray"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "notched ring around a solid dot",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "negative-space",
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "minimal",
+      "technical"
+    ],
+    "industry": "developer-tools",
+    "exemplary": true,
+    "note": "Pure circle geometry; one notch creates motion and identity."
+  },
+  {
+    "file": "clojure.svg",
+    "brand": "clojure",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 2791,
+    "shapes": 7,
+    "anchors": 58,
+    "colors": [
+      "#ffffff",
+      "#91dc47",
+      "#63b132",
+      "#90b4fe",
+      "#5881d8"
+    ],
+    "n_colors": 5,
+    "color_families": [
+      "blue",
+      "green",
+      "white"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "lambda in two-tone circle",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "negative-space",
+      "color-segments",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "clever",
+      "balanced"
+    ],
+    "industry": "programming-language",
+    "exemplary": true,
+    "note": "Lambda emerges from negative space between two colored halves."
+  },
+  {
+    "file": "codecov.svg",
+    "brand": "codecov",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 281,
+    "aspect": 0.911,
+    "aspect_class": "square",
+    "bytes": 2837,
+    "shapes": 2,
+    "anchors": 63,
+    "colors": [
+      "#e0225c"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "red"
+    ],
+    "primary_family": "red",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "umbrella outline in magenta",
+    "geometry": [
+      "organic"
+    ],
+    "techniques": [
+      "line-monoline",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "clever",
+      "friendly"
+    ],
+    "industry": "testing-monitoring",
+    "exemplary": true,
+    "note": "Umbrella as coverage metaphor: one simple, memorable idea."
+  },
+  {
+    "file": "codepen-icon.svg",
+    "brand": "codepen",
+    "variant": "icon",
+    "pair": "codepen.svg",
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 3861,
+    "shapes": 2,
+    "anchors": 106,
+    "colors": [
+      "#cccccc"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "gray"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "wireframe isometric cube",
+    "geometry": [
+      "hexagon"
+    ],
+    "techniques": [
+      "isometric-3d",
+      "line-monoline",
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "technical",
+      "minimal"
+    ],
+    "industry": "developer-tools",
+    "exemplary": true,
+    "note": "Cube drawn with pure monoline geometry; works at any size."
+  },
+  {
+    "file": "codesandbox.svg",
+    "brand": "codesandbox",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 296,
+    "aspect": 0.865,
+    "aspect_class": "square",
+    "bytes": 639,
+    "shapes": 2,
+    "anchors": 28,
+    "colors": [
+      "#000000"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "isometric cube with cut-out faces",
+    "geometry": [
+      "hexagon"
+    ],
+    "techniques": [
+      "isometric-3d",
+      "negative-space",
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "bold",
+      "technical"
+    ],
+    "industry": "developer-tools",
+    "exemplary": true,
+    "note": "Cube built purely from negative-space cuts; bold single-color geometry."
+  },
+  {
+    "file": "couchbase.svg",
+    "brand": "couchbase",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 992,
+    "shapes": 2,
+    "anchors": 23,
+    "colors": [
+      "#ed2226"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "red"
+    ],
+    "primary_family": "red",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "couch silhouette in red circle",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "negative-space",
+      "containment"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "bold",
+      "simple"
+    ],
+    "industry": "database-data",
+    "exemplary": true,
+    "note": "Couch reduced to one rounded negative shape; direct name reference."
+  },
+  {
+    "file": "cucumber.svg",
+    "brand": "cucumber",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 295,
+    "aspect": 0.868,
+    "aspect_class": "square",
+    "bytes": 2727,
+    "shapes": 3,
+    "anchors": 58,
+    "colors": [
+      "#00a818",
+      "#ffffff"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "green",
+      "white"
+    ],
+    "primary_family": "green",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "cucumber slice as speech bubble",
+    "geometry": [
+      "circle",
+      "radial"
+    ],
+    "techniques": [
+      "speech-bubble",
+      "radial-symmetry",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "fresh",
+      "friendly"
+    ],
+    "industry": "testing-monitoring",
+    "exemplary": true,
+    "note": "Cucumber cross-section doubles as speech bubble for plain-language specs."
+  },
+  {
+    "file": "dashlane-icon.svg",
+    "brand": "dashlane",
+    "variant": "icon",
+    "pair": "dashlane.svg",
+    "width": 256,
+    "height": 346,
+    "aspect": 0.74,
+    "aspect_class": "tall",
+    "bytes": 1782,
+    "shapes": 2,
+    "anchors": 56,
+    "colors": [
+      "#10363d"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "cyan"
+    ],
+    "primary_family": "cyan",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "letter D built from skewed bars",
+    "geometry": [
+      "grid-modular"
+    ],
+    "techniques": [
+      "modular-repetition",
+      "negative-space"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "secure",
+      "structured"
+    ],
+    "industry": "security-identity",
+    "exemplary": true,
+    "note": "Letter D emerges from repeated bars; strong modular construction."
+  },
+  {
+    "file": "discord-icon.svg",
+    "brand": "discord",
+    "variant": "icon",
+    "pair": "discord.svg",
+    "width": 256,
+    "height": 199,
+    "aspect": 1.286,
+    "aspect_class": "wide",
+    "bytes": 1447,
+    "shapes": 2,
+    "anchors": 27,
+    "colors": [
+      "#5865f2"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "blue"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "mascot",
+    "symbol_type": null,
+    "subject": "controller-shaped face with two eyes",
+    "geometry": [
+      "organic"
+    ],
+    "techniques": [
+      "mirror-symmetry",
+      "negative-space"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "playful",
+      "friendly"
+    ],
+    "industry": "social-communication",
+    "exemplary": true,
+    "note": "Controller shape doubles as friendly face; minimal features, maximum personality."
+  },
+  {
+    "file": "docker-icon.svg",
+    "brand": "docker",
+    "variant": "icon",
+    "pair": "docker.svg",
+    "width": 256,
+    "height": 185,
+    "aspect": 1.384,
+    "aspect_class": "wide",
+    "bytes": 1277,
+    "shapes": 2,
+    "anchors": 62,
+    "colors": [
+      "#2396ed"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "blue"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "whale carrying stacked containers",
+    "geometry": [
+      "organic",
+      "grid-modular"
+    ],
+    "techniques": [
+      "modular-repetition"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "friendly",
+      "memorable"
+    ],
+    "industry": "cloud-infrastructure",
+    "exemplary": true,
+    "note": "Whale carrying containers: literal product metaphor, instantly memorable."
+  },
+  {
+    "file": "doctrine.svg",
+    "brand": "doctrine",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 339,
+    "aspect": 0.755,
+    "aspect_class": "tall",
+    "bytes": 1196,
+    "shapes": 3,
+    "anchors": 27,
+    "colors": [
+      "#fe8439",
+      "#ffffff"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "orange",
+      "white"
+    ],
+    "primary_family": "orange",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "orange teardrop with arrow cutout",
+    "geometry": [
+      "organic"
+    ],
+    "techniques": [
+      "arrow",
+      "negative-space"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "dynamic",
+      "warm"
+    ],
+    "industry": "framework-library",
+    "exemplary": true,
+    "note": "Arrow carved from teardrop via negative space; single bold idea."
+  },
+  {
+    "file": "dreamhost.svg",
+    "brand": "dreamhost",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 253,
+    "aspect": 1.012,
+    "aspect_class": "square",
+    "bytes": 939,
+    "shapes": 3,
+    "anchors": 15,
+    "colors": [
+      "#1f3244",
+      "#3e95be"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "blue"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "dark crescent moon around blue disc",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "negative-space",
+      "overlap-transparency"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "calm",
+      "dreamy"
+    ],
+    "industry": "hosting-cdn",
+    "exemplary": true,
+    "note": "Two circles make a crescent moon; minimal geometry, clear name link."
+  },
+  {
+    "file": "dropbox.svg",
+    "brand": "dropbox",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 218,
+    "aspect": 1.174,
+    "aspect_class": "square",
+    "bytes": 686,
+    "shapes": 6,
+    "anchors": 25,
+    "colors": [
+      "#0061ff"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "blue"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "open box built from blue rhombi",
+    "geometry": [
+      "diamond",
+      "grid-modular"
+    ],
+    "techniques": [
+      "modular-repetition",
+      "isometric-3d"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "simple",
+      "trustworthy"
+    ],
+    "industry": "productivity-collaboration",
+    "exemplary": true,
+    "note": "Five rhombi form an open box; modular and instantly legible."
+  },
+  {
+    "file": "ello.svg",
+    "brand": "ello",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 817,
+    "shapes": 2,
+    "anchors": 14,
+    "colors": [
+      "#000000"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "white smile curve in black disc",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "negative-space",
+      "containment"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "minimal",
+      "friendly"
+    ],
+    "industry": "social-communication",
+    "exemplary": true,
+    "note": "A single smile arc in a circle; radical reduction of a face."
+  },
+  {
+    "file": "elm.svg",
+    "brand": "elm",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 814,
+    "shapes": 8,
+    "anchors": 30,
+    "colors": [
+      "#5fb4cb",
+      "#eea400",
+      "#596277",
+      "#8cd636"
+    ],
+    "n_colors": 4,
+    "color_families": [
+      "cyan",
+      "gray",
+      "green",
+      "yellow"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "tangram pieces forming a square",
+    "geometry": [
+      "square",
+      "triangle",
+      "grid-modular"
+    ],
+    "techniques": [
+      "geometric-construction",
+      "color-segments",
+      "modular-repetition"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "playful",
+      "structured"
+    ],
+    "industry": "programming-language",
+    "exemplary": true,
+    "note": "Tangram pieces tile a perfect square; exemplary geometric construction."
+  },
+  {
+    "file": "esdoc.svg",
+    "brand": "esdoc",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 2121,
+    "shapes": 3,
+    "anchors": 53,
+    "colors": [
+      "#e55151",
+      "#ffffff"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "red",
+      "white"
+    ],
+    "primary_family": "red",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "mascot",
+    "symbol_type": null,
+    "subject": "owl face cut into red disc",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "negative-space",
+      "containment"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "wise",
+      "friendly"
+    ],
+    "industry": "developer-tools",
+    "exemplary": true,
+    "note": "Owl face formed entirely by negative space in a disc."
+  },
+  {
+    "file": "ethereum.svg",
+    "brand": "ethereum",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 417,
+    "aspect": 0.614,
+    "aspect_class": "tall",
+    "bytes": 796,
+    "shapes": 7,
+    "anchors": 29,
+    "colors": [
+      "#343434",
+      "#8c8c8c",
+      "#3c3c3b",
+      "#141414",
+      "#393939"
+    ],
+    "n_colors": 5,
+    "color_families": [
+      "black",
+      "gray"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "faceted grey octahedron",
+    "geometry": [
+      "diamond"
+    ],
+    "techniques": [
+      "dimensional-shading",
+      "mirror-symmetry",
+      "isometric-3d"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "solid",
+      "iconic"
+    ],
+    "industry": "payments-fintech",
+    "exemplary": true,
+    "note": "Faceted octahedron from flat tones; iconic, symmetrical, scalable."
+  },
+  {
+    "file": "fastly.svg",
+    "brand": "fastly",
+    "variant": "main",
+    "pair": null,
+    "width": 512,
+    "height": 199,
+    "aspect": 2.573,
+    "aspect_class": "horizontal",
+    "bytes": 2980,
+    "shapes": 2,
+    "anchors": 130,
+    "colors": [
+      "#d52f2f"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "red"
+    ],
+    "primary_family": "red",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "wordmark",
+    "symbol_type": null,
+    "subject": "name with stopwatch replacing a",
+    "geometry": [],
+    "techniques": [
+      "letter-substitution",
+      "hidden-meaning"
+    ],
+    "type_style": "humanist-sans",
+    "case": "lowercase",
+    "mood": [
+      "fast",
+      "bold"
+    ],
+    "industry": "hosting-cdn",
+    "exemplary": true,
+    "note": "Stopwatch folded into a letter conveys speed without extra symbol."
+  },
+  {
+    "file": "fedora.svg",
+    "brand": "fedora",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 2128,
+    "shapes": 4,
+    "anchors": 61,
+    "colors": [
+      "#294172",
+      "#3c6eb4",
+      "#ffffff"
+    ],
+    "n_colors": 3,
+    "color_families": [
+      "blue",
+      "white"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "infinity f in speech-bubble disc",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "infinity-loop",
+      "speech-bubble",
+      "negative-space",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "friendly",
+      "open"
+    ],
+    "industry": "os-platform",
+    "exemplary": true,
+    "note": "Letter f, infinity loop and speech bubble fused in one mark."
+  },
+  {
+    "file": "figma.svg",
+    "brand": "figma",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 384,
+    "aspect": 0.667,
+    "aspect_class": "tall",
+    "bytes": 843,
+    "shapes": 6,
+    "anchors": 29,
+    "colors": [
+      "#0acf83",
+      "#a259ff",
+      "#f24e1e",
+      "#ff7262",
+      "#1abcfe"
+    ],
+    "n_colors": 5,
+    "color_families": [
+      "blue",
+      "green",
+      "purple",
+      "red"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "five colored circles and half-rounds",
+    "geometry": [
+      "grid-modular",
+      "circle"
+    ],
+    "techniques": [
+      "color-segments",
+      "modular-repetition",
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "playful",
+      "creative"
+    ],
+    "industry": "design-creative",
+    "exemplary": true,
+    "note": "Modular circle and half-round units; each color a separate building block."
+  },
+  {
+    "file": "flutter.svg",
+    "brand": "flutter",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 317,
+    "aspect": 0.808,
+    "aspect_class": "square",
+    "bytes": 989,
+    "shapes": 6,
+    "anchors": 25,
+    "colors": [
+      "#47c5fb",
+      "#00569e",
+      "#00b5f8"
+    ],
+    "n_colors": 3,
+    "color_families": [
+      "blue"
+    ],
+    "primary_family": "blue",
+    "gradients": 1,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "layered blue bars forming chevron",
+    "geometry": [
+      "triangle",
+      "freeform"
+    ],
+    "techniques": [
+      "overlap-transparency",
+      "dimensional-shading",
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "fast",
+      "modern"
+    ],
+    "industry": "framework-library",
+    "exemplary": true,
+    "note": "Few angled bars suggest F and motion; clean layered geometry."
+  },
+  {
+    "file": "framer.svg",
+    "brand": "framer",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 384,
+    "aspect": 0.667,
+    "aspect_class": "tall",
+    "bytes": 335,
+    "shapes": 2,
+    "anchors": 12,
+    "colors": [
+      "#000000"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "F-like shape from triangles and squares",
+    "geometry": [
+      "square",
+      "triangle",
+      "grid-modular"
+    ],
+    "techniques": [
+      "geometric-construction",
+      "negative-space"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "bold",
+      "minimal"
+    ],
+    "industry": "design-creative",
+    "exemplary": true,
+    "note": "Squares and triangles tessellate into an F; rigorous modular geometry."
+  },
+  {
+    "file": "gatsby.svg",
+    "brand": "gatsby",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 860,
+    "shapes": 2,
+    "anchors": 24,
+    "colors": [
+      "#744c9e"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "purple"
+    ],
+    "primary_family": "purple",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "G with diagonal cut in purple disc",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "negative-space",
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "modern",
+      "confident"
+    ],
+    "industry": "framework-library",
+    "exemplary": true,
+    "note": "Letter G built from circle and diagonal negative-space cut."
+  },
+  {
+    "file": "giantswarm.svg",
+    "brand": "giantswarm",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 229,
+    "aspect": 1.118,
+    "aspect_class": "square",
+    "bytes": 2721,
+    "shapes": 6,
+    "anchors": 57,
+    "colors": [
+      "#ffffff",
+      "#e54d42",
+      "#e14760",
+      "#fa8816"
+    ],
+    "n_colors": 4,
+    "color_families": [
+      "orange",
+      "red",
+      "white"
+    ],
+    "primary_family": "multi",
+    "gradients": 1,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "mascot",
+    "symbol_type": null,
+    "subject": "ant head with terminal-prompt eyes",
+    "geometry": [
+      "organic"
+    ],
+    "techniques": [
+      "gradient",
+      "hidden-meaning",
+      "mirror-symmetry"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "playful",
+      "technical"
+    ],
+    "industry": "cloud-infrastructure",
+    "exemplary": true,
+    "note": "Terminal glyphs as eyes merge character with developer meaning."
+  },
+  {
+    "file": "git-icon.svg",
+    "brand": "git",
+    "variant": "icon",
+    "pair": "git.svg",
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 1270,
+    "shapes": 2,
+    "anchors": 29,
+    "colors": [
+      "#de4c36"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "red"
+    ],
+    "primary_family": "red",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "branch graph nodes in rotated square",
+    "geometry": [
+      "diamond",
+      "rounded-square"
+    ],
+    "techniques": [
+      "negative-space",
+      "containment"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "technical",
+      "bold"
+    ],
+    "industry": "developer-tools",
+    "exemplary": true,
+    "note": "Single memorable idea: version branch diagram in simple diamond."
+  },
+  {
+    "file": "github-icon.svg",
+    "brand": "github",
+    "variant": "icon",
+    "pair": "github.svg",
+    "width": 256,
+    "height": 250,
+    "aspect": 1.024,
+    "aspect_class": "square",
+    "bytes": 2871,
+    "shapes": 2,
+    "anchors": 61,
+    "colors": [
+      "#161614"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "mascot",
+    "symbol_type": null,
+    "subject": "octocat silhouette in circle",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "negative-space",
+      "containment"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "iconic",
+      "bold"
+    ],
+    "industry": "developer-tools",
+    "exemplary": true,
+    "note": "Strong silhouette carved by negative space inside a circle."
+  },
+  {
+    "file": "gitlab.svg",
+    "brand": "gitlab",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 236,
+    "aspect": 1.085,
+    "aspect_class": "square",
+    "bytes": 1063,
+    "shapes": 8,
+    "anchors": 32,
+    "colors": [
+      "#e24329",
+      "#fc6d26",
+      "#fca326"
+    ],
+    "n_colors": 3,
+    "color_families": [
+      "orange",
+      "red"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "geometric tanuki head from triangles",
+    "geometry": [
+      "triangle"
+    ],
+    "techniques": [
+      "color-segments",
+      "geometric-construction",
+      "mirror-symmetry"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "bold",
+      "warm"
+    ],
+    "industry": "developer-tools",
+    "exemplary": true,
+    "note": "Animal head built purely from faceted triangles."
+  },
+  {
+    "file": "gnome-icon.svg",
+    "brand": "gnome",
+    "variant": "icon",
+    "pair": "gnome.svg",
+    "width": 256,
+    "height": 315,
+    "aspect": 0.813,
+    "aspect_class": "square",
+    "bytes": 1001,
+    "shapes": 2,
+    "anchors": 19,
+    "colors": [
+      "#000000"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "footprint whose sole forms a G",
+    "geometry": [
+      "organic"
+    ],
+    "techniques": [
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "friendly",
+      "bold"
+    ],
+    "industry": "os-platform",
+    "exemplary": true,
+    "note": "Footprint doubles as letter G; clever dual reading."
+  },
+  {
+    "file": "gnu-net.svg",
+    "brand": "gnu-net",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 216,
+    "aspect": 1.185,
+    "aspect_class": "square",
+    "bytes": 17849,
+    "shapes": 5,
+    "anchors": 585,
+    "colors": [
+      "#000000",
+      "#666666",
+      "#3498db"
+    ],
+    "n_colors": 3,
+    "color_families": [
+      "black",
+      "blue",
+      "gray"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "combination",
+    "symbol_type": "pictorial",
+    "subject": "gnu horns drawn as network graph",
+    "geometry": [
+      "freeform"
+    ],
+    "techniques": [
+      "line-monoline",
+      "hidden-meaning"
+    ],
+    "type_style": "geometric-sans",
+    "case": "lowercase",
+    "mood": [
+      "technical",
+      "light"
+    ],
+    "industry": "open-source-community",
+    "exemplary": true,
+    "note": "Network graph drawn as gnu horns merges subject and name."
+  },
+  {
+    "file": "go.svg",
+    "brand": "go",
+    "variant": "main",
+    "pair": null,
+    "width": 512,
+    "height": 192,
+    "aspect": 2.667,
+    "aspect_class": "horizontal",
+    "bytes": 2899,
+    "shapes": 2,
+    "anchors": 74,
+    "colors": [
+      "#00acd7"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "cyan"
+    ],
+    "primary_family": "cyan",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "wordmark",
+    "symbol_type": null,
+    "subject": "italic GO with speed lines",
+    "geometry": [],
+    "techniques": [
+      "motion-lines"
+    ],
+    "type_style": "display-custom",
+    "case": "uppercase",
+    "mood": [
+      "fast",
+      "bold"
+    ],
+    "industry": "programming-language",
+    "exemplary": true,
+    "note": "Italic custom letters plus speed lines express speed with minimal means."
+  },
+  {
+    "file": "google-icon.svg",
+    "brand": "google",
+    "variant": "icon",
+    "pair": "google.svg",
+    "width": 256,
+    "height": 262,
+    "aspect": 0.977,
+    "aspect_class": "square",
+    "bytes": 1284,
+    "shapes": 5,
+    "anchors": 35,
+    "colors": [
+      "#4285f4",
+      "#34a853",
+      "#fbbc05",
+      "#eb4335"
+    ],
+    "n_colors": 4,
+    "color_families": [
+      "blue",
+      "green",
+      "red",
+      "yellow"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "four-color G",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "color-segments",
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "iconic",
+      "friendly"
+    ],
+    "industry": "other",
+    "exemplary": true,
+    "note": "Geometric G with clean color segmentation; scales well."
+  },
+  {
+    "file": "google-photos.svg",
+    "brand": "google-photos",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 907,
+    "shapes": 5,
+    "anchors": 24,
+    "colors": [
+      "#fbbb05",
+      "#e94335",
+      "#4285f4",
+      "#0f9d58"
+    ],
+    "n_colors": 4,
+    "color_families": [
+      "blue",
+      "green",
+      "red",
+      "yellow"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "pinwheel of four half-circles",
+    "geometry": [
+      "radial",
+      "circle"
+    ],
+    "techniques": [
+      "radial-symmetry",
+      "color-segments",
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "playful",
+      "vibrant"
+    ],
+    "industry": "media-entertainment",
+    "exemplary": true,
+    "note": "Pinwheel from four identical half-circles; pure geometric construction."
+  },
+  {
+    "file": "graphql.svg",
+    "brand": "graphql",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 288,
+    "aspect": 0.889,
+    "aspect_class": "square",
+    "bytes": 2608,
+    "shapes": 2,
+    "anchors": 65,
+    "colors": [
+      "#e535ab"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "pink"
+    ],
+    "primary_family": "pink",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "node hexagon with inscribed triangle",
+    "geometry": [
+      "hexagon",
+      "triangle"
+    ],
+    "techniques": [
+      "line-monoline",
+      "radial-symmetry",
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "technical",
+      "precise"
+    ],
+    "industry": "programming-language",
+    "exemplary": true,
+    "note": "Graph nodes and edges as perfect geometric construction."
+  },
+  {
+    "file": "handlebars.svg",
+    "brand": "handlebars",
+    "variant": "main",
+    "pair": null,
+    "width": 512,
+    "height": 124,
+    "aspect": 4.129,
+    "aspect_class": "horizontal",
+    "bytes": 2122,
+    "shapes": 2,
+    "anchors": 39,
+    "colors": [
+      "#423426"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "orange"
+    ],
+    "primary_family": "orange",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "handlebar mustache",
+    "geometry": [
+      "organic"
+    ],
+    "techniques": [
+      "mirror-symmetry",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "witty",
+      "simple"
+    ],
+    "industry": "framework-library",
+    "exemplary": true,
+    "note": "Direct visual pun on the name; single memorable shape."
+  },
+  {
+    "file": "haskell-icon.svg",
+    "brand": "haskell",
+    "variant": "icon",
+    "pair": "haskell.svg",
+    "width": 256,
+    "height": 181,
+    "aspect": 1.414,
+    "aspect_class": "wide",
+    "bytes": 634,
+    "shapes": 4,
+    "anchors": 27,
+    "colors": [
+      "#453a62",
+      "#5e5086",
+      "#8f4e8b"
+    ],
+    "n_colors": 3,
+    "color_families": [
+      "pink",
+      "purple"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "chevron, lambda and equals operator",
+    "geometry": [
+      "triangle"
+    ],
+    "techniques": [
+      "hidden-meaning",
+      "geometric-construction",
+      "color-segments"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "technical",
+      "precise"
+    ],
+    "industry": "programming-language",
+    "exemplary": true,
+    "note": "Encodes the bind operator and lambda in one geometric mark."
+  },
+  {
+    "file": "houndci.svg",
+    "brand": "houndci",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 251,
+    "aspect": 1.02,
+    "aspect_class": "square",
+    "bytes": 734,
+    "shapes": 2,
+    "anchors": 18,
+    "colors": [
+      "#a873d1"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "purple"
+    ],
+    "primary_family": "purple",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "dog head profile cut into square",
+    "geometry": [
+      "square"
+    ],
+    "techniques": [
+      "negative-space",
+      "containment"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "clever",
+      "calm"
+    ],
+    "industry": "developer-tools",
+    "exemplary": true,
+    "note": "Dog profile formed purely by negative space in square."
+  },
+  {
+    "file": "hubspot.svg",
+    "brand": "hubspot",
+    "variant": "main",
+    "pair": null,
+    "width": 512,
+    "height": 149,
+    "aspect": 3.436,
+    "aspect_class": "horizontal",
+    "bytes": 4529,
+    "shapes": 8,
+    "anchors": 133,
+    "colors": [
+      "#45535e",
+      "#f8761f"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "blue",
+      "orange"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "wordmark",
+    "symbol_type": null,
+    "subject": "name with sprocket replacing o",
+    "geometry": [],
+    "techniques": [
+      "letter-substitution"
+    ],
+    "type_style": "humanist-sans",
+    "case": "mixed",
+    "mood": [
+      "friendly",
+      "approachable"
+    ],
+    "industry": "marketing-analytics",
+    "exemplary": true,
+    "note": "Textbook letter substitution: sprocket node graph as the o."
+  },
+  {
+    "file": "ibm.svg",
+    "brand": "ibm",
+    "variant": "main",
+    "pair": null,
+    "width": 512,
+    "height": 205,
+    "aspect": 2.498,
+    "aspect_class": "wide",
+    "bytes": 2558,
+    "shapes": 2,
+    "anchors": 193,
+    "colors": [
+      "#000000"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "lettermark",
+    "symbol_type": null,
+    "subject": "striped IBM letters",
+    "geometry": [
+      "grid-modular"
+    ],
+    "techniques": [
+      "modular-repetition",
+      "motion-lines"
+    ],
+    "type_style": "slab",
+    "case": "uppercase",
+    "mood": [
+      "corporate",
+      "iconic"
+    ],
+    "industry": "hardware-devices",
+    "exemplary": true,
+    "note": "Horizontal stripes unify heavy slab letters; timeless lettermark."
+  },
+  {
+    "file": "instagram-icon.svg",
+    "brand": "instagram",
+    "variant": "icon",
+    "pair": "instagram.svg",
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 3067,
+    "shapes": 2,
+    "anchors": 65,
+    "colors": [
+      "#0a0a08"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "camera outline glyph",
+    "geometry": [
+      "rounded-square",
+      "circle"
+    ],
+    "techniques": [
+      "line-monoline",
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "simple",
+      "friendly"
+    ],
+    "industry": "social-communication",
+    "exemplary": true,
+    "note": "Camera reduced to three primitives; strong monoline glyph."
+  },
+  {
+    "file": "intercom-icon.svg",
+    "brand": "intercom",
+    "variant": "icon",
+    "pair": "intercom.svg",
+    "width": 256,
+    "height": 263,
+    "aspect": 0.973,
+    "aspect_class": "square",
+    "bytes": 3842,
+    "shapes": 2,
+    "anchors": 92,
+    "colors": [
+      "#000000"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "vertical bars forming smiling face",
+    "geometry": [
+      "rounded-square"
+    ],
+    "techniques": [
+      "hidden-meaning",
+      "containment",
+      "modular-repetition"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "friendly",
+      "simple"
+    ],
+    "industry": "social-communication",
+    "exemplary": true,
+    "note": "Plain bars read as a smiling face; simple dual meaning."
+  },
+  {
+    "file": "jupyter.svg",
+    "brand": "jupyter",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 300,
+    "aspect": 0.853,
+    "aspect_class": "square",
+    "bytes": 6648,
+    "shapes": 7,
+    "anchors": 182,
+    "colors": [
+      "#4e4e4e",
+      "#767677",
+      "#f37726",
+      "#9e9e9e",
+      "#616262"
+    ],
+    "n_colors": 5,
+    "color_families": [
+      "gray",
+      "orange"
+    ],
+    "primary_family": "orange",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "emblem",
+    "symbol_type": null,
+    "subject": "name between orange orbit arcs with moons",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "hidden-meaning",
+      "containment"
+    ],
+    "type_style": "humanist-sans",
+    "case": "lowercase",
+    "mood": [
+      "academic",
+      "warm"
+    ],
+    "industry": "developer-tools",
+    "exemplary": true,
+    "note": "Orbit arcs and moons evoke Jupiter while framing the name."
+  },
+  {
+    "file": "khan_academy-icon.svg",
+    "brand": "khan_academy",
+    "variant": "icon",
+    "pair": "khan_academy.svg",
+    "width": 256,
+    "height": 276,
+    "aspect": 0.928,
+    "aspect_class": "square",
+    "bytes": 1318,
+    "shapes": 4,
+    "anchors": 30,
+    "colors": [
+      "#14bf96",
+      "#ffffff"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "cyan",
+      "white"
+    ],
+    "primary_family": "cyan",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "sprout doubling as person in hexagon",
+    "geometry": [
+      "hexagon"
+    ],
+    "techniques": [
+      "negative-space",
+      "hidden-meaning",
+      "containment"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "hopeful",
+      "friendly"
+    ],
+    "industry": "education",
+    "exemplary": true,
+    "note": "Leaf sprout reads as a person; negative space dual image."
+  },
+  {
+    "file": "kissmetrics.svg",
+    "brand": "kissmetrics",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 850,
+    "shapes": 2,
+    "anchors": 33,
+    "colors": [
+      "#4551ff"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "blue"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "heart containing bar chart",
+    "geometry": [
+      "organic"
+    ],
+    "techniques": [
+      "negative-space",
+      "hidden-meaning",
+      "containment"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "friendly",
+      "clear"
+    ],
+    "industry": "marketing-analytics",
+    "exemplary": true,
+    "note": "Merges heart and bar chart into one simple silhouette."
+  },
+  {
+    "file": "kotlin-icon.svg",
+    "brand": "kotlin",
+    "variant": "icon",
+    "pair": "kotlin.svg",
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 620,
+    "shapes": 2,
+    "anchors": 6,
+    "colors": [
+      "#e44857",
+      "#c711e1",
+      "#7f52ff"
+    ],
+    "n_colors": 3,
+    "color_families": [
+      "pink",
+      "purple",
+      "red"
+    ],
+    "primary_family": "multi",
+    "gradients": 1,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "gradient square with triangular notch K",
+    "geometry": [
+      "square",
+      "triangle"
+    ],
+    "techniques": [
+      "gradient",
+      "negative-space",
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "modern",
+      "bold"
+    ],
+    "industry": "programming-language",
+    "exemplary": true,
+    "note": "K implied by one triangular cut; extreme geometric economy."
+  },
+  {
+    "file": "kubernetes.svg",
+    "brand": "kubernetes",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 249,
+    "aspect": 1.028,
+    "aspect_class": "square",
+    "bytes": 10072,
+    "shapes": 4,
+    "anchors": 268,
+    "colors": [
+      "#326de6",
+      "#ffffff"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "blue",
+      "white"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "ship wheel in blue heptagon",
+    "geometry": [
+      "radial",
+      "freeform"
+    ],
+    "techniques": [
+      "radial-symmetry",
+      "containment",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "technical",
+      "iconic"
+    ],
+    "industry": "cloud-infrastructure",
+    "exemplary": true,
+    "note": "Helm metaphor for orchestration; clean radial construction."
+  },
+  {
+    "file": "laravel.svg",
+    "brand": "laravel",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 264,
+    "aspect": 0.97,
+    "aspect_class": "square",
+    "bytes": 3481,
+    "shapes": 2,
+    "anchors": 123,
+    "colors": [
+      "#ff2d20"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "red"
+    ],
+    "primary_family": "red",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "isometric outlined cubes forming L",
+    "geometry": [
+      "square"
+    ],
+    "techniques": [
+      "isometric-3d",
+      "line-monoline",
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "technical",
+      "bold"
+    ],
+    "industry": "framework-library",
+    "exemplary": true,
+    "note": "Monoline isometric construction builds letter L from cubes."
+  },
+  {
+    "file": "lit-icon.svg",
+    "brand": "lit",
+    "variant": "icon",
+    "pair": "lit.svg",
+    "width": 256,
+    "height": 320,
+    "aspect": 0.8,
+    "aspect_class": "square",
+    "bytes": 677,
+    "shapes": 5,
+    "anchors": 38,
+    "colors": [
+      "#00e8ff",
+      "#283198",
+      "#324fff",
+      "#00ffff"
+    ],
+    "n_colors": 4,
+    "color_families": [
+      "blue",
+      "cyan"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "angular flame from stacked parallelograms",
+    "geometry": [
+      "triangle"
+    ],
+    "techniques": [
+      "overlap-transparency",
+      "color-segments",
+      "geometric-construction",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "energetic",
+      "modern"
+    ],
+    "industry": "framework-library",
+    "exemplary": true,
+    "note": "Flame built from overlapping geometric facets; clever 'lit' pun."
+  },
+  {
+    "file": "loader.svg",
+    "brand": "loader",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 247,
+    "aspect": 1.036,
+    "aspect_class": "square",
+    "bytes": 1083,
+    "shapes": 5,
+    "anchors": 37,
+    "colors": [
+      "#497bbb"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "blue"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "kettlebell with L cut into it",
+    "geometry": [
+      "triangle"
+    ],
+    "techniques": [
+      "negative-space",
+      "hidden-meaning",
+      "letter-substitution"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "strong",
+      "clever"
+    ],
+    "industry": "testing-monitoring",
+    "exemplary": true,
+    "note": "Kettlebell weight equals load testing; L carved in negative space."
+  },
+  {
+    "file": "logstash.svg",
+    "brand": "logstash",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 307,
+    "aspect": 0.834,
+    "aspect_class": "square",
+    "bytes": 536,
+    "shapes": 4,
+    "anchors": 16,
+    "colors": [
+      "#fec514",
+      "#343741",
+      "#00bfb3"
+    ],
+    "n_colors": 3,
+    "color_families": [
+      "cyan",
+      "gray",
+      "yellow"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "geometric L from half-round and square",
+    "geometry": [
+      "square"
+    ],
+    "techniques": [
+      "geometric-construction",
+      "color-segments"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "bold",
+      "modern"
+    ],
+    "industry": "database-data",
+    "exemplary": true,
+    "note": "Letter L composed from simple colored geometric primitives."
+  },
+  {
+    "file": "lua.svg",
+    "brand": "lua",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 8019,
+    "shapes": 8,
+    "anchors": 249,
+    "colors": [
+      "#00007d",
+      "#ffffff",
+      "#929292"
+    ],
+    "n_colors": 3,
+    "color_families": [
+      "blue",
+      "gray",
+      "white"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "emblem",
+    "symbol_type": null,
+    "subject": "moon orbiting planet with Lua text",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "negative-space",
+      "hidden-meaning",
+      "containment"
+    ],
+    "type_style": "humanist-sans",
+    "case": "titlecase",
+    "mood": [
+      "calm",
+      "clever"
+    ],
+    "industry": "programming-language",
+    "exemplary": true,
+    "note": "Lua means moon; orbit and crescent cut conveyed simply."
+  },
+  {
+    "file": "mailgun-icon.svg",
+    "brand": "mailgun",
+    "variant": "icon",
+    "pair": "mailgun.svg",
+    "width": 256,
+    "height": 257,
+    "aspect": 0.996,
+    "aspect_class": "square",
+    "bytes": 1749,
+    "shapes": 2,
+    "anchors": 35,
+    "colors": [
+      "#c02428"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "red"
+    ],
+    "primary_family": "red",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "at sign shaped like bullseye target",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "line-monoline",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "bold",
+      "direct"
+    ],
+    "industry": "developer-tools",
+    "exemplary": true,
+    "note": "@ sign merged with bullseye target; email plus precision."
+  },
+  {
+    "file": "manjaro.svg",
+    "brand": "manjaro",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 408,
+    "shapes": 2,
+    "anchors": 17,
+    "colors": [
+      "#35bf5c"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "green"
+    ],
+    "primary_family": "green",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "green blocks forming abstract m",
+    "geometry": [
+      "square"
+    ],
+    "techniques": [
+      "negative-space",
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "minimal",
+      "solid"
+    ],
+    "industry": "os-platform",
+    "exemplary": true,
+    "note": "Pure rectangles and gaps build an m; extreme reduction."
+  },
+  {
+    "file": "markdown.svg",
+    "brand": "markdown",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 158,
+    "aspect": 1.62,
+    "aspect_class": "wide",
+    "bytes": 981,
+    "shapes": 2,
+    "anchors": 39,
+    "colors": [
+      "#000000"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "emblem",
+    "symbol_type": null,
+    "subject": "M and down arrow in rounded frame",
+    "geometry": [
+      "rounded-square"
+    ],
+    "techniques": [
+      "containment",
+      "arrow",
+      "letter-substitution"
+    ],
+    "type_style": "display-custom",
+    "case": "uppercase",
+    "mood": [
+      "functional",
+      "minimal"
+    ],
+    "industry": "programming-language",
+    "exemplary": true,
+    "note": "M plus down-arrow spells 'markdown' with pure simplicity."
+  },
+  {
+    "file": "mastercard.svg",
+    "brand": "mastercard",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 199,
+    "aspect": 1.286,
+    "aspect_class": "wide",
+    "bytes": 5188,
+    "shapes": 5,
+    "anchors": 168,
+    "colors": [
+      "#000000",
+      "#ff5f00",
+      "#eb001b",
+      "#f79e1b"
+    ],
+    "n_colors": 4,
+    "color_families": [
+      "black",
+      "orange",
+      "red"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "combination",
+    "symbol_type": "abstract",
+    "subject": "overlapping red and yellow circles",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "overlap-transparency",
+      "mirror-symmetry"
+    ],
+    "type_style": "geometric-sans",
+    "case": "lowercase",
+    "mood": [
+      "trustworthy",
+      "warm"
+    ],
+    "industry": "payments-fintech",
+    "exemplary": true,
+    "note": "Two overlapping circles: iconic, reducible, color-driven identity."
+  },
+  {
+    "file": "medium-icon.svg",
+    "brand": "medium",
+    "variant": "icon",
+    "pair": "medium.svg",
+    "width": 256,
+    "height": 146,
+    "aspect": 1.753,
+    "aspect_class": "wide",
+    "bytes": 852,
+    "shapes": 2,
+    "anchors": 16,
+    "colors": [
+      "#000000"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "circle and two ellipses in sequence",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "geometric-construction",
+      "modular-repetition"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "minimal",
+      "editorial"
+    ],
+    "industry": "media-entertainment",
+    "exemplary": true,
+    "note": "Three pure ellipses; radical geometric reduction with rhythm."
+  },
+  {
+    "file": "mesos.svg",
+    "brand": "mesos",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 291,
+    "aspect": 0.88,
+    "aspect_class": "square",
+    "bytes": 2258,
+    "shapes": 25,
+    "anchors": 96,
+    "colors": [
+      "#ffffff",
+      "#00aede"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "cyan",
+      "white"
+    ],
+    "primary_family": "cyan",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "M assembled from cyan triangles",
+    "geometry": [
+      "triangle",
+      "grid-modular"
+    ],
+    "techniques": [
+      "modular-repetition",
+      "geometric-construction",
+      "negative-space"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "structured",
+      "modern"
+    ],
+    "industry": "cloud-infrastructure",
+    "exemplary": true,
+    "note": "M assembled from repeated triangles; modular construction lesson."
+  },
+  {
+    "file": "metabase.svg",
+    "brand": "metabase",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 324,
+    "aspect": 0.79,
+    "aspect_class": "tall",
+    "bytes": 5379,
+    "shapes": 23,
+    "anchors": 110,
+    "colors": [
+      "#509ee3"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "blue"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "dot grid with darker dots forming M",
+    "geometry": [
+      "grid-modular",
+      "circle"
+    ],
+    "techniques": [
+      "modular-repetition",
+      "pixel",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "analytical",
+      "friendly"
+    ],
+    "industry": "marketing-analytics",
+    "exemplary": true,
+    "note": "Letter M emerges from a uniform dot grid via tone only."
+  },
+  {
+    "file": "microsoft.svg",
+    "brand": "microsoft",
+    "variant": "main",
+    "pair": null,
+    "width": 512,
+    "height": 110,
+    "aspect": 4.655,
+    "aspect_class": "extra-wide",
+    "bytes": 6268,
+    "shapes": 6,
+    "anchors": 199,
+    "colors": [
+      "#706d6e",
+      "#f1511b",
+      "#80cc28",
+      "#00adef",
+      "#fbbc09"
+    ],
+    "n_colors": 5,
+    "color_families": [
+      "blue",
+      "gray",
+      "green",
+      "orange",
+      "yellow"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "combination",
+    "symbol_type": "abstract",
+    "subject": "four colored squares in grid",
+    "geometry": [
+      "square",
+      "grid-modular"
+    ],
+    "techniques": [
+      "color-segments",
+      "modular-repetition"
+    ],
+    "type_style": "humanist-sans",
+    "case": "titlecase",
+    "mood": [
+      "trustworthy",
+      "balanced"
+    ],
+    "industry": "os-platform",
+    "exemplary": true,
+    "note": "Four colored squares; maximal simplicity with a clear system."
+  },
+  {
+    "file": "mobx.svg",
+    "brand": "mobx",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 1359,
+    "shapes": 6,
+    "anchors": 58,
+    "colors": [
+      "#ea6618",
+      "#d65813",
+      "#e05e11",
+      "#de5c16",
+      "#ffffff"
+    ],
+    "n_colors": 5,
+    "color_families": [
+      "orange",
+      "white"
+    ],
+    "primary_family": "orange",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "brackets and v forming M in orange tile",
+    "geometry": [
+      "rounded-square"
+    ],
+    "techniques": [
+      "bracket-code",
+      "letter-substitution",
+      "containment"
+    ],
+    "type_style": "display-custom",
+    "case": null,
+    "mood": [
+      "technical",
+      "clever"
+    ],
+    "industry": "framework-library",
+    "exemplary": true,
+    "note": "]v[ reads as M; code brackets double as letter strokes."
+  },
+  {
+    "file": "mozilla.svg",
+    "brand": "mozilla",
+    "variant": "main",
+    "pair": null,
+    "width": 512,
+    "height": 165,
+    "aspect": 3.103,
+    "aspect_class": "horizontal",
+    "bytes": 2591,
+    "shapes": 2,
+    "anchors": 106,
+    "colors": [
+      "#000000"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "emblem",
+    "symbol_type": null,
+    "subject": "moz://a in black box",
+    "geometry": [
+      "square"
+    ],
+    "techniques": [
+      "letter-substitution",
+      "containment",
+      "hidden-meaning"
+    ],
+    "type_style": "slab",
+    "case": "lowercase",
+    "mood": [
+      "bold",
+      "witty"
+    ],
+    "industry": "open-source-community",
+    "exemplary": true,
+    "note": "URL syntax :// substitutes letters; clever, ownable type idea."
+  },
+  {
+    "file": "nextjs.svg",
+    "brand": "nextjs",
+    "variant": "main",
+    "pair": "nextjs-icon.svg",
+    "width": 512,
+    "height": 309,
+    "aspect": 1.657,
+    "aspect_class": "wide",
+    "bytes": 1804,
+    "shapes": 2,
+    "anchors": 74,
+    "colors": [
+      "#000000"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "wordmark",
+    "symbol_type": null,
+    "subject": "thin NEXT with extended X stroke",
+    "geometry": [],
+    "techniques": [
+      "ligature",
+      "geometric-construction"
+    ],
+    "type_style": "geometric-sans",
+    "case": "uppercase",
+    "mood": [
+      "minimal",
+      "sharp"
+    ],
+    "industry": "framework-library",
+    "exemplary": true,
+    "note": "Hairline custom letters with an extended X stroke; distinctive type customisation."
+  },
+  {
+    "file": "nodemon.svg",
+    "brand": "nodemon",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 292,
+    "aspect": 0.877,
+    "aspect_class": "square",
+    "bytes": 1739,
+    "shapes": 3,
+    "anchors": 46,
+    "colors": [
+      "#76d04b",
+      "#4f4d3f"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "gray",
+      "green"
+    ],
+    "primary_family": "green",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "horned demon n in green hexagon",
+    "geometry": [
+      "hexagon"
+    ],
+    "techniques": [
+      "hidden-meaning",
+      "containment"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "playful",
+      "mischievous"
+    ],
+    "industry": "developer-tools",
+    "exemplary": true,
+    "note": "Two horns turn an n into a demon; one witty idea."
+  },
+  {
+    "file": "npm-icon.svg",
+    "brand": "npm",
+    "variant": "icon",
+    "pair": "npm.svg",
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 360,
+    "shapes": 3,
+    "anchors": 14,
+    "colors": [
+      "#c12127",
+      "#ffffff"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "red",
+      "white"
+    ],
+    "primary_family": "red",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "white n in red square",
+    "geometry": [
+      "square"
+    ],
+    "techniques": [
+      "negative-space",
+      "containment",
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "bold",
+      "utilitarian"
+    ],
+    "industry": "developer-tools",
+    "exemplary": true,
+    "note": "n carved from a solid square; pure negative-space simplicity."
+  },
+  {
+    "file": "openai-icon.svg",
+    "brand": "openai",
+    "variant": "icon",
+    "pair": "openai.svg",
+    "width": 256,
+    "height": 260,
+    "aspect": 0.985,
+    "aspect_class": "square",
+    "bytes": 2615,
+    "shapes": 2,
+    "anchors": 80,
+    "colors": [
+      "#000000"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "hexagonal knot of interlocking strokes",
+    "geometry": [
+      "hexagon",
+      "radial"
+    ],
+    "techniques": [
+      "radial-symmetry",
+      "modular-repetition",
+      "line-monoline",
+      "impossible-figure"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "intelligent",
+      "balanced"
+    ],
+    "industry": "ai-ml",
+    "exemplary": true,
+    "note": "One rounded module rotated six times forms an interlaced knot."
+  },
+  {
+    "file": "openframeworks.svg",
+    "brand": "openframeworks",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 135,
+    "aspect": 1.896,
+    "aspect_class": "wide",
+    "bytes": 559,
+    "shapes": 2,
+    "anchors": 19,
+    "colors": [
+      "#000000"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "lettermark",
+    "symbol_type": null,
+    "subject": "solid circle and blocky F",
+    "geometry": [
+      "circle",
+      "square"
+    ],
+    "techniques": [
+      "geometric-construction"
+    ],
+    "type_style": "display-custom",
+    "case": "uppercase",
+    "mood": [
+      "bold",
+      "graphic"
+    ],
+    "industry": "framework-library",
+    "exemplary": true,
+    "note": "O and F from primitive circle and blocks; bold geometric reduction."
+  },
+  {
+    "file": "opensource.svg",
+    "brand": "opensource",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 248,
+    "aspect": 1.032,
+    "aspect_class": "square",
+    "bytes": 4166,
+    "shapes": 4,
+    "anchors": 98,
+    "colors": [
+      "#3da639",
+      "#1d531d"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "green"
+    ],
+    "primary_family": "green",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "green ring with keyhole opening",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "negative-space",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "open",
+      "trustworthy"
+    ],
+    "industry": "open-source-community",
+    "exemplary": true,
+    "note": "Keyhole notch opens the ring; open-source idea in one gesture."
+  },
+  {
+    "file": "oshw.svg",
+    "brand": "oshw",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 269,
+    "aspect": 0.952,
+    "aspect_class": "square",
+    "bytes": 11127,
+    "shapes": 19,
+    "anchors": 344,
+    "colors": [
+      "#0099b0"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "cyan"
+    ],
+    "primary_family": "cyan",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "combination",
+    "symbol_type": "pictorial",
+    "subject": "gear with keyhole notch",
+    "geometry": [
+      "circle",
+      "radial"
+    ],
+    "techniques": [
+      "negative-space",
+      "hidden-meaning",
+      "radial-symmetry"
+    ],
+    "type_style": "humanist-sans",
+    "case": "lowercase",
+    "mood": [
+      "open",
+      "technical"
+    ],
+    "industry": "hardware-devices",
+    "exemplary": true,
+    "note": "Gear with keyhole notch fuses hardware and openness."
+  },
+  {
+    "file": "pagekit.svg",
+    "brand": "pagekit",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 320,
+    "aspect": 0.8,
+    "aspect_class": "square",
+    "bytes": 331,
+    "shapes": 2,
+    "anchors": 13,
+    "colors": [
+      "#212121"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "square frame with notch forming P",
+    "geometry": [
+      "square"
+    ],
+    "techniques": [
+      "negative-space",
+      "line-monoline",
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "minimal",
+      "bold"
+    ],
+    "industry": "developer-tools",
+    "exemplary": true,
+    "note": "A single square outline with one notch reads as P."
+  },
+  {
+    "file": "patreon.svg",
+    "brand": "patreon",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 247,
+    "aspect": 1.036,
+    "aspect_class": "square",
+    "bytes": 482,
+    "shapes": 2,
+    "anchors": 10,
+    "colors": [
+      "#ff424d"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "red"
+    ],
+    "primary_family": "red",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "circle beside vertical bar forming P",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "geometric-construction",
+      "negative-space"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "bold",
+      "minimal"
+    ],
+    "industry": "payments-fintech",
+    "exemplary": true,
+    "note": "P reduced to a bar and a circle; simplest possible construction."
+  },
+  {
+    "file": "pinterest.svg",
+    "brand": "pinterest",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 1441,
+    "shapes": 2,
+    "anchors": 27,
+    "colors": [
+      "#cb1f27"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "red"
+    ],
+    "primary_family": "red",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "P shaped like a pin in red circle",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "negative-space",
+      "containment",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "bold",
+      "friendly"
+    ],
+    "industry": "social-communication",
+    "exemplary": true,
+    "note": "P letter doubles as a map pin; subtle hidden meaning."
+  },
+  {
+    "file": "playwright.svg",
+    "brand": "playwright",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 192,
+    "aspect": 1.333,
+    "aspect_class": "wide",
+    "bytes": 5194,
+    "shapes": 8,
+    "anchors": 138,
+    "colors": [
+      "#2d4552",
+      "#e2574c",
+      "#2ead33",
+      "#d65348",
+      "#1d8d22",
+      "#c04b41"
+    ],
+    "n_colors": 6,
+    "color_families": [
+      "blue",
+      "green",
+      "red"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "red and green theater masks",
+    "geometry": [
+      "organic"
+    ],
+    "techniques": [
+      "overlap-transparency",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "dramatic",
+      "playful"
+    ],
+    "industry": "testing-monitoring",
+    "exemplary": true,
+    "note": "Theater masks literalize the name; memorable dual-mask idea."
+  },
+  {
+    "file": "precursor.svg",
+    "brand": "precursor",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 299,
+    "aspect": 0.856,
+    "aspect_class": "square",
+    "bytes": 663,
+    "shapes": 2,
+    "anchors": 16,
+    "colors": [
+      "#333333"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "gray"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "P built from open arc and bar",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "geometric-construction",
+      "negative-space"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "minimal",
+      "bold"
+    ],
+    "industry": "design-creative",
+    "exemplary": true,
+    "note": "P constructed from open arc and bar, pure geometry"
+  },
+  {
+    "file": "prettier.svg",
+    "brand": "prettier",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 10664,
+    "shapes": 42,
+    "anchors": 369,
+    "colors": [
+      "#56b3b4",
+      "#ea5e5e",
+      "#bf85bf",
+      "#f7ba3e",
+      "#d0d4d8"
+    ],
+    "n_colors": 5,
+    "color_families": [
+      "cyan",
+      "gray",
+      "pink",
+      "red",
+      "yellow"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "rows of colored lines like formatted code",
+    "geometry": [
+      "grid-modular"
+    ],
+    "techniques": [
+      "modular-repetition",
+      "color-segments",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "orderly",
+      "clean"
+    ],
+    "industry": "developer-tools",
+    "exemplary": true,
+    "note": "Directly visualises tidy formatted code lines"
+  },
+  {
+    "file": "prisma.svg",
+    "brand": "prisma",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 310,
+    "aspect": 0.826,
+    "aspect_class": "square",
+    "bytes": 929,
+    "shapes": 2,
+    "anchors": 21,
+    "colors": [
+      "#000000"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "prism triangle with inner facet",
+    "geometry": [
+      "triangle"
+    ],
+    "techniques": [
+      "negative-space",
+      "isometric-3d"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "sharp",
+      "minimal"
+    ],
+    "industry": "database-data",
+    "exemplary": true,
+    "note": "Single-stroke prism, strong simple silhouette"
+  },
+  {
+    "file": "processwire.svg",
+    "brand": "processwire",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 3106,
+    "shapes": 2,
+    "anchors": 63,
+    "colors": [
+      "#eb1d61"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "red"
+    ],
+    "primary_family": "red",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "P drawn as continuous spiral stroke",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "line-monoline"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "friendly",
+      "fluid"
+    ],
+    "industry": "developer-tools",
+    "exemplary": true,
+    "note": "P drawn in one continuous stroke, very economical"
+  },
+  {
+    "file": "python.svg",
+    "brand": "python",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 255,
+    "aspect": 1.004,
+    "aspect_class": "square",
+    "bytes": 1948,
+    "shapes": 3,
+    "anchors": 40,
+    "colors": [
+      "#387eb8",
+      "#366994",
+      "#ffe052",
+      "#ffc331"
+    ],
+    "n_colors": 4,
+    "color_families": [
+      "blue",
+      "yellow"
+    ],
+    "primary_family": "multi",
+    "gradients": 2,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "two interlocking snakes, blue and yellow",
+    "geometry": [
+      "organic"
+    ],
+    "techniques": [
+      "radial-symmetry",
+      "color-segments",
+      "negative-space"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "friendly",
+      "balanced"
+    ],
+    "industry": "programming-language",
+    "exemplary": true,
+    "note": "Rotational symmetry of two snakes, memorable and simple"
+  },
+  {
+    "file": "rabbitmq-icon.svg",
+    "brand": "rabbitmq",
+    "variant": "icon",
+    "pair": "rabbitmq.svg",
+    "width": 256,
+    "height": 257,
+    "aspect": 0.996,
+    "aspect_class": "square",
+    "bytes": 1770,
+    "shapes": 2,
+    "anchors": 44,
+    "colors": [
+      "#ff6600"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "orange"
+    ],
+    "primary_family": "orange",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "blocky rabbit-ear silhouette with square hole",
+    "geometry": [
+      "square",
+      "grid-modular"
+    ],
+    "techniques": [
+      "negative-space",
+      "hidden-meaning",
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "bold",
+      "simple"
+    ],
+    "industry": "cloud-infrastructure",
+    "exemplary": true,
+    "note": "Rabbit reduced to rectangles, strong geometric abstraction"
+  },
+  {
+    "file": "ramda.svg",
+    "brand": "ramda",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 306,
+    "aspect": 0.837,
+    "aspect_class": "square",
+    "bytes": 3740,
+    "shapes": 2,
+    "anchors": 75,
+    "colors": [
+      "#11100e"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "lambda shaped into ram head with horn",
+    "geometry": [
+      "organic"
+    ],
+    "techniques": [
+      "hidden-meaning",
+      "letter-substitution",
+      "negative-space"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "clever",
+      "bold"
+    ],
+    "industry": "framework-library",
+    "exemplary": true,
+    "note": "Lambda doubles as ram: name pun made visual"
+  },
+  {
+    "file": "react.svg",
+    "brand": "react",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 228,
+    "aspect": 1.123,
+    "aspect_class": "square",
+    "bytes": 5389,
+    "shapes": 2,
+    "anchors": 123,
+    "colors": [
+      "#00d8ff"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "cyan"
+    ],
+    "primary_family": "cyan",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "atom with three elliptical orbits",
+    "geometry": [
+      "radial",
+      "circle"
+    ],
+    "techniques": [
+      "radial-symmetry",
+      "line-monoline",
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "technical",
+      "iconic"
+    ],
+    "industry": "framework-library",
+    "exemplary": true,
+    "note": "Iconic radial construction, works as single-color line mark"
+  },
+  {
+    "file": "redhat-icon.svg",
+    "brand": "redhat",
+    "variant": "icon",
+    "pair": "redhat.svg",
+    "width": 256,
+    "height": 194,
+    "aspect": 1.32,
+    "aspect_class": "wide",
+    "bytes": 1612,
+    "shapes": 3,
+    "anchors": 33,
+    "colors": [
+      "#ee0000",
+      "#000000"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "black",
+      "red"
+    ],
+    "primary_family": "red",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "red fedora with black band",
+    "geometry": [
+      "organic"
+    ],
+    "techniques": [],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "confident",
+      "iconic"
+    ],
+    "industry": "os-platform",
+    "exemplary": true,
+    "note": "Single object, flat, instantly recognisable silhouette"
+  },
+  {
+    "file": "rescript-icon.svg",
+    "brand": "rescript",
+    "variant": "icon",
+    "pair": "rescript.svg",
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 1545,
+    "shapes": 2,
+    "anchors": 37,
+    "colors": [
+      "#d44140"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "red"
+    ],
+    "primary_family": "red",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "r from bar and dot in red square",
+    "geometry": [
+      "rounded-square"
+    ],
+    "techniques": [
+      "containment",
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "simple",
+      "bold"
+    ],
+    "industry": "programming-language",
+    "exemplary": true,
+    "note": "Letter r reduced to a bar and a dot"
+  },
+  {
+    "file": "rocky-linux-icon.svg",
+    "brand": "rocky-linux",
+    "variant": "icon",
+    "pair": "rocky-linux.svg",
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 597,
+    "shapes": 2,
+    "anchors": 13,
+    "colors": [
+      "#10b981"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "green"
+    ],
+    "primary_family": "green",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "green circle cut by mountain chevron",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "negative-space",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "clean",
+      "confident"
+    ],
+    "industry": "os-platform",
+    "exemplary": true,
+    "note": "Mountain peak carved from circle with one cut"
+  },
+  {
+    "file": "sketch.svg",
+    "brand": "sketch",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 232,
+    "aspect": 1.103,
+    "aspect_class": "square",
+    "bytes": 1046,
+    "shapes": 10,
+    "anchors": 39,
+    "colors": [
+      "#fdb300",
+      "#eb6c00",
+      "#fdad00",
+      "#fdd231",
+      "#feeeb7"
+    ],
+    "n_colors": 5,
+    "color_families": [
+      "orange",
+      "yellow"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "faceted yellow-orange diamond gem",
+    "geometry": [
+      "diamond"
+    ],
+    "techniques": [
+      "dimensional-shading",
+      "color-segments",
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "precious",
+      "bright"
+    ],
+    "industry": "design-creative",
+    "exemplary": true,
+    "note": "Clean faceted construction, shading by flat color only"
+  },
+  {
+    "file": "slack-icon.svg",
+    "brand": "slack",
+    "variant": "icon",
+    "pair": "slack.svg",
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 1884,
+    "shapes": 5,
+    "anchors": 52,
+    "colors": [
+      "#e01e5a",
+      "#36c5f0",
+      "#2eb67d",
+      "#ecb22e"
+    ],
+    "n_colors": 4,
+    "color_families": [
+      "cyan",
+      "green",
+      "red",
+      "yellow"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "four-color rounded bars forming hash pinwheel",
+    "geometry": [
+      "radial",
+      "rounded-square"
+    ],
+    "techniques": [
+      "modular-repetition",
+      "radial-symmetry",
+      "color-segments",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "friendly",
+      "colorful"
+    ],
+    "industry": "productivity-collaboration",
+    "exemplary": true,
+    "note": "Modular pieces form hashtag and pinwheel"
+  },
+  {
+    "file": "snowpack.svg",
+    "brand": "snowpack",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 205,
+    "aspect": 1.249,
+    "aspect_class": "square",
+    "bytes": 692,
+    "shapes": 2,
+    "anchors": 16,
+    "colors": [
+      "#000000"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "black mountain with snow-cap cutout",
+    "geometry": [
+      "triangle"
+    ],
+    "techniques": [
+      "negative-space"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "bold",
+      "minimal"
+    ],
+    "industry": "developer-tools",
+    "exemplary": true,
+    "note": "Mountain and snow cap from one triangle and one cut"
+  },
+  {
+    "file": "socket.io.svg",
+    "brand": "socket.io",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 1042,
+    "shapes": 4,
+    "anchors": 20,
+    "colors": [
+      "#010101",
+      "#ffffff"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "black",
+      "white"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "lightning bolt inside black ring",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "containment",
+      "line-monoline"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "fast",
+      "minimal"
+    ],
+    "industry": "framework-library",
+    "exemplary": true,
+    "note": "Bolt in ring: simple, scalable, single-color"
+  },
+  {
+    "file": "soundcloud.svg",
+    "brand": "soundcloud",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 145,
+    "aspect": 1.766,
+    "aspect_class": "wide",
+    "bytes": 12758,
+    "shapes": 16,
+    "anchors": 255,
+    "colors": [
+      "#f04923",
+      "#f6871f",
+      "#f57e20",
+      "#f36621"
+    ],
+    "n_colors": 4,
+    "color_families": [
+      "orange",
+      "red"
+    ],
+    "primary_family": "multi",
+    "gradients": 14,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "combination",
+    "symbol_type": "pictorial",
+    "subject": "waveform-bar cloud above SOUNDCLOUD",
+    "geometry": [
+      "organic"
+    ],
+    "techniques": [
+      "gradient",
+      "modular-repetition",
+      "hidden-meaning"
+    ],
+    "type_style": "geometric-sans",
+    "case": "uppercase",
+    "mood": [
+      "warm",
+      "energetic"
+    ],
+    "industry": "media-entertainment",
+    "exemplary": true,
+    "note": "Cloud built from sound bars fuses both halves of name"
+  },
+  {
+    "file": "sparkpost.svg",
+    "brand": "sparkpost",
+    "variant": "main",
+    "pair": null,
+    "width": 512,
+    "height": 134,
+    "aspect": 3.821,
+    "aspect_class": "horizontal",
+    "bytes": 3468,
+    "shapes": 3,
+    "anchors": 137,
+    "colors": [
+      "#55555a",
+      "#fa6423"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "gray",
+      "orange"
+    ],
+    "primary_family": "orange",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "wordmark",
+    "symbol_type": null,
+    "subject": "SPARKPOST with flame replacing O",
+    "geometry": [],
+    "techniques": [
+      "letter-substitution"
+    ],
+    "type_style": "geometric-sans",
+    "case": "uppercase",
+    "mood": [
+      "energetic",
+      "technical"
+    ],
+    "industry": "marketing-analytics",
+    "exemplary": true,
+    "note": "Flame-for-O substitution adds one memorable accent"
+  },
+  {
+    "file": "spidermonkey-icon.svg",
+    "brand": "spidermonkey",
+    "variant": "icon",
+    "pair": "spidermonkey.svg",
+    "width": 256,
+    "height": 213,
+    "aspect": 1.202,
+    "aspect_class": "square",
+    "bytes": 2701,
+    "shapes": 2,
+    "anchors": 60,
+    "colors": [
+      "#000000"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "black monkey silhouette forming an S",
+    "geometry": [
+      "organic"
+    ],
+    "techniques": [
+      "hidden-meaning",
+      "letter-substitution"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "playful",
+      "clever"
+    ],
+    "industry": "developer-tools",
+    "exemplary": true,
+    "note": "Monkey silhouette doubles as the letter S"
+  },
+  {
+    "file": "spotify-icon.svg",
+    "brand": "spotify",
+    "variant": "icon",
+    "pair": "spotify.svg",
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 1362,
+    "shapes": 2,
+    "anchors": 29,
+    "colors": [
+      "#1ed760"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "green"
+    ],
+    "primary_family": "green",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "three sound-wave arcs in green circle",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "containment",
+      "motion-lines"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "bold",
+      "friendly"
+    ],
+    "industry": "media-entertainment",
+    "exemplary": true,
+    "note": "Three arcs in a circle: minimal and instantly readable"
+  },
+  {
+    "file": "square.svg",
+    "brand": "square",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 980,
+    "shapes": 3,
+    "anchors": 28,
+    "colors": [
+      "#2e3b4e"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "blue"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "small square inside rounded dark square",
+    "geometry": [
+      "rounded-square",
+      "square"
+    ],
+    "techniques": [
+      "containment",
+      "negative-space"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "minimal",
+      "trustworthy"
+    ],
+    "industry": "payments-fintech",
+    "exemplary": true,
+    "note": "Name made literal with two nested squares"
+  },
+  {
+    "file": "squarespace.svg",
+    "brand": "squarespace",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 204,
+    "aspect": 1.255,
+    "aspect_class": "wide",
+    "bytes": 1769,
+    "shapes": 2,
+    "anchors": 42,
+    "colors": [
+      "#1a1918"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "two interlocking black link loops",
+    "geometry": [
+      "organic"
+    ],
+    "techniques": [
+      "line-monoline",
+      "overlap-transparency",
+      "modular-repetition"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "elegant",
+      "bold"
+    ],
+    "industry": "design-creative",
+    "exemplary": true,
+    "note": "Interlocking modular strokes, strong single-color mark"
+  },
+  {
+    "file": "stackoverflow-icon.svg",
+    "brand": "stackoverflow",
+    "variant": "icon",
+    "pair": "stackoverflow.svg",
+    "width": 256,
+    "height": 304,
+    "aspect": 0.842,
+    "aspect_class": "square",
+    "bytes": 738,
+    "shapes": 3,
+    "anchors": 34,
+    "colors": [
+      "#bcbbbb",
+      "#f48023"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "gray",
+      "orange"
+    ],
+    "primary_family": "orange",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "orange bars fanning out of grey tray",
+    "geometry": [
+      "freeform"
+    ],
+    "techniques": [
+      "stacked-layers",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "friendly",
+      "energetic"
+    ],
+    "industry": "developer-tools",
+    "exemplary": true,
+    "note": "Literally depicts a stack overflowing its tray"
+  },
+  {
+    "file": "steam.svg",
+    "brand": "steam",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 259,
+    "aspect": 0.988,
+    "aspect_class": "square",
+    "bytes": 1737,
+    "shapes": 2,
+    "anchors": 39,
+    "colors": [
+      "#1a1918"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "piston linkage inside black circle",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "negative-space",
+      "containment"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "mechanical",
+      "bold"
+    ],
+    "industry": "gaming",
+    "exemplary": true,
+    "note": "Steam-engine linkage in negative space, strong silhouette"
+  },
+  {
+    "file": "stripe.svg",
+    "brand": "stripe",
+    "variant": "main",
+    "pair": null,
+    "width": 512,
+    "height": 214,
+    "aspect": 2.393,
+    "aspect_class": "wide",
+    "bytes": 2231,
+    "shapes": 2,
+    "anchors": 74,
+    "colors": [
+      "#6772e5"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "blue"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "wordmark",
+    "symbol_type": null,
+    "subject": "heavy purple stripe lowercase",
+    "geometry": [],
+    "techniques": [],
+    "type_style": "geometric-sans",
+    "case": "lowercase",
+    "mood": [
+      "confident",
+      "modern"
+    ],
+    "industry": "payments-fintech",
+    "exemplary": true,
+    "note": "Tight custom lowercase, wordmark carries the brand alone"
+  },
+  {
+    "file": "stylelint.svg",
+    "brand": "stylelint",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 245,
+    "aspect": 1.045,
+    "aspect_class": "square",
+    "bytes": 2171,
+    "shapes": 2,
+    "anchors": 68,
+    "colors": [
+      "#000000"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "tuxedo shirt front with bow tie",
+    "geometry": [
+      "triangle"
+    ],
+    "techniques": [
+      "negative-space",
+      "mirror-symmetry"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "elegant",
+      "witty"
+    ],
+    "industry": "developer-tools",
+    "exemplary": true,
+    "note": "Tuxedo metaphor for 'style'; shirt formed by negative space."
+  },
+  {
+    "file": "supabase-icon.svg",
+    "brand": "supabase",
+    "variant": "icon",
+    "pair": "supabase.svg",
+    "width": 256,
+    "height": 263,
+    "aspect": 0.973,
+    "aspect_class": "square",
+    "bytes": 1253,
+    "shapes": 4,
+    "anchors": 18,
+    "colors": [
+      "#3ecf8e",
+      "#249361"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "green"
+    ],
+    "primary_family": "green",
+    "gradients": 2,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "split lightning bolt",
+    "geometry": [
+      "freeform"
+    ],
+    "techniques": [
+      "gradient"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "fast",
+      "modern"
+    ],
+    "industry": "database-data",
+    "exemplary": true,
+    "note": "Bolt split into two offset halves; minimal, memorable."
+  },
+  {
+    "file": "svelte-icon.svg",
+    "brand": "svelte",
+    "variant": "icon",
+    "pair": "svelte.svg",
+    "width": 256,
+    "height": 308,
+    "aspect": 0.831,
+    "aspect_class": "square",
+    "bytes": 2585,
+    "shapes": 3,
+    "anchors": 60,
+    "colors": [
+      "#ff3e00",
+      "#ffffff"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "red",
+      "white"
+    ],
+    "primary_family": "red",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "S from interlocking rounded links",
+    "geometry": [
+      "organic"
+    ],
+    "techniques": [
+      "negative-space",
+      "line-monoline"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "bold",
+      "energetic"
+    ],
+    "industry": "framework-library",
+    "exemplary": true,
+    "note": "S drawn as two interlocking rounded links; strong negative space."
+  },
+  {
+    "file": "swift.svg",
+    "brand": "swift",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 2421,
+    "shapes": 4,
+    "anchors": 55,
+    "colors": [
+      "#ffffff",
+      "#faae42",
+      "#ef3e31",
+      "#e39f3a",
+      "#d33929"
+    ],
+    "n_colors": 5,
+    "color_families": [
+      "orange",
+      "red",
+      "white"
+    ],
+    "primary_family": "multi",
+    "gradients": 2,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "swift bird in rounded square",
+    "geometry": [
+      "rounded-square"
+    ],
+    "techniques": [
+      "negative-space",
+      "gradient",
+      "containment"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "fast",
+      "sleek"
+    ],
+    "industry": "programming-language",
+    "exemplary": true,
+    "note": "Name-literal bird in negative space; simple swoosh construction."
+  },
+  {
+    "file": "tableau.svg",
+    "brand": "tableau",
+    "variant": "main",
+    "pair": "tableau-icon.svg",
+    "width": 512,
+    "height": 109,
+    "aspect": 4.697,
+    "aspect_class": "extra-wide",
+    "bytes": 11191,
+    "shapes": 11,
+    "anchors": 376,
+    "colors": [
+      "#7099a6",
+      "#eb912c",
+      "#59879b",
+      "#e8762c",
+      "#5b6591",
+      "#c72035",
+      "#1f447e"
+    ],
+    "n_colors": 7,
+    "color_families": [
+      "blue",
+      "cyan",
+      "orange",
+      "red"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "combination",
+    "symbol_type": "abstract",
+    "subject": "plus-sign cluster with +ableau name",
+    "geometry": [
+      "grid-modular"
+    ],
+    "techniques": [
+      "letter-substitution",
+      "modular-repetition",
+      "color-segments"
+    ],
+    "type_style": "geometric-sans",
+    "case": "lowercase",
+    "mood": [
+      "analytical",
+      "clean"
+    ],
+    "industry": "marketing-analytics",
+    "exemplary": true,
+    "note": "t replaced by plus sign, echoing symbol; coherent system."
+  },
+  {
+    "file": "tailwindcss-icon.svg",
+    "brand": "tailwindcss",
+    "variant": "icon",
+    "pair": "tailwindcss.svg",
+    "width": 256,
+    "height": 154,
+    "aspect": 1.662,
+    "aspect_class": "wide",
+    "bytes": 1176,
+    "shapes": 2,
+    "anchors": 18,
+    "colors": [
+      "#2298bd",
+      "#0ed7b5"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "cyan"
+    ],
+    "primary_family": "cyan",
+    "gradients": 1,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "two stacked wind waves",
+    "geometry": [
+      "organic"
+    ],
+    "techniques": [
+      "modular-repetition",
+      "gradient"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "fluid",
+      "fresh"
+    ],
+    "industry": "framework-library",
+    "exemplary": true,
+    "note": "Two repeated wave strokes; minimal, memorable, name-literal."
+  },
+  {
+    "file": "tensorflow.svg",
+    "brand": "tensorflow",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 274,
+    "aspect": 0.934,
+    "aspect_class": "square",
+    "bytes": 1008,
+    "shapes": 4,
+    "anchors": 53,
+    "colors": [
+      "#e55b2d",
+      "#ed8e24",
+      "#f8bf3c"
+    ],
+    "n_colors": 3,
+    "color_families": [
+      "orange",
+      "red",
+      "yellow"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "lettermark",
+    "symbol_type": null,
+    "subject": "isometric blocks reading as T and F",
+    "geometry": [
+      "freeform"
+    ],
+    "techniques": [
+      "isometric-3d",
+      "dimensional-shading",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "technical",
+      "bold"
+    ],
+    "industry": "ai-ml",
+    "exemplary": true,
+    "note": "One isometric form reads as T and F from different sides."
+  },
+  {
+    "file": "threejs.svg",
+    "brand": "threejs",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 259,
+    "aspect": 0.988,
+    "aspect_class": "square",
+    "bytes": 1671,
+    "shapes": 2,
+    "anchors": 77,
+    "colors": [
+      "#000000"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "triangle subdivided into wireframe mesh",
+    "geometry": [
+      "triangle",
+      "grid-modular"
+    ],
+    "techniques": [
+      "line-monoline",
+      "geometric-construction",
+      "isometric-3d"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "technical",
+      "precise"
+    ],
+    "industry": "framework-library",
+    "exemplary": true,
+    "note": "Subdivided triangle mesh signals 3D in pure line geometry."
+  },
+  {
+    "file": "tidal-icon.svg",
+    "brand": "tidal",
+    "variant": "icon",
+    "pair": "tidal.svg",
+    "width": 256,
+    "height": 171,
+    "aspect": 1.497,
+    "aspect_class": "wide",
+    "bytes": 582,
+    "shapes": 2,
+    "anchors": 19,
+    "colors": [
+      "#0a0b09"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "four diamonds in tight cluster",
+    "geometry": [
+      "diamond",
+      "grid-modular"
+    ],
+    "techniques": [
+      "modular-repetition",
+      "negative-space"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "minimal",
+      "bold"
+    ],
+    "industry": "media-entertainment",
+    "exemplary": true,
+    "note": "Four identical diamonds; extreme simplicity, scales perfectly."
+  },
+  {
+    "file": "tiktok-icon.svg",
+    "brand": "tiktok",
+    "variant": "icon",
+    "pair": "tiktok.svg",
+    "width": 256,
+    "height": 290,
+    "aspect": 0.883,
+    "aspect_class": "square",
+    "bytes": 2504,
+    "shapes": 4,
+    "anchors": 69,
+    "colors": [
+      "#ff004f",
+      "#000000",
+      "#00f2ea"
+    ],
+    "n_colors": 3,
+    "color_families": [
+      "black",
+      "cyan",
+      "red"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "music note with cyan-red glitch offset",
+    "geometry": [
+      "freeform"
+    ],
+    "techniques": [
+      "stacked-layers",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "energetic",
+      "youthful"
+    ],
+    "industry": "social-communication",
+    "exemplary": true,
+    "note": "Chromatic offset layers evoke motion; note doubles as d."
+  },
+  {
+    "file": "tor.svg",
+    "brand": "tor",
+    "variant": "main",
+    "pair": null,
+    "width": 512,
+    "height": 310,
+    "aspect": 1.652,
+    "aspect_class": "wide",
+    "bytes": 7236,
+    "shapes": 7,
+    "anchors": 175,
+    "colors": [
+      "#68b044",
+      "#f5f8de",
+      "#7e4798",
+      "#010101"
+    ],
+    "n_colors": 4,
+    "color_families": [
+      "black",
+      "green",
+      "purple"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "wordmark",
+    "symbol_type": null,
+    "subject": "name with onion replacing o",
+    "geometry": [],
+    "techniques": [
+      "letter-substitution",
+      "hidden-meaning"
+    ],
+    "type_style": "display-custom",
+    "case": "titlecase",
+    "mood": [
+      "trustworthy",
+      "bold"
+    ],
+    "industry": "security-identity",
+    "exemplary": true,
+    "note": "Onion substitutes the o, explaining onion routing at a glance."
+  },
+  {
+    "file": "trello.svg",
+    "brand": "trello",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 1124,
+    "shapes": 4,
+    "anchors": 27,
+    "colors": [
+      "#ffffff",
+      "#0091e6",
+      "#0079bf"
+    ],
+    "n_colors": 3,
+    "color_families": [
+      "blue",
+      "white"
+    ],
+    "primary_family": "blue",
+    "gradients": 1,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "kanban board with two cards",
+    "geometry": [
+      "rounded-square"
+    ],
+    "techniques": [
+      "containment",
+      "negative-space",
+      "gradient"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "organized",
+      "simple"
+    ],
+    "industry": "productivity-collaboration",
+    "exemplary": true,
+    "note": "Product's own board UI reduced to two bars; instantly explanatory."
+  },
+  {
+    "file": "tsuru.svg",
+    "brand": "tsuru",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 193,
+    "aspect": 1.326,
+    "aspect_class": "wide",
+    "bytes": 1029,
+    "shapes": 2,
+    "anchors": 30,
+    "colors": [
+      "#33dd99"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "green"
+    ],
+    "primary_family": "green",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "origami crane of flat triangles",
+    "geometry": [
+      "triangle"
+    ],
+    "techniques": [
+      "geometric-construction",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "light",
+      "elegant"
+    ],
+    "industry": "cloud-infrastructure",
+    "exemplary": true,
+    "note": "Name-literal origami crane from flat triangles; clean construction."
+  },
+  {
+    "file": "twitch.svg",
+    "brand": "twitch",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 268,
+    "aspect": 0.955,
+    "aspect_class": "square",
+    "bytes": 565,
+    "shapes": 2,
+    "anchors": 30,
+    "colors": [
+      "#5a3e85"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "purple"
+    ],
+    "primary_family": "purple",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "glitch speech bubble with eyes",
+    "geometry": [
+      "freeform"
+    ],
+    "techniques": [
+      "speech-bubble",
+      "negative-space"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "playful",
+      "bold"
+    ],
+    "industry": "media-entertainment",
+    "exemplary": true,
+    "note": "Speech bubble with two eyes: chat and character in one shape."
+  },
+  {
+    "file": "twitter.svg",
+    "brand": "twitter",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 209,
+    "aspect": 1.225,
+    "aspect_class": "square",
+    "bytes": 1284,
+    "shapes": 2,
+    "anchors": 22,
+    "colors": [
+      "#55acee"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "blue"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "blue bird in flight",
+    "geometry": [
+      "organic",
+      "circle"
+    ],
+    "techniques": [
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "friendly",
+      "light"
+    ],
+    "industry": "social-communication",
+    "exemplary": true,
+    "note": "Bird constructed entirely from overlapping circle arcs."
+  },
+  {
+    "file": "ubuntu.svg",
+    "brand": "ubuntu",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 256,
+    "aspect": 1,
+    "aspect_class": "square",
+    "bytes": 2207,
+    "shapes": 3,
+    "anchors": 49,
+    "colors": [
+      "#dd4814",
+      "#ffffff"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "orange",
+      "white"
+    ],
+    "primary_family": "orange",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "circle of three friends in orange disc",
+    "geometry": [
+      "circle",
+      "radial"
+    ],
+    "techniques": [
+      "radial-symmetry",
+      "negative-space",
+      "containment",
+      "hidden-meaning"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "friendly",
+      "communal"
+    ],
+    "industry": "os-platform",
+    "exemplary": true,
+    "note": "Three abstract figures form a ring; radial symmetry carries 'community'."
+  },
+  {
+    "file": "unity.svg",
+    "brand": "unity",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 263,
+    "aspect": 0.973,
+    "aspect_class": "square",
+    "bytes": 717,
+    "shapes": 2,
+    "anchors": 29,
+    "colors": [
+      "#222c37"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "blue"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "cube implied by three arrow shapes",
+    "geometry": [
+      "triangle"
+    ],
+    "techniques": [
+      "negative-space",
+      "isometric-3d",
+      "radial-symmetry"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "technical",
+      "bold"
+    ],
+    "industry": "gaming",
+    "exemplary": true,
+    "note": "Cube emerges from negative space between three angular pieces."
+  },
+  {
+    "file": "vercel-icon.svg",
+    "brand": "vercel",
+    "variant": "icon",
+    "pair": "vercel.svg",
+    "width": 256,
+    "height": 222,
+    "aspect": 1.153,
+    "aspect_class": "square",
+    "bytes": 304,
+    "shapes": 2,
+    "anchors": 4,
+    "colors": [
+      "#000000"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "abstract",
+    "symbol_type": null,
+    "subject": "solid black equilateral triangle",
+    "geometry": [
+      "triangle"
+    ],
+    "techniques": [
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "minimal",
+      "confident"
+    ],
+    "industry": "hosting-cdn",
+    "exemplary": true,
+    "note": "A single equilateral triangle; reduction to the absolute minimum."
+  },
+  {
+    "file": "vue.svg",
+    "brand": "vue",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 221,
+    "aspect": 1.158,
+    "aspect_class": "square",
+    "bytes": 510,
+    "shapes": 4,
+    "anchors": 23,
+    "colors": [
+      "#41b883",
+      "#35495e"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "blue",
+      "green"
+    ],
+    "primary_family": "multi",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "nested green and navy chevrons",
+    "geometry": [
+      "triangle"
+    ],
+    "techniques": [
+      "stacked-layers",
+      "mirror-symmetry",
+      "negative-space"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "clean",
+      "friendly"
+    ],
+    "industry": "framework-library",
+    "exemplary": true,
+    "note": "Two nested chevrons make a V; flat geometry, instantly recognisable."
+  },
+  {
+    "file": "webpack.svg",
+    "brand": "webpack",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 290,
+    "aspect": 0.883,
+    "aspect_class": "square",
+    "bytes": 1067,
+    "shapes": 4,
+    "anchors": 54,
+    "colors": [
+      "#ffffff",
+      "#8ed6fb",
+      "#1c78c0"
+    ],
+    "n_colors": 3,
+    "color_families": [
+      "blue",
+      "white"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "cube inside isometric hexagon shell",
+    "geometry": [
+      "hexagon"
+    ],
+    "techniques": [
+      "isometric-3d",
+      "containment",
+      "dimensional-shading"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "technical",
+      "solid"
+    ],
+    "industry": "developer-tools",
+    "exemplary": true,
+    "note": "Cube in cube reads as 'package'; clean isometric construction."
+  },
+  {
+    "file": "whatsapp.svg",
+    "brand": "whatsapp",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 259,
+    "aspect": 0.988,
+    "aspect_class": "square",
+    "bytes": 3056,
+    "shapes": 3,
+    "anchors": 74,
+    "colors": [
+      "#00e676",
+      "#ffffff"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "green",
+      "white"
+    ],
+    "primary_family": "green",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "phone handset inside speech bubble",
+    "geometry": [
+      "circle"
+    ],
+    "techniques": [
+      "speech-bubble",
+      "negative-space",
+      "containment"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "friendly",
+      "approachable"
+    ],
+    "industry": "social-communication",
+    "exemplary": true,
+    "note": "Phone plus speech bubble fuses call and chat in one silhouette."
+  },
+  {
+    "file": "wire.svg",
+    "brand": "wire",
+    "variant": "main",
+    "pair": null,
+    "width": 512,
+    "height": 174,
+    "aspect": 2.943,
+    "aspect_class": "horizontal",
+    "bytes": 1784,
+    "shapes": 2,
+    "anchors": 56,
+    "colors": [
+      "#000000"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "black"
+    ],
+    "primary_family": "mono",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "wordmark",
+    "symbol_type": null,
+    "subject": "thin continuous monoline name",
+    "geometry": [],
+    "techniques": [
+      "line-monoline"
+    ],
+    "type_style": "display-custom",
+    "case": "lowercase",
+    "mood": [
+      "minimal",
+      "elegant"
+    ],
+    "industry": "social-communication",
+    "exemplary": true,
+    "note": "Single-weight wire-like strokes literally embody the name."
+  },
+  {
+    "file": "youtube-icon.svg",
+    "brand": "youtube",
+    "variant": "icon",
+    "pair": "youtube.svg",
+    "width": 256,
+    "height": 180,
+    "aspect": 1.422,
+    "aspect_class": "wide",
+    "bytes": 833,
+    "shapes": 3,
+    "anchors": 15,
+    "colors": [
+      "#ff0000",
+      "#ffffff"
+    ],
+    "n_colors": 2,
+    "color_families": [
+      "red",
+      "white"
+    ],
+    "primary_family": "red",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "pictorial",
+    "symbol_type": null,
+    "subject": "play triangle in red rounded screen",
+    "geometry": [
+      "rounded-square",
+      "triangle"
+    ],
+    "techniques": [
+      "negative-space",
+      "containment"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "bold",
+      "iconic"
+    ],
+    "industry": "media-entertainment",
+    "exemplary": true,
+    "note": "Universal play symbol in a TV-shaped container; radical simplicity."
+  },
+  {
+    "file": "zendesk-icon.svg",
+    "brand": "zendesk",
+    "variant": "icon",
+    "pair": "zendesk.svg",
+    "width": 256,
+    "height": 195,
+    "aspect": 1.313,
+    "aspect_class": "wide",
+    "bytes": 569,
+    "shapes": 2,
+    "anchors": 16,
+    "colors": [
+      "#03363d"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "cyan"
+    ],
+    "primary_family": "cyan",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "Z from two triangles and semicircles",
+    "geometry": [
+      "triangle",
+      "circle"
+    ],
+    "techniques": [
+      "geometric-construction",
+      "negative-space",
+      "mirror-symmetry"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "balanced",
+      "calm"
+    ],
+    "industry": "productivity-collaboration",
+    "exemplary": true,
+    "note": "Z built from two triangles and two semicircles; pure geometric construction."
+  },
+  {
+    "file": "zorin-os.svg",
+    "brand": "zorin-os",
+    "variant": "main",
+    "pair": null,
+    "width": 256,
+    "height": 227,
+    "aspect": 1.128,
+    "aspect_class": "square",
+    "bytes": 595,
+    "shapes": 2,
+    "anchors": 24,
+    "colors": [
+      "#00aaff"
+    ],
+    "n_colors": 1,
+    "color_families": [
+      "blue"
+    ],
+    "primary_family": "blue",
+    "gradients": 0,
+    "has_mask": false,
+    "has_filter": false,
+    "mark_type": "letterform",
+    "symbol_type": null,
+    "subject": "Z carved from cyan hexagon bands",
+    "geometry": [
+      "hexagon"
+    ],
+    "techniques": [
+      "negative-space",
+      "geometric-construction"
+    ],
+    "type_style": null,
+    "case": null,
+    "mood": [
+      "clean",
+      "modern"
+    ],
+    "industry": "os-platform",
+    "exemplary": true,
+    "note": "Z appears only through negative space between stacked bands."
+  }
+]
