@@ -1,0 +1,73 @@
+{
+  "width": 1200,
+  "fps": 30,
+  "duration": 5.4,
+  "colors": 256,
+  "dither": "none",
+  "transparent_color": "#ff00ff",
+  "alpha_threshold": 128,
+  "clip_to_base_alpha": true,
+  "max_size_mb": 2,
+  "reveals": [
+    {
+      "id": "arrow-1",
+      "axis": "x",
+      "start": 0.25,
+      "end": 0.85,
+      "exit": {
+        "start": 4.45,
+        "end": 5.15
+      }
+    },
+    {
+      "id": "arrow-2",
+      "axis": "x",
+      "start": 1.15,
+      "end": 1.75,
+      "exit": {
+        "start": 4.45,
+        "end": 5.15
+      }
+    }
+  ],
+  "layers": [
+    {
+      "id": "stage-grid",
+      "enter": {
+        "start": 0.45,
+        "end": 1.15,
+        "from": [
+          -36,
+          0
+        ]
+      },
+      "exit": {
+        "start": 4.45,
+        "end": 5.15,
+        "to": [
+          16,
+          0
+        ]
+      }
+    },
+    {
+      "id": "stage-final",
+      "enter": {
+        "start": 1.35,
+        "end": 2.05,
+        "from": [
+          -36,
+          0
+        ]
+      },
+      "exit": {
+        "start": 4.45,
+        "end": 5.15,
+        "to": [
+          16,
+          0
+        ]
+      }
+    }
+  ]
+}

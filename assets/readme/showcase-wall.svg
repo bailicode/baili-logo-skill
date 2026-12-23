@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="312" viewBox="0 0 1200 312" role="img" aria-labelledby="wall-title wall-desc">
+  <title id="wall-title">Real Brand Specimens Built with baili-logo-skill</title>
+  <desc id="wall-desc">Four real brand logo marks generated with baili-logo-skill shown across obsidian app icon, light paper, 1-bit monochrome, and 16px/24px scales: Bailiwork, BailiCode, LanBeam Amber, and LanBeam Cyan.</desc>
+  <defs>
+    <linearGradient id="wall-desk-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A1D24"/>
+      <stop offset="100%" stop-color="#0C0D10"/>
+    </linearGradient>
+    <linearGradient id="wall-code-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1B222C"/>
+      <stop offset="100%" stop-color="#0D1015"/>
+    </linearGradient>
+    <linearGradient id="wall-lana-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E222B"/>
+      <stop offset="100%" stop-color="#0C0E13"/>
+    </linearGradient>
+    <linearGradient id="wall-lanc-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14233B"/>
+      <stop offset="100%" stop-color="#080E1A"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="312" rx="24" fill="#0D0F14"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="310.5" rx="23.25" fill="none" stroke="#1E2432" stroke-width="1.5"/>
+  <g stroke="#949CAE" stroke-opacity="0.32" stroke-width="1.2" fill="none" stroke-linecap="square">
+      <path d="M 20 34 V 20 H 34"/>
+      <path d="M 1166 20 H 1180 V 34"/>
+      <path d="M 20 278 V 292 H 34"/>
+      <path d="M 1166 292 H 1180 V 278"/>
+    </g>
+
+  <!-- Header -->
+  <text x="48" y="52" fill="#F5F6F8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif' font-size="22" font-weight="700" letter-spacing="0.2">REAL OUTPUT SPECIMENS · BAILI LOGO ATELIER</text>
+  <text x="1152" y="52" fill="#F0A32A" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="18" font-weight="600" text-anchor="end">4 BRANDS · 1-BIT &amp; 16px VERIFIED ↗</text>
+  <line x1="48" y1="72" x2="1152" y2="72" stroke="#1E2432" stroke-width="1.2"/>
+
+  
+      
+      <g transform="translate(71 96)">
+        <!-- Primary Obsidian App Icon -->
+        <g transform="translate(0 0) scale(0.60000)">
+      <rect x="0" y="0" width="160" height="160" rx="36" fill="url(#wall-desk-bg)"/>
+      <rect x="1.5" y="1.5" width="157" height="157" rx="34.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+      <g transform="translate(80 80) scale(0.76) translate(-80 -80)">
+        <path fill="#F5F6F8" d="M 30 92 A 4 4 0 0 1 26 88 L 26 60 A 34 34 0 0 1 60 26 L 130 26 A 4 4 0 0 1 134 30 L 134 46 A 4 4 0 0 1 130 50 L 60 50 A 10 10 0 0 0 50 60 L 50 88 A 4 4 0 0 1 46 92 Z"/>
+              <path fill="#F5F6F8" d="M 130 68 A 4 4 0 0 1 134 72 L 134 100 A 34 34 0 0 1 100 134 L 30 134 A 4 4 0 0 1 26 130 L 26 114 A 4 4 0 0 1 30 110 L 100 110 A 10 10 0 0 0 110 100 L 110 72 A 4 4 0 0 1 114 68 Z"/>
+              <circle fill="#F0A32A" cx="80" cy="80" r="14"/>
+      </g>
+    </g>
+
+        <!-- Paper + 1-Bit compact proof chips beside it -->
+        <rect x="114" y="0" width="54" height="44" rx="10" fill="#F7F7F8"/>
+        <g transform="translate(124 5) scale(0.21250)">
+      <g transform="translate(80 80) scale(0.82) translate(-80 -80)">
+        <path fill="#111216" d="M 30 92 A 4 4 0 0 1 26 88 L 26 60 A 34 34 0 0 1 60 26 L 130 26 A 4 4 0 0 1 134 30 L 134 46 A 4 4 0 0 1 130 50 L 60 50 A 10 10 0 0 0 50 60 L 50 88 A 4 4 0 0 1 46 92 Z"/>
+              <path fill="#111216" d="M 130 68 A 4 4 0 0 1 134 72 L 134 100 A 34 34 0 0 1 100 134 L 30 134 A 4 4 0 0 1 26 130 L 26 114 A 4 4 0 0 1 30 110 L 100 110 A 10 10 0 0 0 110 100 L 110 72 A 4 4 0 0 1 114 68 Z"/>
+              <circle fill="#D97706" cx="80" cy="80" r="14"/>
+      </g>
+    </g>
+
+        <rect x="176" y="0" width="54" height="44" rx="10" fill="#FFFFFF"/>
+        <g transform="translate(186 5) scale(0.21250)">
+      <g transform="translate(80 80) scale(0.82) translate(-80 -80)">
+        <path fill="#111216" d="M 30 92 A 4 4 0 0 1 26 88 L 26 60 A 34 34 0 0 1 60 26 L 130 26 A 4 4 0 0 1 134 30 L 134 46 A 4 4 0 0 1 130 50 L 60 50 A 10 10 0 0 0 50 60 L 50 88 A 4 4 0 0 1 46 92 Z"/>
+              <path fill="#111216" d="M 130 68 A 4 4 0 0 1 134 72 L 134 100 A 34 34 0 0 1 100 134 L 30 134 A 4 4 0 0 1 26 130 L 26 114 A 4 4 0 0 1 30 110 L 100 110 A 10 10 0 0 0 110 100 L 110 72 A 4 4 0 0 1 114 68 Z"/>
+              <circle fill="#111216" cx="80" cy="80" r="14"/>
+      </g>
+    </g>
+
+        <!-- Real 16px & 24px micro bar -->
+        <rect x="114" y="52" width="116" height="44" rx="10" fill="#141822" stroke="#283145" stroke-width="1"/>
+        <g transform="translate(128 66) scale(0.10000)">
+      <rect x="0" y="0" width="160" height="160" rx="36" fill="url(#wall-desk-bg)"/>
+      <rect x="1.5" y="1.5" width="157" height="157" rx="34.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+      <g transform="translate(80 80) scale(0.76) translate(-80 -80)">
+        <path fill="#F5F6F8" d="M 30 92 A 4 4 0 0 1 26 88 L 26 60 A 34 34 0 0 1 60 26 L 130 26 A 4 4 0 0 1 134 30 L 134 46 A 4 4 0 0 1 130 50 L 60 50 A 10 10 0 0 0 50 60 L 50 88 A 4 4 0 0 1 46 92 Z"/>
+              <path fill="#F5F6F8" d="M 130 68 A 4 4 0 0 1 134 72 L 134 100 A 34 34 0 0 1 100 134 L 30 134 A 4 4 0 0 1 26 130 L 26 114 A 4 4 0 0 1 30 110 L 100 110 A 10 10 0 0 0 110 100 L 110 72 A 4 4 0 0 1 114 68 Z"/>
+              <circle fill="#F0A32A" cx="80" cy="80" r="14"/>
+      </g>
+    </g>
+        <g transform="translate(154 62) scale(0.15000)">
+      <rect x="0" y="0" width="160" height="160" rx="36" fill="url(#wall-desk-bg)"/>
+      <rect x="1.5" y="1.5" width="157" height="157" rx="34.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+      <g transform="translate(80 80) scale(0.76) translate(-80 -80)">
+        <path fill="#F5F6F8" d="M 30 92 A 4 4 0 0 1 26 88 L 26 60 A 34 34 0 0 1 60 26 L 130 26 A 4 4 0 0 1 134 30 L 134 46 A 4 4 0 0 1 130 50 L 60 50 A 10 10 0 0 0 50 60 L 50 88 A 4 4 0 0 1 46 92 Z"/>
+              <path fill="#F5F6F8" d="M 130 68 A 4 4 0 0 1 134 72 L 134 100 A 34 34 0 0 1 100 134 L 30 134 A 4 4 0 0 1 26 130 L 26 114 A 4 4 0 0 1 30 110 L 100 110 A 10 10 0 0 0 110 100 L 110 72 A 4 4 0 0 1 114 68 Z"/>
+              <circle fill="#F0A32A" cx="80" cy="80" r="14"/>
+      </g>
+    </g>
+        <text x="190" y="80" fill="#949CAE" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="16">16px</text>
+
+        <!-- Typography (flat, no box) -->
+        <text x="0" y="132" fill="#F5F6F8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif' font-size="22" font-weight="700">Bailiwork</text>
+        <text x="0" y="160" fill="#949CAE" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif' font-size="18">榫卯归心 · #F0A32A</text>
+        <text x="230" y="132" fill="#F0A32A" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="18" font-weight="700" text-anchor="end">35/35 ★</text>
+      </g>
+
+      <line x1="324" y1="92" x2="324" y2="278" stroke="#1E2432" stroke-width="1.2"/>
+      <g transform="translate(347 96)">
+        <!-- Primary Obsidian App Icon -->
+        <g transform="translate(0 0) scale(0.60000)">
+      <rect x="0" y="0" width="160" height="160" rx="36" fill="url(#wall-code-bg)"/>
+      <rect x="1.5" y="1.5" width="157" height="157" rx="34.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+      <g transform="translate(80 80) scale(0.78) translate(-80 -80)">
+        <path fill="#EDEAE1" fill-rule="evenodd" d="M 30 30 H 110 V 50 H 130 V 130 H 30 Z M 50 50 H 110 V 110 H 50 Z"/><rect x="65" y="65" width="30" height="30" rx="4" fill="#F06449"/>
+      </g>
+    </g>
+
+        <!-- Paper + 1-Bit compact proof chips beside it -->
+        <rect x="114" y="0" width="54" height="44" rx="10" fill="#F7F7F8"/>
+        <g transform="translate(124 5) scale(0.21250)">
+      <g transform="translate(80 80) scale(0.82) translate(-80 -80)">
+        <path fill="#15161A" fill-rule="evenodd" d="M 30 30 H 110 V 50 H 130 V 130 H 30 Z M 50 50 H 110 V 110 H 50 Z"/><rect x="65" y="65" width="30" height="30" rx="4" fill="#C93B2B"/>
+      </g>
+    </g>
+
+        <rect x="176" y="0" width="54" height="44" rx="10" fill="#FFFFFF"/>
+        <g transform="translate(186 5) scale(0.21250)">
+      <g transform="translate(80 80) scale(0.82) translate(-80 -80)">
+        <path fill="#111216" fill-rule="evenodd" d="M 30 30 H 110 V 50 H 130 V 130 H 30 Z M 50 50 H 110 V 110 H 50 Z"/><rect x="65" y="65" width="30" height="30" rx="4" fill="#111216"/>
+      </g>
+    </g>
+
+        <!-- Real 16px & 24px micro bar -->
+        <rect x="114" y="52" width="116" height="44" rx="10" fill="#141822" stroke="#283145" stroke-width="1"/>
+        <g transform="translate(128 66) scale(0.10000)">
+      <rect x="0" y="0" width="160" height="160" rx="36" fill="url(#wall-code-bg)"/>
+      <rect x="1.5" y="1.5" width="157" height="157" rx="34.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+      <g transform="translate(80 80) scale(0.78) translate(-80 -80)">
+        <path fill="#EDEAE1" fill-rule="evenodd" d="M 30 30 H 110 V 50 H 130 V 130 H 30 Z M 50 50 H 110 V 110 H 50 Z"/><rect x="65" y="65" width="30" height="30" rx="4" fill="#F06449"/>
+      </g>
+    </g>
+        <g transform="translate(154 62) scale(0.15000)">
+      <rect x="0" y="0" width="160" height="160" rx="36" fill="url(#wall-code-bg)"/>
+      <rect x="1.5" y="1.5" width="157" height="157" rx="34.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+      <g transform="translate(80 80) scale(0.78) translate(-80 -80)">
+        <path fill="#EDEAE1" fill-rule="evenodd" d="M 30 30 H 110 V 50 H 130 V 130 H 30 Z M 50 50 H 110 V 110 H 50 Z"/><rect x="65" y="65" width="30" height="30" rx="4" fill="#F06449"/>
+      </g>
+    </g>
+        <text x="190" y="80" fill="#949CAE" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="16">16px</text>
+
+        <!-- Typography (flat, no box) -->
+        <text x="0" y="132" fill="#F5F6F8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif' font-size="22" font-weight="700">BailiCode</text>
+        <text x="0" y="160" fill="#949CAE" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif' font-size="18">开卷索引 · #F06449</text>
+        <text x="230" y="132" fill="#F06449" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="18" font-weight="700" text-anchor="end">35/35 ★</text>
+      </g>
+
+      <line x1="600" y1="92" x2="600" y2="278" stroke="#1E2432" stroke-width="1.2"/>
+      <g transform="translate(623 96)">
+        <!-- Primary Obsidian App Icon -->
+        <g transform="translate(0 0) scale(0.60000)">
+      <rect x="0" y="0" width="160" height="160" rx="36" fill="url(#wall-lana-bg)"/>
+      <rect x="1.5" y="1.5" width="157" height="157" rx="34.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+      <g transform="translate(80 80) scale(0.8) translate(-80 -80)">
+        <path fill="#F5F6F8" d="M 60.77 60.77 A 42 42 0 1 0 99.24 99.24 A 42 42 0 0 1 60.77 60.77 Z"/><path fill="#F0A32A" d="M 99.24 99.24 A 42 42 0 1 0 60.77 60.77 A 42 42 0 0 1 99.24 99.24 Z"/>
+      </g>
+    </g>
+
+        <!-- Paper + 1-Bit compact proof chips beside it -->
+        <rect x="114" y="0" width="54" height="44" rx="10" fill="#F7F7F8"/>
+        <g transform="translate(124 5) scale(0.21250)">
+      <g transform="translate(80 80) scale(0.82) translate(-80 -80)">
+        <path fill="#111216" d="M 60.77 60.77 A 42 42 0 1 0 99.24 99.24 A 42 42 0 0 1 60.77 60.77 Z"/><path fill="#111216" d="M 99.24 99.24 A 42 42 0 1 0 60.77 60.77 A 42 42 0 0 1 99.24 99.24 Z"/>
+      </g>
+    </g>
+
+        <rect x="176" y="0" width="54" height="44" rx="10" fill="#FFFFFF"/>
+        <g transform="translate(186 5) scale(0.21250)">
+      <g transform="translate(80 80) scale(0.82) translate(-80 -80)">
+        <path fill="#111216" d="M 60.77 60.77 A 42 42 0 1 0 99.24 99.24 A 42 42 0 0 1 60.77 60.77 Z"/><path fill="#111216" d="M 99.24 99.24 A 42 42 0 1 0 60.77 60.77 A 42 42 0 0 1 99.24 99.24 Z"/>
+      </g>
+    </g>
+
+        <!-- Real 16px & 24px micro bar -->
+        <rect x="114" y="52" width="116" height="44" rx="10" fill="#141822" stroke="#283145" stroke-width="1"/>
+        <g transform="translate(128 66) scale(0.10000)">
+      <rect x="0" y="0" width="160" height="160" rx="36" fill="url(#wall-lana-bg)"/>
+      <rect x="1.5" y="1.5" width="157" height="157" rx="34.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+      <g transform="translate(80 80) scale(0.8) translate(-80 -80)">
+        <path fill="#F5F6F8" d="M 60.77 60.77 A 42 42 0 1 0 99.24 99.24 A 42 42 0 0 1 60.77 60.77 Z"/><path fill="#F0A32A" d="M 99.24 99.24 A 42 42 0 1 0 60.77 60.77 A 42 42 0 0 1 99.24 99.24 Z"/>
+      </g>
+    </g>
+        <g transform="translate(154 62) scale(0.15000)">
+      <rect x="0" y="0" width="160" height="160" rx="36" fill="url(#wall-lana-bg)"/>
+      <rect x="1.5" y="1.5" width="157" height="157" rx="34.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+      <g transform="translate(80 80) scale(0.8) translate(-80 -80)">
+        <path fill="#F5F6F8" d="M 60.77 60.77 A 42 42 0 1 0 99.24 99.24 A 42 42 0 0 1 60.77 60.77 Z"/><path fill="#F0A32A" d="M 99.24 99.24 A 42 42 0 1 0 60.77 60.77 A 42 42 0 0 1 99.24 99.24 Z"/>
+      </g>
+    </g>
+        <text x="190" y="80" fill="#949CAE" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="16">16px</text>
+
+        <!-- Typography (flat, no box) -->
+        <text x="0" y="132" fill="#F5F6F8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif' font-size="22" font-weight="700">LanBeam</text>
+        <text x="0" y="160" fill="#949CAE" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif' font-size="18">双端光束 · #F0A32A</text>
+        <text x="230" y="132" fill="#F0A32A" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="18" font-weight="700" text-anchor="end">35/35 ★</text>
+      </g>
+
+      <line x1="876" y1="92" x2="876" y2="278" stroke="#1E2432" stroke-width="1.2"/>
+      <g transform="translate(899 96)">
+        <!-- Primary Obsidian App Icon -->
+        <g transform="translate(0 0) scale(0.60000)">
+      <rect x="0" y="0" width="160" height="160" rx="36" fill="url(#wall-lanc-bg)"/>
+      <rect x="1.5" y="1.5" width="157" height="157" rx="34.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+      <g transform="translate(80 80) scale(0.78) translate(-80 -80)">
+        <path fill="#22D3EE" d="M 39 32 H 69 V 98 H 121 V 128 H 39 Z"/><path fill="#E8F7FF" d="M 69 56 H 105 L 121 64 L 105 72 H 69 Z"/>
+      </g>
+    </g>
+
+        <!-- Paper + 1-Bit compact proof chips beside it -->
+        <rect x="114" y="0" width="54" height="44" rx="10" fill="#F7F7F8"/>
+        <g transform="translate(124 5) scale(0.21250)">
+      <g transform="translate(80 80) scale(0.82) translate(-80 -80)">
+        <path fill="#0B1726" d="M 39 32 H 69 V 98 H 121 V 128 H 39 Z"/><path fill="#0B1726" d="M 69 56 H 105 L 121 64 L 105 72 H 69 Z"/>
+      </g>
+    </g>
+
+        <rect x="176" y="0" width="54" height="44" rx="10" fill="#FFFFFF"/>
+        <g transform="translate(186 5) scale(0.21250)">
+      <g transform="translate(80 80) scale(0.82) translate(-80 -80)">
+        <path fill="#111216" d="M 39 32 H 69 V 98 H 121 V 128 H 39 Z"/><path fill="#111216" d="M 69 56 H 105 L 121 64 L 105 72 H 69 Z"/>
+      </g>
+    </g>
+
+        <!-- Real 16px & 24px micro bar -->
+        <rect x="114" y="52" width="116" height="44" rx="10" fill="#141822" stroke="#283145" stroke-width="1"/>
+        <g transform="translate(128 66) scale(0.10000)">
+      <rect x="0" y="0" width="160" height="160" rx="36" fill="url(#wall-lanc-bg)"/>
+      <rect x="1.5" y="1.5" width="157" height="157" rx="34.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+      <g transform="translate(80 80) scale(0.78) translate(-80 -80)">
+        <path fill="#22D3EE" d="M 39 32 H 69 V 98 H 121 V 128 H 39 Z"/><path fill="#E8F7FF" d="M 69 56 H 105 L 121 64 L 105 72 H 69 Z"/>
+      </g>
+    </g>
+        <g transform="translate(154 62) scale(0.15000)">
+      <rect x="0" y="0" width="160" height="160" rx="36" fill="url(#wall-lanc-bg)"/>
+      <rect x="1.5" y="1.5" width="157" height="157" rx="34.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+      <g transform="translate(80 80) scale(0.78) translate(-80 -80)">
+        <path fill="#22D3EE" d="M 39 32 H 69 V 98 H 121 V 128 H 39 Z"/><path fill="#E8F7FF" d="M 69 56 H 105 L 121 64 L 105 72 H 69 Z"/>
+      </g>
+    </g>
+        <text x="190" y="80" fill="#949CAE" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="16">16px</text>
+
+        <!-- Typography (flat, no box) -->
+        <text x="0" y="132" fill="#F5F6F8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif' font-size="22" font-weight="700">LanBeam Cyan</text>
+        <text x="0" y="160" fill="#949CAE" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif' font-size="18">光束 L 标 · #22D3EE</text>
+        <text x="230" y="132" fill="#22D3EE" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="18" font-weight="700" text-anchor="end">34/35</text>
+      </g>
+</svg>
