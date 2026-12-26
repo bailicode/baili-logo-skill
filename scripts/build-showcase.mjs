@@ -116,6 +116,7 @@ function colorFamilyFromHex(hex) {
   const { h, s } = hexToHsl(hex);
   if (s < 0.14) return { tag: 'mono', label: '单色曜灰版' };
   if (h < 18 || h >= 342) return { tag: 'crimson', label: '绯红版' };
+  if (h < 28) return { tag: 'vermilion', label: '朱橙曜黑版' };
   if (h < 52) return { tag: 'amber', label: '琥珀曜黑版' };
   if (h < 78) return { tag: 'gold', label: '鎏金版' };
   if (h < 162) return { tag: 'emerald', label: '翠玉版' };
